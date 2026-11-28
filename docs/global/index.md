@@ -2259,67 +2259,67 @@ Triggered when touch enter picking an object.
 
 <MemberHeading id="draw" depth="3" name="draw" sig="draw" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2942" sourceLabel="Planet.ts:2942" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2940" sourceLabel="Planet.ts:2940" />
 
 Triggered before globe frame begins to render.
 
 <MemberHeading id="layeradd" depth="3" name="layeradd" sig="layeradd" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2948" sourceLabel="Planet.ts:2948" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2946" sourceLabel="Planet.ts:2946" />
 
 Triggered when a layer is added to the planet.
 
 <MemberHeading id="baselayerchange" depth="3" name="baselayerchange" sig="baselayerchange" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2954" sourceLabel="Planet.ts:2954" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2952" sourceLabel="Planet.ts:2952" />
 
 Triggered when the base layer changes.
 
 <MemberHeading id="layerremove" depth="3" name="layerremove" sig="layerremove" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2960" sourceLabel="Planet.ts:2960" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2958" sourceLabel="Planet.ts:2958" />
 
 Triggered when a layer is removed from the planet.
 
 <MemberHeading id="layervisibilitychange" depth="3" name="layervisibilitychange" sig="layervisibilitychange" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2966" sourceLabel="Planet.ts:2966" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2964" sourceLabel="Planet.ts:2964" />
 
 Triggered when layer visibility changes.
 
 <MemberHeading id="rendercompleted" depth="3" name="rendercompleted" sig="rendercompleted" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2972" sourceLabel="Planet.ts:2972" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2970" sourceLabel="Planet.ts:2970" />
 
 Triggered when all data is loaded.
 
 <MemberHeading id="terraincompleted" depth="3" name="terraincompleted" sig="terraincompleted" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2978" sourceLabel="Planet.ts:2978" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2976" sourceLabel="Planet.ts:2976" />
 
 Triggered when all terrain data is loaded.
 
 <MemberHeading id="layerloadend" depth="3" name="layerloadend" sig="layerloadend" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2984" sourceLabel="Planet.ts:2984" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2982" sourceLabel="Planet.ts:2982" />
 
 Triggered when layer data finishes loading.
 
 <MemberHeading id="terrainadd" depth="3" name="terrainadd" sig="terrainadd" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2990" sourceLabel="Planet.ts:2990" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2988" sourceLabel="Planet.ts:2988" />
 
 Triggered when a terrain provider is added to the planet.
 
 <MemberHeading id="terrainremove" depth="3" name="terrainremove" sig="terrainremove" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2996" sourceLabel="Planet.ts:2996" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2994" sourceLabel="Planet.ts:2994" />
 
 Triggered when a terrain provider is removed from the planet.
 
 <MemberHeading id="terrainchange" depth="3" name="terrainchange" sig="terrainchange" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L3002" sourceLabel="Planet.ts:3002" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L3000" sourceLabel="Planet.ts:3000" />
 
 Triggered when the current terrain provider changes.
 

@@ -9,7 +9,7 @@ description: Terrain with the heights of a GeoTIFF or COG elevation band.
 
 **Extends:&#x20;**[`ProceduralTerrain`](/proceduralterrain)
 
-<SourceLink href="/source/terrain/geotiffterrain-ts/#L43" label="GeoTiffTerrain.ts:43" />
+<SourceLink href="/source/terrain/geotiffterrain-ts/#L44" label="GeoTiffTerrain.ts:44" />
 
 Terrain with the heights of a GeoTIFF or COG elevation band.
 
@@ -45,9 +45,21 @@ Terrain with the heights of a GeoTIFF or COG elevation band.
 
 ## Instance Methods
 
+<MemberHeading id="openreader" depth="3" name="_openReader" sig="_openReader()" />
+
+<MemberMeta sourceHref="/source/terrain/geotiffterrain-ts/#L86" sourceLabel="GeoTiffTerrain.ts:86" />
+
+Opens the sources. Also used to open them again when the terrain is active again.
+
+<MemberHeading id="whenready" depth="3" name="whenReady" sig="whenReady()" />
+
+<MemberMeta sourceHref="/source/terrain/geotiffterrain-ts/#L114" sourceLabel="GeoTiffTerrain.ts:114" />
+
+Resolves when the sources are open, rejects with the error when they do not open.
+
 <MemberHeading id="flyextent" depth="3" name="flyExtent" sig="flyExtent()" />
 
-<MemberMeta sourceHref="/source/terrain/geotiffterrain-ts/#L106" sourceLabel="GeoTiffTerrain.ts:106" />
+<MemberMeta sourceHref="/source/terrain/geotiffterrain-ts/#L150" sourceLabel="GeoTiffTerrain.ts:150" />
 
 **Overrides:&#x20;**`ProceduralTerrain#flyExtent`
 
@@ -189,7 +201,7 @@ Returns the highest terrain point over the ellipsoid with the terrain height fac
 
 <MemberHeading id="getcacheinfo" depth="3" name="getCacheInfo" sig="getCacheInfo(): ITerrainCacheInfo | null" />
 
-<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L379" sourceLabel="EmptyTerrain.ts:379" />
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L389" sourceLabel="EmptyTerrain.ts:389" />
 
 _Inherited from `EmptyTerrain#getCacheInfo`_
 

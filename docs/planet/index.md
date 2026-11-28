@@ -284,7 +284,7 @@ Sets terrain provider. Only one terrain provider could be active at a time. The 
 
 <MemberHeading id="initatmosphereshader" depth="3" name="initAtmosphereShader" sig="initAtmosphereShader(atmosParams?: AtmosphereParameters)" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L1137" sourceLabel="Planet.ts:1137" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L1135" sourceLabel="Planet.ts:1135" />
 
 Reinitializes terrain forward/deferred shaders for atmosphere mode.
 
@@ -294,13 +294,13 @@ Reinitializes terrain forward/deferred shaders for atmosphere mode.
 
 <MemberHeading id="init" depth="3" name="init" sig="init()" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L1255" sourceLabel="Planet.ts:1255" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L1253" sourceLabel="Planet.ts:1253" />
 
 Initializes render resources, workers, shaders, and layer state.
 
 <MemberHeading id="initlayers" depth="3" name="initLayers" sig="initLayers()" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L1428" sourceLabel="Planet.ts:1428" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L1426" sourceLabel="Planet.ts:1426" />
 
 Reattaches already registered layers to apply initialization logic.
 
@@ -314,7 +314,7 @@ Reattaches already registered layers to apply initialization logic.
 )"
 />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L1453" sourceLabel="Planet.ts:1453" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L1451" sourceLabel="Planet.ts:1451" />
 
 Creates default textures first for the North Pole and whole globe and second for the South Pole.
 
@@ -325,43 +325,43 @@ Creates default textures first for the North Pole and whole globe and second for
 
 <MemberHeading id="updateattributionslist" depth="3" name="updateAttributionsList" sig="updateAttributionsList()" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L1488" sourceLabel="Planet.ts:1488" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L1486" sourceLabel="Planet.ts:1486" />
 
 Updates attribution lists
 
 <MemberHeading id="updatevisiblelayers" depth="3" name="updateVisibleLayers" sig="updateVisibleLayers()" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L1505" sourceLabel="Planet.ts:1505" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L1503" sourceLabel="Planet.ts:1503" />
 
 Schedules visible layers list refresh for the next frame.
 
 <MemberHeading id="applyattribution" depth="3" name="_applyAttribution" sig="_applyAttribution()" />
 
-<MemberMeta badges="protected" sourceHref="/source/scene/planet-ts/#L1558" sourceLabel="Planet.ts:1558" />
+<MemberMeta badges="protected" sourceHref="/source/scene/planet-ts/#L1556" sourceLabel="Planet.ts:1556" />
 
 Apply to render list of layer attributions
 
 <MemberHeading id="sortlayers" depth="3" name="_sortLayers" sig="_sortLayers()" />
 
-<MemberMeta badges="protected" sourceHref="/source/scene/planet-ts/#L1582" sourceLabel="Planet.ts:1582" />
+<MemberMeta badges="protected" sourceHref="/source/scene/planet-ts/#L1580" sourceLabel="Planet.ts:1580" />
 
 Sort visible layer - preparing for rendering.
 
 <MemberHeading id="lockquadtree" depth="3" name="lockQuadTree" sig="lockQuadTree()" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L1783" sourceLabel="Planet.ts:1783" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L1781" sourceLabel="Planet.ts:1781" />
 
 Pauses quadtree render-node collection and disables camera terrain collision checks.
 
 <MemberHeading id="unlockquadtree" depth="3" name="unlockQuadTree" sig="unlockQuadTree()" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L1796" sourceLabel="Planet.ts:1796" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L1794" sourceLabel="Planet.ts:1794" />
 
 Resumes quadtree render-node collection and enables camera terrain collision checks.
 
 <MemberHeading id="renderingopaquescreennodes" depth="3" name="_renderingOpaqueScreenNodes" sig="_renderingOpaqueScreenNodes()" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2079" sourceLabel="Planet.ts:2079" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2077" sourceLabel="Planet.ts:2077" />
 
 Drawing nodes
 
@@ -375,7 +375,7 @@ Drawing nodes
 )"
 />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2360" sourceLabel="Planet.ts:2360" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2358" sourceLabel="Planet.ts:2358" />
 
 Renders terrain depth and frustum id into the depth framebuffer.
 
@@ -386,13 +386,13 @@ Renders terrain depth and frustum id into the depth framebuffer.
 
 <MemberHeading id="memclear" depth="3" name="memClear" sig="memClear()" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2429" sourceLabel="Planet.ts:2429" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2427" sourceLabel="Planet.ts:2427" />
 
 Starts a clear memory thread.
 
 <MemberHeading id="getrayintersectionellipsoid" depth="3" name="getRayIntersectionEllipsoid" sig="getRayIntersectionEllipsoid(ray: Ray): Vec3 | undefined" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2461" sourceLabel="Planet.ts:2461" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2459" sourceLabel="Planet.ts:2459" />
 
 Returns ray vector hit ellipsoid coordinates. If the ray doesn't hit ellipsoid, it returns 'undefined'.
 
@@ -413,7 +413,7 @@ Returns ray vector hit ellipsoid coordinates. If the ray doesn't hit ellipsoid, 
 ): Vec3 | undefined"
 />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2471" sourceLabel="Planet.ts:2471" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2469" sourceLabel="Planet.ts:2469" />
 
 Project screen coordinates to the planet ellipsoid.
 
@@ -427,7 +427,7 @@ Project screen coordinates to the planet ellipsoid.
 
 <MemberHeading id="getlonlatfrompixelellipsoid" depth="3" name="getLonLatFromPixelEllipsoid" sig="getLonLatFromPixelEllipsoid(px: Vec2): LonLat | undefined" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2482" sourceLabel="Planet.ts:2482" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2480" sourceLabel="Planet.ts:2480" />
 
 Project screen coordinates to the planet ellipsoid.
 
@@ -441,7 +441,7 @@ Project screen coordinates to the planet ellipsoid.
 
 <MemberHeading id="getcartesianfrommouseterrain" depth="3" name="getCartesianFromMouseTerrain" sig="getCartesianFromMouseTerrain(): Vec3 | undefined" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2494" sourceLabel="Planet.ts:2494" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2492" sourceLabel="Planet.ts:2492" />
 
 Returns mouse position cartesian coordinates on the current terrain.
 
@@ -451,7 +451,7 @@ Returns mouse position cartesian coordinates on the current terrain.
 
 <MemberHeading id="getraydistanceterrain" depth="3" name="getRayDistanceTerrain" sig="getRayDistanceTerrain(ray: Ray): number" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2513" sourceLabel="Planet.ts:2513" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2511" sourceLabel="Planet.ts:2511" />
 
 Returns the distance along the ray to where it first hits the terrain, as it is drawn, or Infinity when it hits no terrain. The distance is in lengths of ray.direction, so it is in metres for a normalized ray such as camera.getRay(x, y). Only the terrain segments rendered in the last frame are taken into account, and nothing but the terrain: unlike getDistanceFromPixel, it does not see 3D objects and does not use the depth buffer.
 
@@ -473,7 +473,7 @@ Returns the distance along the ray to where it first hits the terrain, as it is 
 ): Vec3 | undefined"
 />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2583" sourceLabel="Planet.ts:2583" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2581" sourceLabel="Planet.ts:2581" />
 
 Returns where the ray first hits the terrain, as it is drawn, or undefined when it hits no terrain. Only the terrain segments rendered in the last frame are taken into account, see getRayDistanceTerrain.
 
@@ -495,7 +495,7 @@ Returns where the ray first hits the terrain, as it is drawn, or undefined when 
 ): Vec3 | undefined"
 />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2601" sourceLabel="Planet.ts:2601" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2599" sourceLabel="Planet.ts:2599" />
 
 Returns screen coordinates cartesian coordinates on the current terrain. position or null if input coordinates is outside the planet.
 
@@ -516,7 +516,7 @@ Returns screen coordinates cartesian coordinates on the current terrain. positio
 ): LonLat | undefined"
 />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2617" sourceLabel="Planet.ts:2617" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2615" sourceLabel="Planet.ts:2615" />
 
 Returns geodetic coordinates on the current terrain planet by its screen coordinates. position or null if input coordinates is outside the planet.
 
@@ -530,7 +530,7 @@ Returns geodetic coordinates on the current terrain planet by its screen coordin
 
 <MemberHeading id="getpixelfromcartesian" depth="3" name="getPixelFromCartesian" sig="getPixelFromCartesian(coords: Vec3): Vec2" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2630" sourceLabel="Planet.ts:2630" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2628" sourceLabel="Planet.ts:2628" />
 
 Project cartesian coordinates to screen space.
 
@@ -544,7 +544,7 @@ Project cartesian coordinates to screen space.
 
 <MemberHeading id="getpixelfromlonlat" depth="3" name="getPixelFromLonLat" sig="getPixelFromLonLat(lonlat: LonLat): Vec2 | undefined" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2640" sourceLabel="Planet.ts:2640" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2638" sourceLabel="Planet.ts:2638" />
 
 Project geodetic coordinates to screen space.
 
@@ -565,7 +565,7 @@ Project geodetic coordinates to screen space.
 ): number | undefined"
 />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2653" sourceLabel="Planet.ts:2653" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2651" sourceLabel="Planet.ts:2651" />
 
 Returns distance from an active (screen) camera to the planet ellipsoid.
 
@@ -579,7 +579,7 @@ Returns distance from an active (screen) camera to the planet ellipsoid.
 
 <MemberHeading id="getdistancefrompixel" depth="3" name="getDistanceFromPixel" sig="getDistanceFromPixel(px: Vec2 | IBaseInputState): number" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2669" sourceLabel="Planet.ts:2669" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2667" sourceLabel="Planet.ts:2667" />
 
 Returns distance from active (screen) camera to the planet terrain by screen coordinates.
 
@@ -593,7 +593,7 @@ Returns distance from active (screen) camera to the planet terrain by screen coo
 
 <MemberHeading id="viewextent" depth="3" name="viewExtent" sig="viewExtent(extent: Extent)" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2678" sourceLabel="Planet.ts:2678" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2676" sourceLabel="Planet.ts:2676" />
 
 Sets camera to the planet geographical extent.
 
@@ -603,7 +603,7 @@ Sets camera to the planet geographical extent.
 
 <MemberHeading id="viewextentarr" depth="3" name="viewExtentArr" sig="viewExtentArr(extentArr: Array.<number>)" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2692" sourceLabel="Planet.ts:2692" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2690" sourceLabel="Planet.ts:2690" />
 
 Fits camera position for the view extent.
 
@@ -613,7 +613,7 @@ Fits camera position for the view extent.
 
 <MemberHeading id="getextent" depth="3" name="getExtent" sig="getExtent(): Extent" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2701" sourceLabel="Planet.ts:2701" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2699" sourceLabel="Planet.ts:2699" />
 
 Gets current camera view extent.
 
@@ -623,7 +623,7 @@ Gets current camera view extent.
 
 <MemberHeading id="getviewextent" depth="3" name="getViewExtent" sig="getViewExtent(): Extent" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2738" sourceLabel="Planet.ts:2738" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2736" sourceLabel="Planet.ts:2736" />
 
 Returns currently cached quadtree view extent.
 
@@ -633,7 +633,7 @@ Returns currently cached quadtree view extent.
 
 <MemberHeading id="viewlonlat" depth="3" name="viewLonLat" sig="viewLonLat(lonlat: LonLat, lookLonLat?: LonLat, up?: Vec3)" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2749" sourceLabel="Planet.ts:2749" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2747" sourceLabel="Planet.ts:2747" />
 
 Sets camera to the planet geographical position.
 
@@ -654,7 +654,7 @@ Sets camera to the planet geographical position.
 )"
 />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2760" sourceLabel="Planet.ts:2760" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2758" sourceLabel="Planet.ts:2758" />
 
 Fly active camera to the view extent.
 
@@ -666,7 +666,7 @@ Fly active camera to the view extent.
 
 <MemberHeading id="flycartesian" depth="3" name="flyCartesian" sig="flyCartesian(cartesian: Vec3, params: IPlanetFlyCartesianParams)" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2770" sourceLabel="Planet.ts:2770" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2768" sourceLabel="Planet.ts:2768" />
 
 Fly camera to the point.
 
@@ -677,7 +677,7 @@ Fly camera to the point.
 
 <MemberHeading id="flylonlat" depth="3" name="flyLonLat" sig="flyLonLat(lonlat: LonLat, params: IPlanetFlyCartesianParams)" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2780" sourceLabel="Planet.ts:2780" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2778" sourceLabel="Planet.ts:2778" />
 
 Fly camera to the geodetic position.
 
@@ -688,13 +688,13 @@ Fly camera to the geodetic position.
 
 <MemberHeading id="stopflying" depth="3" name="stopFlying" sig="stopFlying()" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2788" sourceLabel="Planet.ts:2788" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2786" sourceLabel="Planet.ts:2786" />
 
 Stop current flight.
 
 <MemberHeading id="updatebillboardstexcoords" depth="3" name="updateBillboardsTexCoords" sig="updateBillboardsTexCoords()" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2796" sourceLabel="Planet.ts:2796" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2794" sourceLabel="Planet.ts:2794" />
 
 Refreshes billboard texture coordinates for all visible entity collections.
 
@@ -708,7 +708,7 @@ Refreshes billboard texture coordinates for all visible entity collections.
 ): Vec3 | undefined"
 />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2822" sourceLabel="Planet.ts:2822" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2820" sourceLabel="Planet.ts:2820" />
 
 Finds terrain point under an entity in currently rendered segments.
 
@@ -731,7 +731,7 @@ Finds terrain point under an entity in currently rendered segments.
 ): number | undefined"
 />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2840" sourceLabel="Planet.ts:2840" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2838" sourceLabel="Planet.ts:2838" />
 
 Finds terrain point under a cartesian point.
 
@@ -746,7 +746,7 @@ Finds terrain point under a cartesian point.
 
 <MemberHeading id="getheightdefault" depth="3" name="getHeightDefault" sig="getHeightDefault(lonLat: LonLat): Promise.<number>" />
 
-<MemberMeta badges="async" sourceHref="/source/scene/planet-ts/#L2868" sourceLabel="Planet.ts:2868" />
+<MemberMeta badges="async" sourceHref="/source/scene/planet-ts/#L2866" sourceLabel="Planet.ts:2866" />
 
 Returns terrain height at the given coordinates in default terrain datum.
 
@@ -760,7 +760,7 @@ Returns terrain height at the given coordinates in default terrain datum.
 
 <MemberHeading id="getheightaboveell" depth="3" name="getHeightAboveELL" sig="getHeightAboveELL(lonLat: LonLat): Promise.<number>" />
 
-<MemberMeta badges="async" sourceHref="/source/scene/planet-ts/#L2886" sourceLabel="Planet.ts:2886" />
+<MemberMeta badges="async" sourceHref="/source/scene/planet-ts/#L2884" sourceLabel="Planet.ts:2884" />
 
 Returns terrain height above ellipsoid at the given coordinates.
 
@@ -774,13 +774,13 @@ Returns terrain height above ellipsoid at the given coordinates.
 
 <MemberHeading id="onremove" depth="3" name="onremove" sig="onremove()" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2902" sourceLabel="Planet.ts:2902" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2900" sourceLabel="Planet.ts:2900" />
 
 Handles node detachment and frees runtime terrain data.
 
 <MemberHeading id="destroy" depth="3" name="destroy" sig="destroy()" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L2916" sourceLabel="Planet.ts:2916" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L2914" sourceLabel="Planet.ts:2914" />
 
 **Overrides:&#x20;**`Scene#destroy`
 
@@ -1117,7 +1117,7 @@ Returns attached terrain providers snapshot.
 
 <MemberHeading id="atmospherecontrol" depth="3" name="atmosphereControl" sig="atmosphereControl" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L1155" sourceLabel="Planet.ts:1155" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L1153" sourceLabel="Planet.ts:1153" />
 
 Returns atmosphere control instance bound to the planet.
 

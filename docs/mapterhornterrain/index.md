@@ -310,7 +310,7 @@ Returns the highest terrain point over the ellipsoid with the terrain height fac
 
 <MemberHeading id="getcacheinfo" depth="3" name="getCacheInfo" sig="getCacheInfo(): ITerrainCacheInfo | null" />
 
-<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L379" sourceLabel="EmptyTerrain.ts:379" />
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L389" sourceLabel="EmptyTerrain.ts:389" />
 
 _Inherited from `EmptyTerrain#getCacheInfo`_
 
