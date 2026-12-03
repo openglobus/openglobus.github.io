@@ -358,7 +358,7 @@ Returns the distance from the active (screen) camera to the 3d-surface using the
 ): Vec3 | undefined"
 />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2238" sourceLabel="Renderer.ts:2238" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2240" sourceLabel="Renderer.ts:2240" />
 
 Returns 3d coordinates from screen coordinates
 
@@ -372,13 +372,13 @@ Returns 3d coordinates from screen coordinates
 
 <MemberHeading id="start" depth="3" name="start" sig="start()" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2305" sourceLabel="Renderer.ts:2305" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2308" sourceLabel="Renderer.ts:2308" />
 
 Function starts renderer
 
 <MemberHeading id="addprogram" depth="3" name="addProgram" sig="addProgram(program: ShaderProgram)" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2402" sourceLabel="Renderer.ts:2402" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2405" sourceLabel="Renderer.ts:2405" />
 
 Adds a shader program to the renderer if it has not been added yet.
 
@@ -388,7 +388,7 @@ Adds a shader program to the renderer if it has not been added yet.
 
 <MemberHeading id="addprograms" depth="3" name="addPrograms" sig="addPrograms(...programs: ShaderProgram | Array.<ShaderProgram>)" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2413" sourceLabel="Renderer.ts:2413" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2416" sourceLabel="Renderer.ts:2416" />
 
 Adds one or more programs to the renderer. Supports both individual programs and nested program arrays.
 
@@ -398,7 +398,7 @@ Adds one or more programs to the renderer. Supports both individual programs and
 
 <MemberHeading id="addshaders" depth="3" name="addShaders" sig="addShaders(...programs: ShaderProgram | Array.<ShaderProgram>)" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2428" sourceLabel="Renderer.ts:2428" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2431" sourceLabel="Renderer.ts:2431" />
 
 Alias for `Renderer.addPrograms`.
 

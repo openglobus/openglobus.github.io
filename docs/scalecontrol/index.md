@@ -7,7 +7,7 @@ description: Planet zoom buttons control.
 
 # ScaleControl
 
-<SourceLink href="/source/control/scalecontrol-ts/#L26" label="ScaleControl.ts:26" />
+<SourceLink href="/source/control/scalecontrol-ts/#L27" label="ScaleControl.ts:27" />
 
 Planet zoom buttons control.
 
