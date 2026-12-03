@@ -77,7 +77,7 @@ Returns the height under the point from the zoom tile heights, they are made for
 
 <MemberHeading id="getsegmentheights" depth="3" name="_getSegmentHeights" sig="_getSegmentHeights()" />
 
-<MemberMeta sourceHref="/source/terrain/proceduralterrain-ts/#L259" sourceLabel="ProceduralTerrain.ts:259" />
+<MemberMeta sourceHref="/source/terrain/proceduralterrain-ts/#L263" sourceLabel="ProceduralTerrain.ts:263" />
 
 _Inherited from `ProceduralTerrain#_getSegmentHeights`_
 
@@ -87,7 +87,7 @@ Returns the segment heights, or the promise of them while they are made. Every t
 
 <MemberHeading id="getlevelheights" depth="3" name="_getLevelHeights" sig="_getLevelHeights()" />
 
-<MemberMeta sourceHref="/source/terrain/proceduralterrain-ts/#L301" sourceLabel="ProceduralTerrain.ts:301" />
+<MemberMeta sourceHref="/source/terrain/proceduralterrain-ts/#L305" sourceLabel="ProceduralTerrain.ts:305" />
 
 _Inherited from `ProceduralTerrain#_getLevelHeights`_
 
@@ -97,7 +97,7 @@ Returns the subdivision level heights of the maxNativeZoom segment, made of its 
 
 <MemberHeading id="getnativesegment" depth="3" name="_getNativeSegment" sig="_getNativeSegment()" />
 
-<MemberMeta sourceHref="/source/terrain/proceduralterrain-ts/#L337" sourceLabel="ProceduralTerrain.ts:337" />
+<MemberMeta sourceHref="/source/terrain/proceduralterrain-ts/#L341" sourceLabel="ProceduralTerrain.ts:341" />
 
 _Inherited from `ProceduralTerrain#_getNativeSegment`_
 
@@ -107,7 +107,7 @@ Returns the maxNativeZoom segment of the deeper segment, out of the quad tree fo
 
 <MemberHeading id="togridheights" depth="3" name="_toGridHeights" sig="_toGridHeights()" />
 
-<MemberMeta sourceHref="/source/terrain/proceduralterrain-ts/#L377" sourceLabel="ProceduralTerrain.ts:377" />
+<MemberMeta sourceHref="/source/terrain/proceduralterrain-ts/#L381" sourceLabel="ProceduralTerrain.ts:381" />
 
 _Inherited from `ProceduralTerrain#_toGridHeights`_
 

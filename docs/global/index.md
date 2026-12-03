@@ -492,67 +492,73 @@ Creates entity instance array.
 
 <MemberHeading id="parsecolor" depth="3" name="parseColor" sig="parseColor()" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/colorscale-ts/#L531" sourceLabel="ColorScale.ts:531" />
+<MemberMeta sourceHref="/source/layer/geotiff/colorscale-ts/#L534" sourceLabel="ColorScale.ts:534" />
 
 Parses a hex, rgb, or named color string into RGBA \[0..255] values.
 
 <MemberHeading id="buildcolorlut" depth="3" name="buildColorLUT" sig="buildColorLUT()" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/colorscale-ts/#L572" sourceLabel="ColorScale.ts:572" />
+<MemberMeta sourceHref="/source/layer/geotiff/colorscale-ts/#L575" sourceLabel="ColorScale.ts:575" />
 
 Builds a 256-color RGBA Lookup Table (Uint8Array of size 1024) from render options.
 
 <MemberHeading id="parsenodatavalue" depth="3" name="parseNoDataValue" sig="parseNoDataValue()" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/colorscale-ts/#L655" sourceLabel="ColorScale.ts:655" />
+<MemberMeta sourceHref="/source/layer/geotiff/colorscale-ts/#L658" sourceLabel="ColorScale.ts:658" />
 
 Parses and normalizes a nodata value from various representations (number, null, string "NaN", NaN, etc.).
 
 <MemberHeading id="isnodata" depth="3" name="isNoData" sig="isNoData()" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/colorscale-ts/#L674" sourceLabel="ColorScale.ts:674" />
+<MemberMeta sourceHref="/source/layer/geotiff/colorscale-ts/#L677" sourceLabel="ColorScale.ts:677" />
 
 Checks if a raster value represents NoData, taking NaN, null, and float precision into account.
 
 <MemberHeading id="getfastnodatachecker" depth="3" name="getFastNoDataChecker" sig="getFastNoDataChecker()" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/colorscale-ts/#L689" sourceLabel="ColorScale.ts:689" />
+<MemberMeta sourceHref="/source/layer/geotiff/colorscale-ts/#L692" sourceLabel="ColorScale.ts:692" />
 
 Returns a high-performance nodata checking predicate for inner pixel loops.
 
 <MemberHeading id="getrasterminmax" depth="3" name="getRasterMinMax" sig="getRasterMinMax()" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/colorscale-ts/#L707" sourceLabel="ColorScale.ts:707" />
+<MemberMeta sourceHref="/source/layer/geotiff/colorscale-ts/#L710" sourceLabel="ColorScale.ts:710" />
 
 Calculates min and max from a raster array, ignoring NaN and NoData.
 
 <MemberHeading id="createimagedata" depth="3" name="createImageData" sig="createImageData()" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/colorscale-ts/#L733" sourceLabel="ColorScale.ts:733" />
+<MemberMeta sourceHref="/source/layer/geotiff/colorscale-ts/#L736" sourceLabel="ColorScale.ts:736" />
 
 Creates an ImageData instance with fallback for non-browser/worker/test environments.
 
 <MemberHeading id="rendersinglebandtoimagedata" depth="3" name="renderSingleBandToImageData" sig="renderSingleBandToImageData()" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/colorscale-ts/#L748" sourceLabel="ColorScale.ts:748" />
+<MemberMeta sourceHref="/source/layer/geotiff/colorscale-ts/#L751" sourceLabel="ColorScale.ts:751" />
 
 Renders a single band raster to an ImageData using a color LUT.
 
 <MemberHeading id="rendermultibandtoimagedata" depth="3" name="renderMultiBandToImageData" sig="renderMultiBandToImageData()" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/colorscale-ts/#L813" sourceLabel="ColorScale.ts:813" />
+<MemberMeta sourceHref="/source/layer/geotiff/colorscale-ts/#L816" sourceLabel="ColorScale.ts:816" />
 
 Renders 3 separate band arrays into an RGB ImageData.
 
 <MemberHeading id="renderrgbrasterstoimagedata" depth="3" name="renderRgbRastersToImageData" sig="renderRgbRastersToImageData()" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/colorscale-ts/#L913" sourceLabel="ColorScale.ts:913" />
+<MemberMeta sourceHref="/source/layer/geotiff/colorscale-ts/#L916" sourceLabel="ColorScale.ts:916" />
 
 Converts raw RGB/RGBA raster array(s) directly to an ImageData.
 
+<MemberHeading id="geturlfailurereason" depth="3" name="getUrlFailureReason" sig="getUrlFailureReason()" />
+
+<MemberMeta badges="async" sourceHref="/source/layer/geotiff/geotiffreader-ts/#L65" sourceLabel="GeoTIFFReader.ts:65" />
+
+Finds why a url failed to open, geotiff tells only "Request failed".
+
 <MemberHeading id="parsecrscode" depth="3" name="parseCrsCode" sig="parseCrsCode()" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/geotiffreader-ts/#L104" sourceLabel="GeoTIFFReader.ts:104" />
+<MemberMeta sourceHref="/source/layer/geotiff/geotiffreader-ts/#L142" sourceLabel="GeoTIFFReader.ts:142" />
 
 Returns the EPSG code of the crs option: a number, "2193", "EPSG:2193" or "urn:ogc:def:crs:EPSG::2193". Another string is a proj4 or WKT definition, it has no code.
 
@@ -2259,67 +2265,67 @@ Triggered when touch enter picking an object.
 
 <MemberHeading id="draw" depth="3" name="draw" sig="draw" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2940" sourceLabel="Planet.ts:2940" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2941" sourceLabel="Planet.ts:2941" />
 
 Triggered before globe frame begins to render.
 
 <MemberHeading id="layeradd" depth="3" name="layeradd" sig="layeradd" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2946" sourceLabel="Planet.ts:2946" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2947" sourceLabel="Planet.ts:2947" />
 
 Triggered when a layer is added to the planet.
 
 <MemberHeading id="baselayerchange" depth="3" name="baselayerchange" sig="baselayerchange" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2952" sourceLabel="Planet.ts:2952" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2953" sourceLabel="Planet.ts:2953" />
 
 Triggered when the base layer changes.
 
 <MemberHeading id="layerremove" depth="3" name="layerremove" sig="layerremove" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2958" sourceLabel="Planet.ts:2958" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2959" sourceLabel="Planet.ts:2959" />
 
 Triggered when a layer is removed from the planet.
 
 <MemberHeading id="layervisibilitychange" depth="3" name="layervisibilitychange" sig="layervisibilitychange" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2964" sourceLabel="Planet.ts:2964" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2965" sourceLabel="Planet.ts:2965" />
 
 Triggered when layer visibility changes.
 
 <MemberHeading id="rendercompleted" depth="3" name="rendercompleted" sig="rendercompleted" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2970" sourceLabel="Planet.ts:2970" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2971" sourceLabel="Planet.ts:2971" />
 
 Triggered when all data is loaded.
 
 <MemberHeading id="terraincompleted" depth="3" name="terraincompleted" sig="terraincompleted" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2976" sourceLabel="Planet.ts:2976" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2977" sourceLabel="Planet.ts:2977" />
 
 Triggered when all terrain data is loaded.
 
 <MemberHeading id="layerloadend" depth="3" name="layerloadend" sig="layerloadend" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2982" sourceLabel="Planet.ts:2982" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2983" sourceLabel="Planet.ts:2983" />
 
 Triggered when layer data finishes loading.
 
 <MemberHeading id="terrainadd" depth="3" name="terrainadd" sig="terrainadd" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2988" sourceLabel="Planet.ts:2988" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2989" sourceLabel="Planet.ts:2989" />
 
 Triggered when a terrain provider is added to the planet.
 
 <MemberHeading id="terrainremove" depth="3" name="terrainremove" sig="terrainremove" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2994" sourceLabel="Planet.ts:2994" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2995" sourceLabel="Planet.ts:2995" />
 
 Triggered when a terrain provider is removed from the planet.
 
 <MemberHeading id="terrainchange" depth="3" name="terrainchange" sig="terrainchange" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L3000" sourceLabel="Planet.ts:3000" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L3001" sourceLabel="Planet.ts:3001" />
 
 Triggered when the current terrain provider changes.
 
@@ -2581,51 +2587,57 @@ Grid points closer to a ring than this part of the step are left out, a point on
 
 <MemberHeading id="gridminsize" depth="3" name="GRID_MIN_SIZE" sig="GRID_MIN_SIZE" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/geotiffreader-ts/#L29" sourceLabel="GeoTIFFReader.ts:29" />
+<MemberMeta sourceHref="/source/layer/geotiff/geotiffreader-ts/#L30" sourceLabel="GeoTIFFReader.ts:30" />
 
 Sampling grid of a tile, source pixel positions are interpolated between its nodes.
 
 <MemberHeading id="gridmaxsize" depth="3" name="GRID_MAX_SIZE" sig="GRID_MAX_SIZE" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/geotiffreader-ts/#L44" sourceLabel="GeoTIFFReader.ts:44" />
+<MemberMeta sourceHref="/source/layer/geotiff/geotiffreader-ts/#L45" sourceLabel="GeoTIFFReader.ts:45" />
 
 Finest grid, reached only by tiles that span a large part of the globe.
 
 <MemberHeading id="gridmaxerror" depth="3" name="GRID_MAX_ERROR" sig="GRID_MAX_ERROR" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/geotiffreader-ts/#L49" sourceLabel="GeoTIFFReader.ts:49" />
+<MemberMeta sourceHref="/source/layer/geotiff/geotiffreader-ts/#L50" sourceLabel="GeoTIFFReader.ts:50" />
 
 Allowed interpolation error between the grid nodes, in tile pixels.
 
 <MemberHeading id="blocksize" depth="3" name="BLOCK_SIZE" sig="BLOCK_SIZE" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/geotiffreader-ts/#L54" sourceLabel="GeoTIFFReader.ts:54" />
+<MemberMeta sourceHref="/source/layer/geotiff/geotiffreader-ts/#L55" sourceLabel="GeoTIFFReader.ts:55" />
 
 Size of a cached byte range of a remote file.
 
 <MemberHeading id="blockcachebytes" depth="3" name="BLOCK_CACHE_BYTES" sig="BLOCK_CACHE_BYTES" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/geotiffreader-ts/#L59" sourceLabel="GeoTIFFReader.ts:59" />
+<MemberMeta sourceHref="/source/layer/geotiff/geotiffreader-ts/#L60" sourceLabel="GeoTIFFReader.ts:60" />
 
 Memory taken by cached byte ranges, the default cacheSize is derived from it.
 
 <MemberHeading id="windowtolerance" depth="3" name="WINDOW_TOLERANCE" sig="WINDOW_TOLERANCE" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/geotiffreader-ts/#L71" sourceLabel="GeoTIFFReader.ts:71" />
+<MemberMeta sourceHref="/source/layer/geotiff/geotiffreader-ts/#L109" sourceLabel="GeoTIFFReader.ts:109" />
 
 Reading optimization in source pixels. The projected tile edge on a pixel edge lands a bit off it, so the window takes the next pixel row or column, and the next TIFF tiles are read and decoded too. The tolerance keeps the window on the tile pixels, the heights and colors are the same without it.
 
 <MemberHeading id="point" depth="3" name="_point" sig="_point" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/geotiffreader-ts/#L80" sourceLabel="GeoTIFFReader.ts:80" />
+<MemberMeta sourceHref="/source/layer/geotiff/geotiffreader-ts/#L118" sourceLabel="GeoTIFFReader.ts:118" />
 
 Writes the lon/lat of the tile point to out: x goes from the west side to the east one, y from the north side to the south one, both from 0 to 1.
 
 <MemberHeading id="convertedphotometrics" depth="3" name="CONVERTED_PHOTOMETRICS" sig="CONVERTED_PHOTOMETRICS" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/geotiffreader-ts/#L94" sourceLabel="GeoTIFFReader.ts:94" />
+<MemberMeta sourceHref="/source/layer/geotiff/geotiffreader-ts/#L132" sourceLabel="GeoTIFFReader.ts:132" />
 
 Photometric interpretations that do not store RGB in the samples: CMYK, YCbCr and CIELab. JPEG compressed imagery is usually YCbCr.
+
+<MemberHeading id="magmargba" depth="3" name="MAGMA_RGBA" sig="MAGMA_RGBA" />
+
+<MemberMeta sourceHref="/source/layer/geotiff/matplotlibcolorscales-ts/#L7" sourceLabel="MatplotlibColorScales.ts:7" />
+
+Matplotlib magma and plasma by Nathaniel J. Smith and Stefan van der Walt. Source: https\://github.com/BIDS/colormap/blob/bc549477db0c12b54a5928087552ad2cf274980f/colormaps.py Released under CC0: https\://creativecommons.org/publicdomain/zero/1.0/. RGB samples are rounded to 8-bit values; the opaque alpha channel is added.
 
 <MemberHeading id="wgs84a" depth="3" name="WGS84_A" sig="WGS84_A" />
 

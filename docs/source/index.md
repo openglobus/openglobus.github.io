@@ -148,6 +148,7 @@ kind: guide
 - [layer/geotiff/ColorScale.ts](/source/layer/geotiff/colorscale-ts/)
 - [layer/geotiff/GeoTIFFReader.ts](/source/layer/geotiff/geotiffreader-ts/)
 - [layer/geotiff/index.ts](/source/layer/geotiff/index-ts/)
+- [layer/geotiff/MatplotlibColorScales.ts](/source/layer/geotiff/matplotlibcolorscales-ts/)
 - [layer/geotiff/MultiGeoTIFFReader.ts](/source/layer/geotiff/multigeotiffreader-ts/)
 - [layer/geotiff/types.ts](/source/layer/geotiff/types-ts/)
 - [layer/geotiff/utm.ts](/source/layer/geotiff/utm-ts/)
