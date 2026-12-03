@@ -440,6 +440,218 @@ Triangulates a polygon with no edge longer than the step, for the cube tiles.
 
 - `Object`
 
+<MemberHeading id="setogurl" depth="3" name="setOgUrl" sig="setOgUrl()" />
+
+<MemberMeta sourceHref="/source/extensions/load-ts/#L30" sourceLabel="load.ts:30" />
+
+<MemberHeading
+  id="checkintegrity"
+  depth="3"
+  name="checkIntegrity"
+  sig="checkIntegrity(
+	data: ArrayBuffer,
+	integrity: string,
+): Promise.<boolean>"
+/>
+
+<MemberMeta badges="async" sourceHref="/source/extensions/load-ts/#L46" sourceLabel="load.ts:46" />
+
+Checks the data against a subresource integrity string, e.g. "sha384-...".
+
+**Parameters**
+
+- `data` (ArrayBuffer) — Data.
+- `integrity` (string) — Integrity, several hashes separated by a space.
+
+**Returns**
+
+- `Promise.<boolean>`
+
+<MemberHeading id="replaceogimport" depth="3" name="replaceOgImport" sig="replaceOgImport(code: string, url: string): string" />
+
+<MemberMeta sourceHref="/source/extensions/load-ts/#L67" sourceLabel="load.ts:67" />
+
+Points the "@openglobus/og" imports of the module code to the url.
+
+**Parameters**
+
+- `code` (string) — Module code.
+- `url` (string) — Openglobus module url.
+
+**Returns**
+
+- `string`
+
+<MemberHeading id="getogshim" depth="3" name="getOgShim" sig="getOgShim(og: Object): string" />
+
+<MemberMeta sourceHref="/source/extensions/load-ts/#L79" sourceLabel="load.ts:79" />
+
+Module that reexports the given og, so the extension takes the classes of the app.
+
+**Parameters**
+
+- `og` (Object) — Openglobus module.
+
+**Returns**
+
+- `string`
+
+<MemberHeading
+  id="loadextension"
+  depth="3"
+  name="loadExtension"
+  sig="loadExtension(
+	url: string,
+	options?: ILoadOptions,
+	importModule?: function,
+): Promise.<IExtension>"
+/>
+
+<MemberMeta badges="async" sourceHref="/source/extensions/load-ts/#L112" sourceLabel="load.ts:112" />
+
+Fetches the extension module, checks its integrity and imports it with the og of the app.
+
+**Parameters**
+
+- `url` (string) — Module url.
+- `options` (ILoadOptions, optional) — Integrity and og.
+- `importModule` (function, optional) — Module import, for tests.
+
+**Returns**
+
+- `Promise.<IExtension>`
+
+<MemberHeading id="defineextension" depth="3" name="defineExtension" sig="defineExtension(extension: IExtension): IExtension" />
+
+<MemberMeta sourceHref="/source/extensions/registry-ts/#L36" sourceLabel="registry.ts:36" />
+
+Declares an extension.
+
+**Parameters**
+
+- `extension` (IExtension) — Extension definition.
+
+**Returns**
+
+- `IExtension`
+
+**Example**
+
+```js
+export default defineExtension({
+    id: "demo.hello",
+    extensionApi: "^1",
+    activate() {
+        console.log("Hello, world!");
+    },
+    deactivate() {
+        console.log("Goodbye, world!");
+    }
+});
+```
+
+<MemberHeading id="useextension" depth="3" name="useExtension" sig="useExtension(extension: IExtension)" />
+
+<MemberMeta sourceHref="/source/extensions/registry-ts/#L57" sourceLabel="registry.ts:57" />
+
+Adds the extension to every globe on the page, the existing ones too.
+
+**Parameters**
+
+- `extension` (IExtension) — Extension.
+
+**Example**
+
+```js
+useExtension(hello);
+const globe = new Globe({ target: "map" }); // hello is active here
+```
+
+<MemberHeading id="getusedextensions" depth="3" name="getUsedExtensions" sig="getUsedExtensions(): Array.<IExtension>" />
+
+<MemberMeta sourceHref="/source/extensions/registry-ts/#L79" sourceLabel="registry.ts:79" />
+
+Extensions added with useExtension.
+
+**Returns**
+
+- `Array.<IExtension>`
+
+<MemberHeading id="onuseextension" depth="3" name="onUseExtension" sig="onUseExtension()" />
+
+<MemberMeta sourceHref="/source/extensions/registry-ts/#L90" sourceLabel="registry.ts:90" />
+
+<MemberHeading id="clearusedextensions" depth="3" name="clearUsedExtensions" sig="clearUsedExtensions()" />
+
+<MemberMeta sourceHref="/source/extensions/registry-ts/#L95" sourceLabel="registry.ts:95" />
+
+<MemberHeading id="parseversion" depth="3" name="parseVersion" sig="parseVersion(v: string): Array | null" />
+
+<MemberMeta sourceHref="/source/extensions/semver-ts/#L44" sourceLabel="semver.ts:44" />
+
+Parses a version, returns null when it is not a full semver version.
+
+**Parameters**
+
+- `v` (string) — Version, e.g. "1.2.3-rc.1".
+
+**Returns**
+
+- `Array | null`
+
+<MemberHeading id="compareversions" depth="3" name="compareVersions" sig="compareVersions(a: string, b: string): number" />
+
+<MemberMeta sourceHref="/source/extensions/semver-ts/#L66" sourceLabel="semver.ts:66" />
+
+Compares two versions, returns a negative number, zero or a positive number.
+
+**Parameters**
+
+- `a` (string) — Version.
+- `b` (string) — Version.
+
+**Returns**
+
+- `number`
+
+<MemberHeading id="desugar" depth="3" name="desugar" sig="desugar()" />
+
+<MemberMeta sourceHref="/source/extensions/semver-ts/#L65" sourceLabel="semver.ts:65" />
+
+One comparator like "^1.2", ">=1.0.0-rc.1" or "1.x" to the list of plain comparators.
+
+<MemberHeading
+  id="satisfies"
+  depth="3"
+  name="satisfies"
+  sig="satisfies(
+	version: string,
+	range: string,
+	includePrerelease?: boolean,
+): boolean"
+/>
+
+<MemberMeta sourceHref="/source/extensions/semver-ts/#L142" sourceLabel="semver.ts:142" />
+
+Checks the version against the range. Supports ^, \~, >=, >, \<=, \<, =, x-ranges, a space as AND and || as OR. A prerelease version matches only the comparators with a prerelease of the same major.minor.patch, as npm does, unless includePrerelease is set.
+
+**Parameters**
+
+- `version` (string) — Version.
+- `range` (string) — Range.
+- `includePrerelease` (boolean, optional, default: false) — Prerelease versions match any range.
+
+**Returns**
+
+- `boolean`
+
+**Example**
+
+```js
+satisfies("1.2.3", "^1.0.0 || ^2.0.0"); // true
+satisfies("1.0.0-rc.49", ">=1.0.0-rc.9"); // true
+```
+
 <MemberHeading
   id="getcubefaceextents"
   depth="3"
@@ -1223,7 +1435,7 @@ Registers the CRS in `proj4`, taking its definition from epsg.io. Returns whethe
 
 <MemberHeading id="normalizehdrformat" depth="3" name="normalizeHdrFormat" sig="normalizeHdrFormat(format?: string): HdrFormat" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L53" sourceLabel="Renderer.ts:53" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L56" sourceLabel="Renderer.ts:56" />
 
 The hdrFormat option as a supported format, RGBA16F when it is missing or unknown.
 
@@ -2585,6 +2797,33 @@ Longest segment of a line or a polygon edge on the cube, in degrees.
 
 Grid points closer to a ring than this part of the step are left out, a point on a ring edge would stop the edge from being constrained.
 
+<MemberHeading id="ogkey" depth="3" name="OG_KEY" sig="OG_KEY" />
+
+<MemberMeta sourceHref="/source/extensions/load-ts/#L15" sourceLabel="load.ts:15" />
+
+Extension module loading options.
+
+**Properties**
+
+- `integrity` (string, optional) — Hash of the module file, load fails if the file was changed on the server.
+- `og` (object, optional) — Openglobus module of the app, import \* as og from "@openglobus/og".
+
+**Example**
+
+```js
+// The ruler 1.0.0 was checked and its hash saved. If someone replaces the file on the CDN,
+// load rejects with "doesn't match the integrity" instead of running the new code in the app.
+await globe.extensions.load("https://cdn.example.com/og-ruler@1.0.0/index.js", {
+    integrity: "sha384-..."
+});
+```
+
+<MemberHeading id="extensionapi" depth="3" name="EXTENSION_API" sig="EXTENSION_API: number" />
+
+<MemberMeta sourceHref="/source/extensions/registry-ts/#L8" sourceLabel="registry.ts:8" />
+
+Extension API version, it grows on breaking changes of the API extensions use.
+
 <MemberHeading id="gridminsize" depth="3" name="GRID_MIN_SIZE" sig="GRID_MIN_SIZE" />
 
 <MemberMeta sourceHref="/source/layer/geotiff/geotiffreader-ts/#L30" sourceLabel="GeoTIFFReader.ts:30" />
@@ -2819,7 +3058,7 @@ Gets segment part left to right or up to down offset against neighbor side. Wher
 
 <MemberHeading id="hdrformats" depth="3" name="HDR_FORMATS" sig="HDR_FORMATS" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L39" sourceLabel="Renderer.ts:39" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L41" sourceLabel="Renderer.ts:41" />
 
 Formats of the forward and HDR render targets, see IRendererParams.hdrFormat.
 

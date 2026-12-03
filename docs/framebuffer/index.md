@@ -39,7 +39,7 @@ Framebuffer initialization.
 
 <MemberHeading id="readpixelbuffers" depth="3" name="readPixelBuffers" sig="readPixelBuffers()" />
 
-<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L218" sourceLabel="Framebuffer.ts:218" />
+<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L226" sourceLabel="Framebuffer.ts:226" />
 
 Synchronously reads all configured async pixel buffers for the current framebuffer state. Use when the same-frame CPU readback is required.
 
@@ -57,7 +57,7 @@ Synchronously reads all configured async pixel buffers for the current framebuff
 )"
 />
 
-<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L376" sourceLabel="Framebuffer.ts:376" />
+<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L387" sourceLabel="Framebuffer.ts:387" />
 
 Gets pixel RGBA color from framebuffer by coordinates.
 
@@ -72,7 +72,7 @@ Gets pixel RGBA color from framebuffer by coordinates.
 
 <MemberHeading id="readallpixels" depth="3" name="readAllPixels" sig="readAllPixels(res: TypedArray, attachmentIndex?: number)" />
 
-<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L398" sourceLabel="Framebuffer.ts:398" />
+<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L409" sourceLabel="Framebuffer.ts:409" />
 
 Reads all pixels(RGBA colors) from framebuffer.
 
@@ -83,7 +83,7 @@ Reads all pixels(RGBA colors) from framebuffer.
 
 <MemberHeading id="getimage" depth="3" name="getImage" sig="getImage(): HTMLImageElement" />
 
-<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L419" sourceLabel="Framebuffer.ts:419" />
+<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L430" sourceLabel="Framebuffer.ts:430" />
 
 Gets JavaScript image that in the framebuffer.
 
@@ -103,7 +103,7 @@ Gets JavaScript image that in the framebuffer.
 ): void"
 />
 
-<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L441" sourceLabel="Framebuffer.ts:441" />
+<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L452" sourceLabel="Framebuffer.ts:452" />
 
 Reads pixel data from the buffer at the specified normalized coordinates.
 

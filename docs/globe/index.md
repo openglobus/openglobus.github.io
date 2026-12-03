@@ -7,7 +7,7 @@ description: Creates a WebGL context with globe.
 
 # Globe
 
-<SourceLink href="/source/globe-ts/#L193" label="Globe.ts:193" />
+<SourceLink href="/source/globe-ts/#L200" label="Globe.ts:200" />
 
 Creates a WebGL context with globe.
 
@@ -83,6 +83,8 @@ globus = new Globe({
   - `options.transparentBackground` (boolean, optional, default: false) — Enables a transparent WebGL canvas background so HTML behind the globe container remains visible.
   - `options.frameOpacity` (number, optional, default: "1.0") — Frame opacity applied by renderer transparency flags.
   - `options.reverseDepth` (boolean, optional, default: true) — Enables reverse-Z depth for the planet camera perspective mode.
+  - `options.extensions` (Array.\<IExtension>, optional) — Extensions, they are activated when the globe starts.
+  - `options.excludeExtensions` (Array.\<string> | boolean, optional) — Ids of the useExtension extensions not used by this globe, true for all of them.
 
 ---
 
@@ -90,13 +92,13 @@ globus = new Globe({
 
 <MemberHeading id="fadein" depth="3" name="fadeIn" sig="fadeIn()" />
 
-<MemberMeta sourceHref="/source/globe-ts/#L500" sourceLabel="Globe.ts:500" />
+<MemberMeta sourceHref="/source/globe-ts/#L520" sourceLabel="Globe.ts:520" />
 
 Starts screen brightness fading in effect by the duration time.
 
 <MemberHeading id="fadeout" depth="3" name="fadeOut" sig="fadeOut()" />
 
-<MemberMeta sourceHref="/source/globe-ts/#L508" sourceLabel="Globe.ts:508" />
+<MemberMeta sourceHref="/source/globe-ts/#L528" sourceLabel="Globe.ts:528" />
 
 Starts screen brightness fading out effect by the duration time.
 
@@ -104,6 +106,12 @@ Starts screen brightness fading out effect by the duration time.
 
 <MemberHeading id="inner" depth="3" name="$inner" sig="$inner: Element" />
 
-<MemberMeta sourceHref="/source/globe-ts/#L246" sourceLabel="Globe.ts:246" />
+<MemberMeta sourceHref="/source/globe-ts/#L253" sourceLabel="Globe.ts:253" />
 
 Dom element where WebGL canvas creates
+
+<MemberHeading id="extensions" depth="3" name="extensions" sig="extensions: ExtensionHost" />
+
+<MemberMeta sourceHref="/source/globe-ts/#L507" sourceLabel="Globe.ts:507" />
+
+Globe extensions, the renderer extensions host.

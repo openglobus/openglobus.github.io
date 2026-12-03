@@ -81,7 +81,7 @@ Levels of the tile of the zoom, they go down to the vertex grid, to maxZoom. Whe
 
 <MemberHeading id="abortloading" depth="3" name="abortLoading" sig="abortLoading()" />
 
-<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L303" sourceLabel="GlobusTerrain.ts:303" />
+<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L313" sourceLabel="GlobusTerrain.ts:313" />
 
 _Inherited from `GlobusTerrain#abortLoading`_
 
@@ -91,7 +91,7 @@ Stop loading.
 
 <MemberHeading id="seturl" depth="3" name="setUrl" sig="setUrl(url: string)" />
 
-<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L314" sourceLabel="GlobusTerrain.ts:314" />
+<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L324" sourceLabel="GlobusTerrain.ts:324" />
 
 _Inherited from `GlobusTerrain#setUrl`_
 
@@ -114,7 +114,7 @@ Default openglobus url template:
 
 <MemberHeading id="setname" depth="3" name="setName" sig="setName(name: string)" />
 
-<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L323" sourceLabel="GlobusTerrain.ts:323" />
+<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L333" sourceLabel="GlobusTerrain.ts:333" />
 
 _Inherited from `GlobusTerrain#setName`_
 
@@ -128,7 +128,7 @@ Sets provider name.
 
 <MemberHeading id="loadterrain" depth="3" name="loadTerrain" sig="loadTerrain(segment: Segment, forceLoading?: boolean)" />
 
-<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L337" sourceLabel="GlobusTerrain.ts:337" />
+<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L347" sourceLabel="GlobusTerrain.ts:347" />
 
 _Inherited from `GlobusTerrain#loadTerrain`_
 
@@ -143,7 +143,7 @@ Starts to load segment elevation data.
 
 <MemberHeading id="onterrainloaded" depth="3" name="_onTerrainLoaded" sig="_onTerrainLoaded(segment: Segment, data: any)" />
 
-<MemberMeta badges="protected" sourceHref="/source/terrain/globusterrain-ts/#L412" sourceLabel="GlobusTerrain.ts:412" />
+<MemberMeta badges="protected" sourceHref="/source/terrain/globusterrain-ts/#L422" sourceLabel="GlobusTerrain.ts:422" />
 
 _Inherited from `GlobusTerrain#_onTerrainLoaded`_
 
@@ -158,7 +158,7 @@ Converts loaded segment data to elevations and applies them.
 
 <MemberHeading id="createurl" depth="3" name="_createUrl" sig="_createUrl(segment: Segment): string" />
 
-<MemberMeta badges="protected" sourceHref="/source/terrain/globusterrain-ts/#L461" sourceLabel="GlobusTerrain.ts:461" />
+<MemberMeta badges="protected" sourceHref="/source/terrain/globusterrain-ts/#L471" sourceLabel="GlobusTerrain.ts:471" />
 
 _Inherited from `GlobusTerrain#_createUrl`_
 
@@ -176,7 +176,7 @@ Creates default query url string.
 
 <MemberHeading id="gethttprequeststring" depth="3" name="_getHTTPRequestString" sig="_getHTTPRequestString(segment: Segment): string" />
 
-<MemberMeta badges="protected" sourceHref="/source/terrain/globusterrain-ts/#L471" sourceLabel="GlobusTerrain.ts:471" />
+<MemberMeta badges="protected" sourceHref="/source/terrain/globusterrain-ts/#L481" sourceLabel="GlobusTerrain.ts:481" />
 
 _Inherited from `GlobusTerrain#_getHTTPRequestString`_
 
@@ -194,7 +194,7 @@ Returns actual url query string.
 
 <MemberHeading id="seturlrewritecallback" depth="3" name="setUrlRewriteCallback" sig="setUrlRewriteCallback(ur: UrlRewriteFunc)" />
 
-<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L487" sourceLabel="GlobusTerrain.ts:487" />
+<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L497" sourceLabel="GlobusTerrain.ts:497" />
 
 _Inherited from `GlobusTerrain#setUrlRewriteCallback`_
 
@@ -208,7 +208,7 @@ Sets url rewrite callback, used for custom url rewriting for every tile loading.
 
 <MemberHeading id="createheights" depth="3" name="_createHeights" sig="_createHeights(): Array.<number> | TypedArray" />
 
-<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L496" sourceLabel="GlobusTerrain.ts:496" />
+<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L506" sourceLabel="GlobusTerrain.ts:506" />
 
 _Inherited from `GlobusTerrain#_createHeights`_
 
@@ -222,7 +222,7 @@ Converts loaded data to segment elevation data type (column major elevation data
 
 <MemberHeading id="applyelevationsdata" depth="3" name="_applyElevationsData" sig="_applyElevationsData()" />
 
-<MemberMeta badges="protected" sourceHref="/source/terrain/globusterrain-ts/#L519" sourceLabel="GlobusTerrain.ts:519" />
+<MemberMeta badges="protected" sourceHref="/source/terrain/globusterrain-ts/#L529" sourceLabel="GlobusTerrain.ts:529" />
 
 _Inherited from `GlobusTerrain#_applyElevationsData`_
 
