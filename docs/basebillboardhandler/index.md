@@ -20,7 +20,7 @@ longname: BaseBillboardHandler
 
 <MemberHeading id="setchangedbuffer" depth="3" name="_setChangedBuffer" sig="_setChangedBuffer(index: number)" />
 
-<MemberMeta badges="protected" sourceHref="/source/entity/billboard/basebillboardhandler-ts/#L264" sourceLabel="BaseBillboardHandler.ts:264" />
+<MemberMeta badges="protected" sourceHref="/source/entity/billboard/basebillboardhandler-ts/#L266" sourceLabel="BaseBillboardHandler.ts:266" />
 
 Marks a buffer to be updated in the next frame and requests the frame to be rendered.
 
@@ -30,7 +30,7 @@ Marks a buffer to be updated in the next frame and requests the frame to be rend
 
 <MemberHeading id="setchangedpositionrange" depth="3" name="_setChangedPositionRange" sig="_setChangedPositionRange(from: number, to: number)" />
 
-<MemberMeta badges="protected" sourceHref="/source/entity/billboard/basebillboardhandler-ts/#L280" sourceLabel="BaseBillboardHandler.ts:280" />
+<MemberMeta badges="protected" sourceHref="/source/entity/billboard/basebillboardhandler-ts/#L282" sourceLabel="BaseBillboardHandler.ts:282" />
 
 Marks a half open range of the position arrays as changed, so that the next update uploads only that range instead of the whole buffer.
 
@@ -50,7 +50,7 @@ Marks a half open range of the position arrays as changed, so that the next upda
 )"
 />
 
-<MemberMeta sourceHref="/source/entity/billboard/basebillboardhandler-ts/#L399" sourceLabel="BaseBillboardHandler.ts:399" />
+<MemberMeta sourceHref="/source/entity/billboard/basebillboardhandler-ts/#L401" sourceLabel="BaseBillboardHandler.ts:401" />
 
 Splits the position relative to the center into two 32-bit floats.
 
@@ -62,7 +62,7 @@ Splits the position relative to the center into two 32-bit floats.
 
 <MemberHeading id="setrelativecenter" depth="3" name="setRelativeCenter" sig="setRelativeCenter(c: Vec3)" />
 
-<MemberMeta sourceHref="/source/entity/billboard/basebillboardhandler-ts/#L410" sourceLabel="BaseBillboardHandler.ts:410" />
+<MemberMeta sourceHref="/source/entity/billboard/basebillboardhandler-ts/#L412" sourceLabel="BaseBillboardHandler.ts:412" />
 
 Sets the center the positions are relative to, near the camera they keep the precision.
 

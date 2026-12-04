@@ -2735,18 +2735,6 @@ Thank you for supporting open source! ──────────────
 
 Minimal julian date change that moves the sunlight position, about 30 seconds.
 
-<MemberHeading id="safe" depth="3" name="SAFE" sig="SAFE" />
-
-<MemberMeta sourceHref="/source/control/elevationprofile/elevationprofile-ts/#L45" sourceLabel="ElevationProfile.ts:45" />
-
-Point types
-
-<MemberHeading id="track" depth="3" name="TRACK" sig="TRACK" />
-
-<MemberMeta sourceHref="/source/control/elevationprofile/elevationprofile-ts/#L52" sourceLabel="ElevationProfile.ts:52" />
-
-drawData index names
-
 <MemberHeading id="nativemode" depth="3" name="NATIVE_MODE" sig="NATIVE_MODE" />
 
 <MemberMeta sourceHref="/source/control/entitygizmo/entitygizmoscene-ts/#L42" sourceLabel="EntityGizmoScene.ts:42" />
@@ -2758,14 +2746,6 @@ Maps a clicked entity to the one the gizmo selects, `null` keeps it unselectable
 <MemberMeta sourceHref="/source/control/entitygizmo/entitygizmoscene-ts/#L59" sourceLabel="EntityGizmoScene.ts:59" />
 
 Payload of `transformstart`, `transformchange`, `transformend` and `transformcancel`.
-
-<MemberHeading id="visibleextent" depth="3" name="visibleExtent" sig="visibleExtent" />
-
-<MemberMeta badges="deprecated" sourceHref="/source/control/visibleextent/visibleextent-js/#L72" sourceLabel="VisibleExtent.js:72" />
-
-<Callout type="error">
-  &#x20;This constant is deprecated and should not be used.
-</Callout>
 
 <MemberHeading id="mars" depth="3" name="mars" sig="mars: Ellipsoid" />
 
