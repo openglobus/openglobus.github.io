@@ -43,7 +43,7 @@ Planet segment Web Mercator tile class that stored and rendered with quad tree.
 
 <MemberHeading id="getentityterrainpoint" depth="3" name="getEntityTerrainPoint" sig="getEntityTerrainPoint(entity: Entity, res: Vec3): Vec3" />
 
-<MemberMeta sourceHref="/source/segment/segment-ts/#L660" sourceLabel="Segment.ts:660" />
+<MemberMeta sourceHref="/source/segment/segment-ts/#L661" sourceLabel="Segment.ts:661" />
 
 _Inherited from `Segment#getEntityTerrainPoint`_
 
@@ -62,7 +62,7 @@ Returns entity terrain point.
 
 <MemberHeading id="islonlatinside" depth="3" name="isLonLatInside" sig="isLonLatInside(lonLat: LonLat): boolean" />
 
-<MemberMeta sourceHref="/source/segment/segment-ts/#L678" sourceLabel="Segment.ts:678" />
+<MemberMeta sourceHref="/source/segment/segment-ts/#L679" sourceLabel="Segment.ts:679" />
 
 _Inherited from `Segment#isLonLatInside`_
 
@@ -89,7 +89,7 @@ Returns true when the segment covers the point.
 ): number"
 />
 
-<MemberMeta sourceHref="/source/segment/segment-ts/#L691" sourceLabel="Segment.ts:691" />
+<MemberMeta sourceHref="/source/segment/segment-ts/#L692" sourceLabel="Segment.ts:692" />
 
 _Inherited from `Segment#getTerrainPoint`_
 
@@ -109,7 +109,7 @@ Returns distance from object to terrain coordinates and terrain point that calcu
 
 <MemberHeading id="hitcelltriangle" depth="3" name="_hitCellTriangle" sig="_hitCellTriangle()" />
 
-<MemberMeta sourceHref="/source/segment/segment-ts/#L796" sourceLabel="Segment.ts:796" />
+<MemberMeta sourceHref="/source/segment/segment-ts/#L797" sourceLabel="Segment.ts:797" />
 
 _Inherited from `Segment#_hitCellTriangle`_
 
@@ -119,7 +119,7 @@ Ray test of the cell triangle at tri\[i]: 1 when the point is above it, -1 when 
 
 <MemberHeading id="projectnative" depth="3" name="projectNative" sig="projectNative(lonlat: LonLat): LonLat" />
 
-<MemberMeta sourceHref="/source/segment/segment-ts/#L837" sourceLabel="Segment.ts:837" />
+<MemberMeta sourceHref="/source/segment/segment-ts/#L838" sourceLabel="Segment.ts:838" />
 
 _Inherited from `Segment#projectNative`_
 
@@ -137,7 +137,7 @@ Project wgs86 to segment native projection.
 
 <MemberHeading id="elevationsexists" depth="3" name="elevationsExists" sig="elevationsExists(elevations: Float32Array)" />
 
-<MemberMeta sourceHref="/source/segment/segment-ts/#L866" sourceLabel="Segment.ts:866" />
+<MemberMeta sourceHref="/source/segment/segment-ts/#L881" sourceLabel="Segment.ts:881" />
 
 _Inherited from `Segment#elevationsExists`_
 
@@ -151,7 +151,7 @@ Terrain obtained from server.
 
 <MemberHeading id="elevationsnotexists" depth="3" name="elevationsNotExists" sig="elevationsNotExists()" />
 
-<MemberMeta sourceHref="/source/segment/segment-ts/#L890" sourceLabel="Segment.ts:890" />
+<MemberMeta sourceHref="/source/segment/segment-ts/#L905" sourceLabel="Segment.ts:905" />
 
 _Inherited from `Segment#elevationsNotExists`_
 
@@ -161,7 +161,7 @@ Segment with no elevations keeps the mesh of the parent with elevations, whileTe
 
 <MemberHeading id="plainnormalsworkercallback" depth="3" name="_plainNormalsWorkerCallback" sig="_plainNormalsWorkerCallback()" />
 
-<MemberMeta sourceHref="/source/segment/segment-ts/#L967" sourceLabel="Segment.ts:967" />
+<MemberMeta sourceHref="/source/segment/segment-ts/#L982" sourceLabel="Segment.ts:982" />
 
 _Inherited from `Segment#_plainNormalsWorkerCallback`_
 
@@ -171,7 +171,7 @@ Normals of the plain surface in the elevation grid, made by the plain segment wo
 
 <MemberHeading id="equalizecorner" depth="3" name="_equalizeCorner" sig="_equalizeCorner(corner: number)" />
 
-<MemberMeta badges="protected" sourceHref="/source/segment/segment-ts/#L1086" sourceLabel="Segment.ts:1086" />
+<MemberMeta badges="protected" sourceHref="/source/segment/segment-ts/#L1101" sourceLabel="Segment.ts:1101" />
 
 _Inherited from `Segment#_equalizeCorner`_
 
@@ -185,7 +185,7 @@ Takes the corner vertex from the owner of the point: the segment of the lowest z
 
 <MemberHeading id="equalizecorneronside" depth="3" name="_equalizeCornerOnSide" sig="_equalizeCornerOnSide()" />
 
-<MemberMeta sourceHref="/source/segment/segment-ts/#L1161" sourceLabel="Segment.ts:1161" />
+<MemberMeta sourceHref="/source/segment/segment-ts/#L1176" sourceLabel="Segment.ts:1176" />
 
 _Inherited from `Segment#_equalizeCornerOnSide`_
 
@@ -195,7 +195,7 @@ Puts the corner on the side of a neighbor of a lower zoom, when the point lies i
 
 <MemberHeading id="getnormalmapsource" depth="3" name="_getNormalMapSource" sig="_getNormalMapSource()" />
 
-<MemberMeta sourceHref="/source/segment/segment-ts/#L1479" sourceLabel="Segment.ts:1479" />
+<MemberMeta sourceHref="/source/segment/segment-ts/#L1494" sourceLabel="Segment.ts:1494" />
 
 _Inherited from `Segment#_getNormalMapSource`_
 
@@ -205,7 +205,7 @@ The segment the normal map of this one comes from: itself, or the parent whose n
 
 <MemberHeading id="normalmapdrawn" depth="3" name="_normalMapDrawn" sig="_normalMapDrawn()" />
 
-<MemberMeta sourceHref="/source/segment/segment-ts/#L1621" sourceLabel="Segment.ts:1621" />
+<MemberMeta sourceHref="/source/segment/segment-ts/#L1636" sourceLabel="Segment.ts:1636" />
 
 _Inherited from `Segment#_normalMapDrawn`_
 
@@ -215,7 +215,7 @@ Called when the normal map is drawn. New normals change all the sides for the fi
 
 <MemberHeading id="setextentlonlat" depth="3" name="_setExtentLonLat" sig="_setExtentLonLat()" />
 
-<MemberMeta sourceHref="/source/segment/segment-ts/#L1811" sourceLabel="Segment.ts:1811" />
+<MemberMeta sourceHref="/source/segment/segment-ts/#L1826" sourceLabel="Segment.ts:1826" />
 
 _Inherited from `Segment#_setExtentLonLat`_
 
@@ -223,7 +223,7 @@ _Inherited from `Segment#_setExtentLonLat`_
 
 <MemberHeading id="getextentcorners" depth="3" name="_getExtentCorners" sig="_getExtentCorners()" />
 
-<MemberMeta sourceHref="/source/segment/segment-ts/#L1818" sourceLabel="Segment.ts:1818" />
+<MemberMeta sourceHref="/source/segment/segment-ts/#L1833" sourceLabel="Segment.ts:1833" />
 
 _Inherited from `Segment#_getExtentCorners`_
 
@@ -233,7 +233,7 @@ Returns the SW, NW, NE and SE corners of the segment on the ellipsoid.
 
 <MemberHeading id="setboundsbyradii" depth="3" name="setBoundsByRadii" sig="setBoundsByRadii(minRadius: number, maxRadius: number)" />
 
-<MemberMeta sourceHref="/source/segment/segment-ts/#L1916" sourceLabel="Segment.ts:1916" />
+<MemberMeta sourceHref="/source/segment/segment-ts/#L1931" sourceLabel="Segment.ts:1931" />
 
 _Inherited from `Segment#setBoundsByRadii`_
 
@@ -248,7 +248,7 @@ Sets the tile bounding volume between the terrain radii.
 
 <MemberHeading id="setterrainboundingvolume" depth="3" name="setTerrainBoundingVolume" sig="setTerrainBoundingVolume(bounds: NumberArray6)" />
 
-<MemberMeta sourceHref="/source/segment/segment-ts/#L2014" sourceLabel="Segment.ts:2014" />
+<MemberMeta sourceHref="/source/segment/segment-ts/#L2029" sourceLabel="Segment.ts:2029" />
 
 _Inherited from `Segment#setTerrainBoundingVolume`_
 
@@ -262,7 +262,7 @@ Sets the bounding volume of the terrain vertices, the plain segment volume when 
 
 <MemberHeading id="createplainbounds" depth="3" name="_createPlainBounds" sig="_createPlainBounds()" />
 
-<MemberMeta sourceHref="/source/segment/segment-ts/#L2025" sourceLabel="Segment.ts:2025" />
+<MemberMeta sourceHref="/source/segment/segment-ts/#L2040" sourceLabel="Segment.ts:2040" />
 
 _Inherited from `Segment#_createPlainBounds`_
 
@@ -272,7 +272,7 @@ Creates the plain segment box center and half diagonal, the LOD volume without t
 
 <MemberHeading id="setlodradius" depth="3" name="setLodRadius" sig="setLodRadius(radius: number)" />
 
-<MemberMeta sourceHref="/source/segment/segment-ts/#L2050" sourceLabel="Segment.ts:2050" />
+<MemberMeta sourceHref="/source/segment/segment-ts/#L2065" sourceLabel="Segment.ts:2065" />
 
 _Inherited from `Segment#setLodRadius`_
 
@@ -286,7 +286,7 @@ Raises the LOD center over the plain segment center by the height of the median 
 
 <MemberHeading id="createnormalmaptexture" depth="3" name="_createNormalMapTexture" sig="_createNormalMapTexture()" />
 
-<MemberMeta sourceHref="/source/segment/segment-ts/#L2128" sourceLabel="Segment.ts:2128" />
+<MemberMeta sourceHref="/source/segment/segment-ts/#L2143" sourceLabel="Segment.ts:2143" />
 
 _Inherited from `Segment#_createNormalMapTexture`_
 
@@ -296,7 +296,7 @@ Makes the normal map texture of the NormalMapCreator size, the previous one is d
 
 <MemberHeading id="getlonlat" depth="3" name="getLonLat" sig="getLonLat(lon: number, lat: number): LonLat" />
 
-<MemberMeta sourceHref="/source/segment/segment-ts/#L2206" sourceLabel="Segment.ts:2206" />
+<MemberMeta sourceHref="/source/segment/segment-ts/#L2221" sourceLabel="Segment.ts:2221" />
 
 _Inherited from `Segment#getLonLat`_
 
@@ -315,7 +315,7 @@ Returns the geodetic coordinates of the native point.
 
 <MemberHeading id="getmaterialbylayer" depth="3" name="getMaterialByLayer" sig="getMaterialByLayer(layer: Layer): Material | undefined" />
 
-<MemberMeta sourceHref="/source/segment/segment-ts/#L2289" sourceLabel="Segment.ts:2289" />
+<MemberMeta sourceHref="/source/segment/segment-ts/#L2304" sourceLabel="Segment.ts:2304" />
 
 _Inherited from `Segment#getMaterialByLayer`_
 
@@ -342,7 +342,7 @@ Gets specific layer material.
 ): number"
 />
 
-<MemberMeta badges="protected" sourceHref="/source/segment/segment-ts/#L2302" sourceLabel="Segment.ts:2302" />
+<MemberMeta badges="protected" sourceHref="/source/segment/segment-ts/#L2317" sourceLabel="Segment.ts:2317" />
 
 _Inherited from `Segment#_getCyclicLonShift`_
 
@@ -364,8 +364,18 @@ Computes cyclic longitude shift for `sourceExtent` to align it with `targetExten
 
 <MemberHeading id="materials" depth="3" name="materials" sig="materials" />
 
-<MemberMeta sourceHref="/source/segment/segment-ts/#L507" sourceLabel="Segment.ts:507" />
+<MemberMeta sourceHref="/source/segment/segment-ts/#L508" sourceLabel="Segment.ts:508" />
 
 _Inherited from `Segment#materials`_
 
 **Overrides:&#x20;**`Segment#materials`
+
+<MemberHeading id="terrainisloading" depth="3" name="terrainIsLoading" sig="terrainIsLoading: boolean" />
+
+<MemberMeta sourceHref="/source/segment/segment-ts/#L848" sourceLabel="Segment.ts:848" />
+
+_Inherited from `Segment#terrainIsLoading`_
+
+**Overrides:&#x20;**`Segment#terrainIsLoading`
+
+Terrain is loading now. A loading that started before the connection was restored counts as finished, so that the terrain lost to the connection loss is loaded again.

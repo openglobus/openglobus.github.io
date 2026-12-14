@@ -57,7 +57,7 @@ Returns the distance travelling from ‘this’ point to destination point along
 ): LonLat"
 />
 
-<MemberMeta sourceHref="/source/ellipsoid/ellipsoid-ts/#L601" sourceLabel="Ellipsoid.ts:601" />
+<MemberMeta sourceHref="/source/ellipsoid/ellipsoid-ts/#L600" sourceLabel="Ellipsoid.ts:600" />
 
 Returns the point at given fraction between two points on the great circle.
 
@@ -320,7 +320,7 @@ REMOVE ASAP after
 ): LonLat"
 />
 
-<MemberMeta badges="static" sourceHref="/source/ellipsoid/ellipsoid-ts/#L601" sourceLabel="Ellipsoid.ts:601" />
+<MemberMeta badges="static" sourceHref="/source/ellipsoid/ellipsoid-ts/#L600" sourceLabel="Ellipsoid.ts:600" />
 
 Returns the point at given fraction between two points on the great circle.
 

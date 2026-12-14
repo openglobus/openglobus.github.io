@@ -84,16 +84,16 @@ og.utils.stringTemplate("http://earth3.openglobus.org/{z}/{y}/{x}.ddm", substrin
 //returns http://earth3.openglobus.org/8/15/12.ddm
 ```
 
-<MemberHeading id="stringtemplate2" depth="3" name="stringTemplate2" sig="stringTemplate2(template: string, params: Object): string" />
+<MemberHeading id="stringtemplate2" depth="3" name="stringTemplate2" sig="stringTemplate2(template: string, params?: Object): string" />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L246" sourceLabel="shared.ts:246" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L243" sourceLabel="shared.ts:243" />
 
-Replace template substrings between '${...}' tokens. Also supports escaped '${...}' tokens emitted by GLSL bundlers.
+Replaces '${key}' placeholders in GLSL shader source. Unlike [stringTemplate](/module/og-utils-shared#stringtemplate), it leaves '{...}' blocks of the shader code untouched. Also supports escaped '${key}' tokens emitted by GLSL bundlers. Missing keys are replaced with an empty string.
 
 **Parameters**
 
-- `template` (string) — String with templates in "${" and "}"
-- `params` (Object) — Template named object with subsrtings.
+- `template` (string) — Shader source with "${key}" placeholders.
+- `params` (Object, optional) — Values by placeholder key.
 
 **Returns**
 
@@ -101,16 +101,9 @@ Replace template substrings between '${...}' tokens. Also supports escaped '${..
 
 **Example**
 
-Example from og.terrain that replaces tile indexes in url:
-
 ```js
-var substrings = {
-      "x": 12,
-      "y": 15,
-      "z": 8
-}
-og.utils.stringTemplate2("http://earth3.openglobus.org/${z}/${y}/${x}.ddm", substrings);
-//returns http://earth3.openglobus.org/8/15/12.ddm
+og.utils.stringTemplate2("#define AP_WIDTH float(${AP_WIDTH})\nvoid main() { ... }", { AP_WIDTH: 32 });
+//returns "#define AP_WIDTH float(32)\nvoid main() { ... }"
 ```
 
 <MemberHeading
@@ -123,7 +116,7 @@ og.utils.stringTemplate2("http://earth3.openglobus.org/${z}/${y}/${x}.ddm", subs
 ): NumberArray4"
 />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L315" sourceLabel="shared.ts:315" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L312" sourceLabel="shared.ts:312" />
 
 Normalizes `[near, far, vanish, scale]`, defaulting `scale` to `1`. `near <= 0` disables world scaling. It is set to `far` so the shader scale remains `1`. If `far <= 0`, both use a small epsilon to avoid division by zero without affecting fading.
 
@@ -147,7 +140,7 @@ Normalizes `[near, far, vanish, scale]`, defaulting `scale` to `1`. `near <= 0` 
 ): number"
 />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L446" sourceLabel="shared.ts:446" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L443" sourceLabel="shared.ts:443" />
 
 Finds an item in a sorted array.
 
@@ -183,7 +176,7 @@ var index = og.utils.binarySearch(numbers, 6, comparator); // 3
 ): number"
 />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L472" sourceLabel="shared.ts:472" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L469" sourceLabel="shared.ts:469" />
 
 **Parameters**
 
@@ -197,7 +190,7 @@ var index = og.utils.binarySearch(numbers, 6, comparator); // 3
 
 <MemberHeading id="throttle" depth="3" name="throttle" sig="throttle(func: any, limit: Number, skip?: boolean)" />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L730" sourceLabel="shared.ts:730" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L727" sourceLabel="shared.ts:727" />
 
 Callback throttling
 
@@ -225,7 +218,7 @@ Callback throttling
 )"
 />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L783" sourceLabel="shared.ts:783" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L780" sourceLabel="shared.ts:780" />
 
 y2-----Q12--------------Q22--- | | | | | | | | y-------|-----P----------|---- | | | | | | | | | | | | | | | | | | | | y1-----Q11----|---------Q21--- | | | | | | x1 x x2
 
@@ -244,7 +237,7 @@ y2-----Q12--------------Q22--- | | | | | | | | y-------|-----P----------|---- | 
 
 <MemberHeading id="concattypedarrays" depth="3" name="concatTypedArrays" sig="concatTypedArrays(a: TypedArray, b: TypedArray | Array.<number>)" />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L915" sourceLabel="shared.ts:915" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L912" sourceLabel="shared.ts:912" />
 
 Concatenates two the same type arrays
 
@@ -255,7 +248,7 @@ Concatenates two the same type arrays
 
 <MemberHeading id="appendfloat32array" depth="3" name="appendFloat32Array" sig="appendFloat32Array(a: Float32Array, b: ArrayLike.<number>)" />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L930" sourceLabel="shared.ts:930" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L927" sourceLabel="shared.ts:927" />
 
 Appends `b` to `a` and returns an exact-length view. Grows the backing buffer by doubling, so repeated appends are amortized O(1). The caller must own `a.buffer` exclusively, including the unused space after `a`, which is overwritten. The result may share `a`'s buffer.
 
@@ -274,7 +267,7 @@ Appends `b` to `a` and returns an exact-length view. Grows the backing buffer by
 ): TypedArray | Array.<number>"
 />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L961" sourceLabel="shared.ts:961" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L958" sourceLabel="shared.ts:958" />
 
 Concatenates two the same arrays
 
@@ -297,7 +290,7 @@ Concatenates two the same arrays
 ): TypedArray"
 />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L978" sourceLabel="shared.ts:978" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L975" sourceLabel="shared.ts:975" />
 
 Convert simple array to typed
 
@@ -312,7 +305,7 @@ Convert simple array to typed
 
 <MemberHeading id="makearray" depth="3" name="makeArray" sig="makeArray(arr: TypedArray | Array.<number>): Array.<number>" />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L993" sourceLabel="shared.ts:993" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L990" sourceLabel="shared.ts:990" />
 
 Convert typed array to array
 
@@ -336,7 +329,7 @@ Convert typed array to array
 )"
 />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L1009" sourceLabel="shared.ts:1009" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L1006" sourceLabel="shared.ts:1006" />
 
 **Parameters**
 
@@ -357,7 +350,7 @@ Convert typed array to array
 )"
 />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L1046" sourceLabel="shared.ts:1046" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L1043" sourceLabel="shared.ts:1043" />
 
 **Parameters**
 
@@ -368,13 +361,13 @@ Convert typed array to array
 
 <MemberHeading id="getmatrixsubarrayboundsext" depth="3" name="getMatrixSubArrayBoundsExt" sig="getMatrixSubArrayBoundsExt()" />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L1147" sourceLabel="shared.ts:1147" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L1144" sourceLabel="shared.ts:1144" />
 
 Returns two float32 triangle coordinate arrays from inside of the source triangle array, with their bounds and squared geocentric radii.
 
 <MemberHeading id="loadimage" depth="3" name="loadImage" sig="loadImage(url: string): Promise.<Image>" />
 
-<MemberMeta badges="async" sourceHref="/source/utils/shared-ts/#L1221" sourceLabel="shared.ts:1221" />
+<MemberMeta badges="async" sourceHref="/source/utils/shared-ts/#L1218" sourceLabel="shared.ts:1218" />
 
 Promise for load images
 
@@ -388,7 +381,7 @@ Promise for load images
 
 <MemberHeading id="isimageloaded" depth="3" name="isImageLoaded" sig="isImageLoaded(image: HTMLImageElement): boolean" />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L1304" sourceLabel="shared.ts:1304" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L1301" sourceLabel="shared.ts:1301" />
 
 Gets image is loaded
 
@@ -402,7 +395,7 @@ Gets image is loaded
 
 <MemberHeading id="gettileimageresolution" depth="3" name="getTileImageResolution" sig="getTileImageResolution(x, y, z, imageSize, ellipsoid)" />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L1362" sourceLabel="shared.ts:1362" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L1359" sourceLabel="shared.ts:1359" />
 
 **Parameters**
 
@@ -427,7 +420,7 @@ Gets image is loaded
 ): Vec2"
 />
 
-<MemberMeta badges="static" sourceHref="/source/utils/shared-ts/#L491" sourceLabel="shared.ts:491" />
+<MemberMeta badges="static" sourceHref="/source/utils/shared-ts/#L488" sourceLabel="shared.ts:488" />
 
 Returns two segment lines intersection coordinate.
 
@@ -456,7 +449,7 @@ Returns two segment lines intersection coordinate.
 ): Vec2"
 />
 
-<MemberMeta badges="static" sourceHref="/source/utils/shared-ts/#L534" sourceLabel="shared.ts:534" />
+<MemberMeta badges="static" sourceHref="/source/utils/shared-ts/#L531" sourceLabel="shared.ts:531" />
 
 Returns two segment lines intersection coordinate.
 
@@ -474,7 +467,7 @@ Returns two segment lines intersection coordinate.
 
 <MemberHeading id="xmltojson" depth="3" name="xmlToJson" sig="xmlToJson(xml: Object): Object" />
 
-<MemberMeta badges="static" sourceHref="/source/utils/shared-ts/#L573" sourceLabel="shared.ts:573" />
+<MemberMeta badges="static" sourceHref="/source/utils/shared-ts/#L570" sourceLabel="shared.ts:570" />
 
 Converts XML to JSON
 
@@ -499,7 +492,7 @@ Converts XML to JSON
 ): Float64Array"
 />
 
-<MemberMeta badges="static" sourceHref="/source/utils/shared-ts/#L1078" sourceLabel="shared.ts:1078" />
+<MemberMeta badges="static" sourceHref="/source/utils/shared-ts/#L1075" sourceLabel="shared.ts:1075" />
 
 Returns 64-bit triangle coordinate array from inside of the source triangle array.
 
@@ -528,7 +521,7 @@ Returns 64-bit triangle coordinate array from inside of the source triangle arra
 ): Float32Array"
 />
 
-<MemberMeta badges="static" sourceHref="/source/utils/shared-ts/#L1115" sourceLabel="shared.ts:1115" />
+<MemberMeta badges="static" sourceHref="/source/utils/shared-ts/#L1112" sourceLabel="shared.ts:1112" />
 
 Returns 32-bit triangle coordinate array from inside of the source triangle array.
 

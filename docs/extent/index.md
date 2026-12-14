@@ -7,7 +7,7 @@ description: Represents geographical coordinates extent.
 
 # Extent
 
-<SourceLink href="/source/extent-ts/#L12" label="Extent.ts:12" />
+<SourceLink href="/source/extent-ts/#L13" label="Extent.ts:13" />
 
 Represents geographical coordinates extent.
 
@@ -28,7 +28,7 @@ Represents geographical coordinates extent.
 
 <MemberHeading id="setbycoordinates" depth="3" name="setByCoordinates" sig="setByCoordinates(arr: Array.<LonLat>): Extent" />
 
-<MemberMeta sourceHref="/source/extent-ts/#L109" sourceLabel="Extent.ts:109" />
+<MemberMeta sourceHref="/source/extent-ts/#L110" sourceLabel="Extent.ts:110" />
 
 Sets current bounding extent object by coordinate array.
 
@@ -42,7 +42,7 @@ Sets current bounding extent object by coordinate array.
 
 <MemberHeading id="isinside" depth="3" name="isInside" sig="isInside(lonlat: LonLat): boolean" />
 
-<MemberMeta sourceHref="/source/extent-ts/#L134" sourceLabel="Extent.ts:134" />
+<MemberMeta sourceHref="/source/extent-ts/#L135" sourceLabel="Extent.ts:135" />
 
 Determines if point inside extent.
 
@@ -56,7 +56,7 @@ Determines if point inside extent.
 
 <MemberHeading id="overlaps" depth="3" name="overlaps" sig="overlaps(e: Extent): boolean" />
 
-<MemberMeta sourceHref="/source/extent-ts/#L146" sourceLabel="Extent.ts:146" />
+<MemberMeta sourceHref="/source/extent-ts/#L147" sourceLabel="Extent.ts:147" />
 
 Returns true if two extent overlap each other.
 
@@ -70,7 +70,7 @@ Returns true if two extent overlap each other.
 
 <MemberHeading id="getwidth" depth="3" name="getWidth" sig="getWidth(): number" />
 
-<MemberMeta sourceHref="/source/extent-ts/#L162" sourceLabel="Extent.ts:162" />
+<MemberMeta sourceHref="/source/extent-ts/#L163" sourceLabel="Extent.ts:163" />
 
 Gets extent width.
 
@@ -80,7 +80,7 @@ Gets extent width.
 
 <MemberHeading id="getheight" depth="3" name="getHeight" sig="getHeight(): number" />
 
-<MemberMeta sourceHref="/source/extent-ts/#L171" sourceLabel="Extent.ts:171" />
+<MemberMeta sourceHref="/source/extent-ts/#L172" sourceLabel="Extent.ts:172" />
 
 Gets extent height.
 
@@ -90,7 +90,7 @@ Gets extent height.
 
 <MemberHeading id="clone" depth="3" name="clone" sig="clone(): Extent" />
 
-<MemberMeta sourceHref="/source/extent-ts/#L180" sourceLabel="Extent.ts:180" />
+<MemberMeta sourceHref="/source/extent-ts/#L181" sourceLabel="Extent.ts:181" />
 
 Creates clone instance of the current extent.
 
@@ -100,7 +100,7 @@ Creates clone instance of the current extent.
 
 <MemberHeading id="createunion" depth="3" name="createUnion" sig="createUnion(extent: Extent): Extent" />
 
-<MemberMeta sourceHref="/source/extent-ts/#L190" sourceLabel="Extent.ts:190" />
+<MemberMeta sourceHref="/source/extent-ts/#L191" sourceLabel="Extent.ts:191" />
 
 Creates union of this extent and another extent.
 
@@ -114,7 +114,7 @@ Creates union of this extent and another extent.
 
 <MemberHeading id="getcenter" depth="3" name="getCenter" sig="getCenter(): number" />
 
-<MemberMeta sourceHref="/source/extent-ts/#L208" sourceLabel="Extent.ts:208" />
+<MemberMeta sourceHref="/source/extent-ts/#L209" sourceLabel="Extent.ts:209" />
 
 Gets the center coordinate of the extent.
 
@@ -124,35 +124,35 @@ Gets the center coordinate of the extent.
 
 <MemberHeading id="getnorthwest" depth="3" name="getNorthWest" sig="getNorthWest()" />
 
-<MemberMeta sourceHref="/source/extent-ts/#L263" sourceLabel="Extent.ts:263" />
+<MemberMeta sourceHref="/source/extent-ts/#L264" sourceLabel="Extent.ts:264" />
 
 <MemberHeading id="getnortheast" depth="3" name="getNorthEast" sig="getNorthEast()" />
 
-<MemberMeta sourceHref="/source/extent-ts/#L263" sourceLabel="Extent.ts:263" />
+<MemberMeta sourceHref="/source/extent-ts/#L264" sourceLabel="Extent.ts:264" />
 
 <MemberHeading id="getsouthwest" depth="3" name="getSouthWest" sig="getSouthWest()" />
 
-<MemberMeta sourceHref="/source/extent-ts/#L263" sourceLabel="Extent.ts:263" />
+<MemberMeta sourceHref="/source/extent-ts/#L264" sourceLabel="Extent.ts:264" />
 
 <MemberHeading id="getsoutheast" depth="3" name="getSouthEast" sig="getSouthEast()" />
 
-<MemberMeta sourceHref="/source/extent-ts/#L263" sourceLabel="Extent.ts:263" />
+<MemberMeta sourceHref="/source/extent-ts/#L264" sourceLabel="Extent.ts:264" />
 
 <MemberHeading id="getnorth" depth="3" name="getNorth" sig="getNorth()" />
 
-<MemberMeta sourceHref="/source/extent-ts/#L263" sourceLabel="Extent.ts:263" />
+<MemberMeta sourceHref="/source/extent-ts/#L264" sourceLabel="Extent.ts:264" />
 
 <MemberHeading id="getwest" depth="3" name="getWest" sig="getWest()" />
 
-<MemberMeta sourceHref="/source/extent-ts/#L263" sourceLabel="Extent.ts:263" />
+<MemberMeta sourceHref="/source/extent-ts/#L264" sourceLabel="Extent.ts:264" />
 
 <MemberHeading id="getsouth" depth="3" name="getSouth" sig="getSouth()" />
 
-<MemberMeta sourceHref="/source/extent-ts/#L263" sourceLabel="Extent.ts:263" />
+<MemberMeta sourceHref="/source/extent-ts/#L264" sourceLabel="Extent.ts:264" />
 
 <MemberHeading id="equals" depth="3" name="equals" sig="equals(extent: Extent): boolean" />
 
-<MemberMeta sourceHref="/source/extent-ts/#L272" sourceLabel="Extent.ts:272" />
+<MemberMeta sourceHref="/source/extent-ts/#L273" sourceLabel="Extent.ts:273" />
 
 Returns extents are equals.
 
@@ -166,7 +166,7 @@ Returns extents are equals.
 
 <MemberHeading id="forwardmercator" depth="3" name="forwardMercator" sig="forwardMercator(): Extent" />
 
-<MemberMeta sourceHref="/source/extent-ts/#L286" sourceLabel="Extent.ts:286" />
+<MemberMeta sourceHref="/source/extent-ts/#L287" sourceLabel="Extent.ts:287" />
 
 Converts extent coordinates to mercator projection coordinates.
 
@@ -176,7 +176,7 @@ Converts extent coordinates to mercator projection coordinates.
 
 <MemberHeading id="inversemercator" depth="3" name="inverseMercator" sig="inverseMercator(): Extent" />
 
-<MemberMeta sourceHref="/source/extent-ts/#L295" sourceLabel="Extent.ts:295" />
+<MemberMeta sourceHref="/source/extent-ts/#L296" sourceLabel="Extent.ts:296" />
 
 Converts extent coordinates from mercator projection to degrees.
 
@@ -186,7 +186,7 @@ Converts extent coordinates from mercator projection to degrees.
 
 <MemberHeading id="getcartesianbounds" depth="3" name="getCartesianBounds" sig="getCartesianBounds(ellipsoid: Ellipsoid): Array.<number>" />
 
-<MemberMeta sourceHref="/source/extent-ts/#L305" sourceLabel="Extent.ts:305" />
+<MemberMeta sourceHref="/source/extent-ts/#L306" sourceLabel="Extent.ts:306" />
 
 Gets cartesian bounding bounds of the current ellipsoid.
 
@@ -202,7 +202,7 @@ Gets cartesian bounding bounds of the current ellipsoid.
 
 <MemberHeading id="createfromarray" depth="3" name="createFromArray" sig="createFromArray(arr: Array.<number>): Extent" />
 
-<MemberMeta badges="static" sourceHref="/source/extent-ts/#L27" sourceLabel="Extent.ts:27" />
+<MemberMeta badges="static" sourceHref="/source/extent-ts/#L28" sourceLabel="Extent.ts:28" />
 
 Creates extent instance from values in array.
 
@@ -216,7 +216,7 @@ Creates extent instance from values in array.
 
 <MemberHeading id="createbycoordinates" depth="3" name="createByCoordinates" sig="createByCoordinates(arr: Array.<LonLat>): Extent" />
 
-<MemberMeta badges="static" sourceHref="/source/extent-ts/#L37" sourceLabel="Extent.ts:37" />
+<MemberMeta badges="static" sourceHref="/source/extent-ts/#L38" sourceLabel="Extent.ts:38" />
 
 Creates bound extent instance by coordinate array.
 
@@ -230,7 +230,7 @@ Creates bound extent instance by coordinate array.
 
 <MemberHeading id="createbycoordinatesarr" depth="3" name="createByCoordinatesArr" sig="createByCoordinatesArr(arr: Array.<Array.<number>>): Extent" />
 
-<MemberMeta badges="static" sourceHref="/source/extent-ts/#L58" sourceLabel="Extent.ts:58" />
+<MemberMeta badges="static" sourceHref="/source/extent-ts/#L59" sourceLabel="Extent.ts:59" />
 
 Creates bound extent instance by coordinates array.
 
@@ -255,7 +255,7 @@ Creates bound extent instance by coordinates array.
 ): Extent"
 />
 
-<MemberMeta badges="static" sourceHref="/source/extent-ts/#L83" sourceLabel="Extent.ts:83" />
+<MemberMeta badges="static" sourceHref="/source/extent-ts/#L84" sourceLabel="Extent.ts:84" />
 
 Creates extent by merсator grid tile coordinates.
 

@@ -51,13 +51,13 @@ Class that loads segment elevation data, converts it to the array and passes it 
 
 <MemberHeading id="abortloading" depth="3" name="abortLoading" sig="abortLoading()" />
 
-<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L313" sourceLabel="GlobusTerrain.ts:313" />
+<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L317" sourceLabel="GlobusTerrain.ts:317" />
 
 Stop loading.
 
 <MemberHeading id="seturl" depth="3" name="setUrl" sig="setUrl(url: string)" />
 
-<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L324" sourceLabel="GlobusTerrain.ts:324" />
+<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L328" sourceLabel="GlobusTerrain.ts:328" />
 
 Sets terrain data url template.
 
@@ -76,7 +76,7 @@ Default openglobus url template:
 
 <MemberHeading id="setname" depth="3" name="setName" sig="setName(name: string)" />
 
-<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L333" sourceLabel="GlobusTerrain.ts:333" />
+<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L337" sourceLabel="GlobusTerrain.ts:337" />
 
 Sets provider name.
 
@@ -86,7 +86,7 @@ Sets provider name.
 
 <MemberHeading id="loadterrain" depth="3" name="loadTerrain" sig="loadTerrain(segment: Segment, forceLoading?: boolean)" />
 
-<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L347" sourceLabel="GlobusTerrain.ts:347" />
+<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L351" sourceLabel="GlobusTerrain.ts:351" />
 
 Starts to load segment elevation data.
 
@@ -97,7 +97,7 @@ Starts to load segment elevation data.
 
 <MemberHeading id="onterrainloaded" depth="3" name="_onTerrainLoaded" sig="_onTerrainLoaded(segment: Segment, data: any)" />
 
-<MemberMeta badges="protected" sourceHref="/source/terrain/globusterrain-ts/#L422" sourceLabel="GlobusTerrain.ts:422" />
+<MemberMeta badges="protected" sourceHref="/source/terrain/globusterrain-ts/#L429" sourceLabel="GlobusTerrain.ts:429" />
 
 Converts loaded segment data to elevations and applies them.
 
@@ -108,7 +108,7 @@ Converts loaded segment data to elevations and applies them.
 
 <MemberHeading id="createurl" depth="3" name="_createUrl" sig="_createUrl(segment: Segment): string" />
 
-<MemberMeta badges="protected" sourceHref="/source/terrain/globusterrain-ts/#L471" sourceLabel="GlobusTerrain.ts:471" />
+<MemberMeta badges="protected" sourceHref="/source/terrain/globusterrain-ts/#L478" sourceLabel="GlobusTerrain.ts:478" />
 
 Creates default query url string.
 
@@ -122,7 +122,7 @@ Creates default query url string.
 
 <MemberHeading id="gethttprequeststring" depth="3" name="_getHTTPRequestString" sig="_getHTTPRequestString(segment: Segment): string" />
 
-<MemberMeta badges="protected" sourceHref="/source/terrain/globusterrain-ts/#L481" sourceLabel="GlobusTerrain.ts:481" />
+<MemberMeta badges="protected" sourceHref="/source/terrain/globusterrain-ts/#L488" sourceLabel="GlobusTerrain.ts:488" />
 
 Returns actual url query string.
 
@@ -136,7 +136,7 @@ Returns actual url query string.
 
 <MemberHeading id="seturlrewritecallback" depth="3" name="setUrlRewriteCallback" sig="setUrlRewriteCallback(ur: UrlRewriteFunc)" />
 
-<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L497" sourceLabel="GlobusTerrain.ts:497" />
+<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L504" sourceLabel="GlobusTerrain.ts:504" />
 
 **Overrides:&#x20;**`EmptyTerrain#setUrlRewriteCallback`
 
@@ -148,7 +148,7 @@ Sets url rewrite callback, used for custom url rewriting for every tile loading.
 
 <MemberHeading id="createheights" depth="3" name="_createHeights" sig="_createHeights(): Array.<number> | TypedArray" />
 
-<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L506" sourceLabel="GlobusTerrain.ts:506" />
+<MemberMeta sourceHref="/source/terrain/globusterrain-ts/#L513" sourceLabel="GlobusTerrain.ts:513" />
 
 Converts loaded data to segment elevation data type (column major elevation data array in meters)
 
@@ -158,7 +158,7 @@ Converts loaded data to segment elevation data type (column major elevation data
 
 <MemberHeading id="applyelevationsdata" depth="3" name="_applyElevationsData" sig="_applyElevationsData()" />
 
-<MemberMeta badges="protected" sourceHref="/source/terrain/globusterrain-ts/#L529" sourceLabel="GlobusTerrain.ts:529" />
+<MemberMeta badges="protected" sourceHref="/source/terrain/globusterrain-ts/#L536" sourceLabel="GlobusTerrain.ts:536" />
 
 <MemberHeading id="setattribution" depth="3" name="setAttribution" sig="setAttribution(html: string)" />
 

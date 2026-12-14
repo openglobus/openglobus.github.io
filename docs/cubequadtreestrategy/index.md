@@ -25,7 +25,7 @@ Quad trees on the six faces of a cube inflated to the ellipsoid: the tiles are c
 
 <MemberHeading id="clearlayermaterial" depth="3" name="clearLayerMaterial" sig="clearLayerMaterial(layer, keepRendered)" />
 
-<MemberMeta sourceHref="/source/quadtree/quadtreestrategy-ts/#L258" sourceLabel="QuadTreeStrategy.ts:258" />
+<MemberMeta sourceHref="/source/quadtree/quadtreestrategy-ts/#L259" sourceLabel="QuadTreeStrategy.ts:259" />
 
 _Inherited from `QuadTreeStrategy#clearLayerMaterial`_
 
@@ -40,7 +40,7 @@ clears layer material from the quad tree list.
 
 <MemberHeading id="getviewcamerarenderednodes" depth="3" name="getViewCameraRenderedNodes" sig="getViewCameraRenderedNodes(slot: number, frustumIndex?: number)" />
 
-<MemberMeta sourceHref="/source/quadtree/quadtreestrategy-ts/#L365" sourceLabel="QuadTreeStrategy.ts:365" />
+<MemberMeta sourceHref="/source/quadtree/quadtreestrategy-ts/#L369" sourceLabel="QuadTreeStrategy.ts:369" />
 
 _Inherited from `QuadTreeStrategy#getViewCameraRenderedNodes`_
 
@@ -55,7 +55,7 @@ Nodes of a renderer depth camera: where it sees the main camera nodes it gets th
 
 <MemberHeading id="getviewcameraopenfrustums" depth="3" name="_getViewCameraOpenFrustums" sig="_getViewCameraOpenFrustums()" />
 
-<MemberMeta sourceHref="/source/quadtree/quadtreestrategy-ts/#L394" sourceLabel="QuadTreeStrategy.ts:394" />
+<MemberMeta sourceHref="/source/quadtree/quadtreestrategy-ts/#L398" sourceLabel="QuadTreeStrategy.ts:398" />
 
 _Inherited from `QuadTreeStrategy#_getViewCameraOpenFrustums`_
 
@@ -65,7 +65,7 @@ Mask of the view camera frustums whose node lists are not full yet.
 
 <MemberHeading id="collectviewcamerasrendernodes" depth="3" name="_collectViewCamerasRenderNodes" sig="_collectViewCamerasRenderNodes()" />
 
-<MemberMeta badges="protected" sourceHref="/source/quadtree/quadtreestrategy-ts/#L417" sourceLabel="QuadTreeStrategy.ts:417" />
+<MemberMeta badges="protected" sourceHref="/source/quadtree/quadtreestrategy-ts/#L421" sourceLabel="QuadTreeStrategy.ts:421" />
 
 _Inherited from `QuadTreeStrategy#_collectViewCamerasRenderNodes`_
 
@@ -75,7 +75,7 @@ Runs after the main collection is complete. Takes the opaque main nodes the view
 
 <MemberHeading id="collectrendernodes" depth="3" name="collectRenderNodes" sig="collectRenderNodes()" />
 
-<MemberMeta badges="protected" sourceHref="/source/quadtree/quadtreestrategy-ts/#L543" sourceLabel="QuadTreeStrategy.ts:543" />
+<MemberMeta badges="protected" sourceHref="/source/quadtree/quadtreestrategy-ts/#L547" sourceLabel="QuadTreeStrategy.ts:547" />
 
 _Inherited from `QuadTreeStrategy#collectRenderNodes`_
 
@@ -85,7 +85,7 @@ Collects visible quad nodes.
 
 <MemberHeading id="addopaquenode" depth="3" name="_addOpaqueNode" sig="_addOpaqueNode()" />
 
-<MemberMeta badges="protected" sourceHref="/source/quadtree/quadtreestrategy-ts/#L623" sourceLabel="QuadTreeStrategy.ts:623" />
+<MemberMeta badges="protected" sourceHref="/source/quadtree/quadtreestrategy-ts/#L627" sourceLabel="QuadTreeStrategy.ts:627" />
 
 _Inherited from `QuadTreeStrategy#_addOpaqueNode`_
 
@@ -95,7 +95,7 @@ Takes the node into the opaque nodes of the frame, the neighbors are searched am
 
 <MemberHeading id="updatehorizondist" depth="3" name="_updateHorizonDist" sig="_updateHorizonDist()" />
 
-<MemberMeta badges="protected" sourceHref="/source/quadtree/quadtreestrategy-ts/#L694" sourceLabel="QuadTreeStrategy.ts:694" />
+<MemberMeta badges="protected" sourceHref="/source/quadtree/quadtreestrategy-ts/#L698" sourceLabel="QuadTreeStrategy.ts:698" />
 
 _Inherited from `QuadTreeStrategy#_updateHorizonDist`_
 
@@ -105,7 +105,7 @@ Calculates the distance from the camera to the horizon of the highest terrain po
 
 <MemberHeading id="collectviewrendernodes" depth="3" name="_collectViewRenderNodes" sig="_collectViewRenderNodes()" />
 
-<MemberMeta badges="protected" sourceHref="/source/quadtree/quadtreestrategy-ts/#L722" sourceLabel="QuadTreeStrategy.ts:722" />
+<MemberMeta badges="protected" sourceHref="/source/quadtree/quadtreestrategy-ts/#L726" sourceLabel="QuadTreeStrategy.ts:726" />
 
 _Inherited from `QuadTreeStrategy#_collectViewRenderNodes`_
 
@@ -115,7 +115,7 @@ The tree traversal of a view camera, it runs after the main camera one.
 
 <MemberHeading id="clear" depth="3" name="clear" sig="clear(keepViewCameraBranches?: boolean)" />
 
-<MemberMeta sourceHref="/source/quadtree/quadtreestrategy-ts/#L750" sourceLabel="QuadTreeStrategy.ts:750" />
+<MemberMeta sourceHref="/source/quadtree/quadtreestrategy-ts/#L754" sourceLabel="QuadTreeStrategy.ts:754" />
 
 _Inherited from `QuadTreeStrategy#clear`_
 
@@ -129,7 +129,7 @@ Destroys the branches the main camera does not render.
 
 <MemberHeading id="getnodebylonlat" depth="3" name="getNodeByLonLat" sig="getNodeByLonLat(lonLat: LonLat, zoom?: number): Node | null" />
 
-<MemberMeta sourceHref="/source/quadtree/quadtreestrategy-ts/#L767" sourceLabel="QuadTreeStrategy.ts:767" />
+<MemberMeta sourceHref="/source/quadtree/quadtreestrategy-ts/#L771" sourceLabel="QuadTreeStrategy.ts:771" />
 
 _Inherited from `QuadTreeStrategy#getNodeByLonLat`_
 
@@ -150,7 +150,7 @@ Returns the most detailed node made under the point, not deeper than the zoom.
 
 <MemberHeading id="renderready" depth="3" name="renderReady" sig="renderReady" />
 
-<MemberMeta sourceHref="/source/quadtree/quadtreestrategy-ts/#L286" sourceLabel="QuadTreeStrategy.ts:286" />
+<MemberMeta sourceHref="/source/quadtree/quadtreestrategy-ts/#L287" sourceLabel="QuadTreeStrategy.ts:287" />
 
 _Inherited from `QuadTreeStrategy#renderReady`_
 
