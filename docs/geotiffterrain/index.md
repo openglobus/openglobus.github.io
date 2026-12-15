@@ -9,7 +9,7 @@ description: Terrain with the heights of a GeoTIFF or COG elevation band.
 
 **Extends:&#x20;**[`ProceduralTerrain`](/proceduralterrain)
 
-<SourceLink href="/source/terrain/geotiffterrain-ts/#L44" label="GeoTiffTerrain.ts:44" />
+<SourceLink href="/source/terrain/geotiffterrain-ts/#L45" label="GeoTiffTerrain.ts:45" />
 
 Terrain with the heights of a GeoTIFF or COG elevation band.
 
@@ -47,19 +47,19 @@ Terrain with the heights of a GeoTIFF or COG elevation band.
 
 <MemberHeading id="openreader" depth="3" name="_openReader" sig="_openReader()" />
 
-<MemberMeta sourceHref="/source/terrain/geotiffterrain-ts/#L86" sourceLabel="GeoTiffTerrain.ts:86" />
+<MemberMeta sourceHref="/source/terrain/geotiffterrain-ts/#L87" sourceLabel="GeoTiffTerrain.ts:87" />
 
 Opens the sources. Also used to open them again when the terrain is active again.
 
 <MemberHeading id="whenready" depth="3" name="whenReady" sig="whenReady()" />
 
-<MemberMeta sourceHref="/source/terrain/geotiffterrain-ts/#L114" sourceLabel="GeoTiffTerrain.ts:114" />
+<MemberMeta sourceHref="/source/terrain/geotiffterrain-ts/#L136" sourceLabel="GeoTiffTerrain.ts:136" />
 
 Resolves when the sources are open, rejects with the error when they do not open.
 
 <MemberHeading id="flyextent" depth="3" name="flyExtent" sig="flyExtent()" />
 
-<MemberMeta sourceHref="/source/terrain/geotiffterrain-ts/#L150" sourceLabel="GeoTiffTerrain.ts:150" />
+<MemberMeta sourceHref="/source/terrain/geotiffterrain-ts/#L173" sourceLabel="GeoTiffTerrain.ts:173" />
 
 **Overrides:&#x20;**`ProceduralTerrain#flyExtent`
 
@@ -67,7 +67,7 @@ Flies over the highest point of the GeoTIFF: the heights of the extent center ma
 
 <MemberHeading id="getheightasync" depth="3" name="getHeightAsync" sig="getHeightAsync()" />
 
-<MemberMeta sourceHref="/source/terrain/proceduralterrain-ts/#L178" sourceLabel="ProceduralTerrain.ts:178" />
+<MemberMeta sourceHref="/source/terrain/proceduralterrain-ts/#L183" sourceLabel="ProceduralTerrain.ts:183" />
 
 _Inherited from `ProceduralTerrain#getHeightAsync`_
 
@@ -77,7 +77,7 @@ Returns the height under the point from the zoom tile heights, they are made for
 
 <MemberHeading id="getsegmentheights" depth="3" name="_getSegmentHeights" sig="_getSegmentHeights()" />
 
-<MemberMeta sourceHref="/source/terrain/proceduralterrain-ts/#L263" sourceLabel="ProceduralTerrain.ts:263" />
+<MemberMeta sourceHref="/source/terrain/proceduralterrain-ts/#L268" sourceLabel="ProceduralTerrain.ts:268" />
 
 _Inherited from `ProceduralTerrain#_getSegmentHeights`_
 
@@ -87,7 +87,7 @@ Returns the segment heights, or the promise of them while they are made. Every t
 
 <MemberHeading id="getlevelheights" depth="3" name="_getLevelHeights" sig="_getLevelHeights()" />
 
-<MemberMeta sourceHref="/source/terrain/proceduralterrain-ts/#L305" sourceLabel="ProceduralTerrain.ts:305" />
+<MemberMeta sourceHref="/source/terrain/proceduralterrain-ts/#L313" sourceLabel="ProceduralTerrain.ts:313" />
 
 _Inherited from `ProceduralTerrain#_getLevelHeights`_
 
@@ -97,7 +97,7 @@ Returns the subdivision level heights of the maxNativeZoom segment, made of its 
 
 <MemberHeading id="getnativesegment" depth="3" name="_getNativeSegment" sig="_getNativeSegment()" />
 
-<MemberMeta sourceHref="/source/terrain/proceduralterrain-ts/#L341" sourceLabel="ProceduralTerrain.ts:341" />
+<MemberMeta sourceHref="/source/terrain/proceduralterrain-ts/#L349" sourceLabel="ProceduralTerrain.ts:349" />
 
 _Inherited from `ProceduralTerrain#_getNativeSegment`_
 
@@ -107,7 +107,7 @@ Returns the maxNativeZoom segment of the deeper segment, out of the quad tree fo
 
 <MemberHeading id="togridheights" depth="3" name="_toGridHeights" sig="_toGridHeights()" />
 
-<MemberMeta sourceHref="/source/terrain/proceduralterrain-ts/#L381" sourceLabel="ProceduralTerrain.ts:381" />
+<MemberMeta sourceHref="/source/terrain/proceduralterrain-ts/#L389" sourceLabel="ProceduralTerrain.ts:389" />
 
 _Inherited from `ProceduralTerrain#_toGridHeights`_
 
@@ -117,7 +117,7 @@ Returns the grid heights of the segment, or the promise of them the worker makes
 
 <MemberHeading id="seturlrewritecallback" depth="3" name="setUrlRewriteCallback" sig="setUrlRewriteCallback(ur: UrlRewriteFunc)" />
 
-<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L249" sourceLabel="EmptyTerrain.ts:249" />
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L269" sourceLabel="EmptyTerrain.ts:269" />
 
 _Inherited from `EmptyTerrain#setUrlRewriteCallback`_
 
@@ -131,7 +131,7 @@ Sets url rewrite callback, used for custom url rewriting for every tile loading.
 
 <MemberHeading id="setattribution" depth="3" name="setAttribution" sig="setAttribution(html: string)" />
 
-<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L264" sourceLabel="EmptyTerrain.ts:264" />
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L284" sourceLabel="EmptyTerrain.ts:284" />
 
 _Inherited from `EmptyTerrain#setAttribution`_
 
@@ -145,7 +145,7 @@ Sets terrain provider attribution text.
 
 <MemberHeading id="getattribution" depth="3" name="getAttribution" sig="getAttribution(): string" />
 
-<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L276" sourceLabel="EmptyTerrain.ts:276" />
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L296" sourceLabel="EmptyTerrain.ts:296" />
 
 _Inherited from `EmptyTerrain#getAttribution`_
 
@@ -159,7 +159,7 @@ Gets terrain provider attribution.
 
 <MemberHeading id="handlesegmentterrain" depth="3" name="handleSegmentTerrain" sig="handleSegmentTerrain(segment: Segment)" />
 
-<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L334" sourceLabel="EmptyTerrain.ts:334" />
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L354" sourceLabel="EmptyTerrain.ts:354" />
 
 _Inherited from `EmptyTerrain#handleSegmentTerrain`_
 
@@ -173,7 +173,7 @@ Loads or creates segment elevation data.
 
 <MemberHeading id="getextent" depth="3" name="getExtent" sig="getExtent(): Extent" />
 
-<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L349" sourceLabel="EmptyTerrain.ts:349" />
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L369" sourceLabel="EmptyTerrain.ts:369" />
 
 _Inherited from `EmptyTerrain#getExtent`_
 
@@ -187,7 +187,7 @@ Returns the terrain extent, the whole globe by default.
 
 <MemberHeading id="getmaxheight" depth="3" name="getMaxHeight" sig="getMaxHeight(): number" />
 
-<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L366" sourceLabel="EmptyTerrain.ts:366" />
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L386" sourceLabel="EmptyTerrain.ts:386" />
 
 _Inherited from `EmptyTerrain#getMaxHeight`_
 
@@ -201,7 +201,7 @@ Returns the highest terrain point over the ellipsoid with the terrain height fac
 
 <MemberHeading id="getcacheinfo" depth="3" name="getCacheInfo" sig="getCacheInfo(): ITerrainCacheInfo | null" />
 
-<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L389" sourceLabel="EmptyTerrain.ts:389" />
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L409" sourceLabel="EmptyTerrain.ts:409" />
 
 _Inherited from `EmptyTerrain#getCacheInfo`_
 
@@ -215,9 +215,19 @@ Returns the cache state, null when the terrain has no cache.
 
 ## Instance Fields
 
+<MemberHeading id="name" depth="3" name="name" sig="name: string" />
+
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L253" sourceLabel="EmptyTerrain.ts:253" />
+
+_Inherited from `EmptyTerrain#name`_
+
+**Overrides:&#x20;**`ProceduralTerrain#name`
+
+Provider name.
+
 <MemberHeading id="iconsrc" depth="3" name="iconSrc" sig="iconSrc" />
 
-<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L285" sourceLabel="EmptyTerrain.ts:285" />
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L305" sourceLabel="EmptyTerrain.ts:305" />
 
 _Inherited from `EmptyTerrain#iconSrc`_
 

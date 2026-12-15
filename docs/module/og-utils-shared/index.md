@@ -190,9 +190,9 @@ var index = og.utils.binarySearch(numbers, 6, comparator); // 3
 
 <MemberHeading id="throttle" depth="3" name="throttle" sig="throttle(func: any, limit: Number, skip?: boolean)" />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L727" sourceLabel="shared.ts:727" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L730" sourceLabel="shared.ts:730" />
 
-Callback throttling
+Callback throttling. The returned function has a `cancel` method that drops a pending call and resets the window, so the next call runs immediately.
 
 **Parameters**
 
@@ -218,7 +218,7 @@ Callback throttling
 )"
 />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L780" sourceLabel="shared.ts:780" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L791" sourceLabel="shared.ts:791" />
 
 y2-----Q12--------------Q22--- | | | | | | | | y-------|-----P----------|---- | | | | | | | | | | | | | | | | | | | | y1-----Q11----|---------Q21--- | | | | | | x1 x x2
 
@@ -237,7 +237,7 @@ y2-----Q12--------------Q22--- | | | | | | | | y-------|-----P----------|---- | 
 
 <MemberHeading id="concattypedarrays" depth="3" name="concatTypedArrays" sig="concatTypedArrays(a: TypedArray, b: TypedArray | Array.<number>)" />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L912" sourceLabel="shared.ts:912" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L923" sourceLabel="shared.ts:923" />
 
 Concatenates two the same type arrays
 
@@ -248,7 +248,7 @@ Concatenates two the same type arrays
 
 <MemberHeading id="appendfloat32array" depth="3" name="appendFloat32Array" sig="appendFloat32Array(a: Float32Array, b: ArrayLike.<number>)" />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L927" sourceLabel="shared.ts:927" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L938" sourceLabel="shared.ts:938" />
 
 Appends `b` to `a` and returns an exact-length view. Grows the backing buffer by doubling, so repeated appends are amortized O(1). The caller must own `a.buffer` exclusively, including the unused space after `a`, which is overwritten. The result may share `a`'s buffer.
 
@@ -267,7 +267,7 @@ Appends `b` to `a` and returns an exact-length view. Grows the backing buffer by
 ): TypedArray | Array.<number>"
 />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L958" sourceLabel="shared.ts:958" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L969" sourceLabel="shared.ts:969" />
 
 Concatenates two the same arrays
 
@@ -290,7 +290,7 @@ Concatenates two the same arrays
 ): TypedArray"
 />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L975" sourceLabel="shared.ts:975" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L986" sourceLabel="shared.ts:986" />
 
 Convert simple array to typed
 
@@ -305,7 +305,7 @@ Convert simple array to typed
 
 <MemberHeading id="makearray" depth="3" name="makeArray" sig="makeArray(arr: TypedArray | Array.<number>): Array.<number>" />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L990" sourceLabel="shared.ts:990" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L1001" sourceLabel="shared.ts:1001" />
 
 Convert typed array to array
 
@@ -329,7 +329,7 @@ Convert typed array to array
 )"
 />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L1006" sourceLabel="shared.ts:1006" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L1017" sourceLabel="shared.ts:1017" />
 
 **Parameters**
 
@@ -350,7 +350,7 @@ Convert typed array to array
 )"
 />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L1043" sourceLabel="shared.ts:1043" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L1054" sourceLabel="shared.ts:1054" />
 
 **Parameters**
 
@@ -361,13 +361,13 @@ Convert typed array to array
 
 <MemberHeading id="getmatrixsubarrayboundsext" depth="3" name="getMatrixSubArrayBoundsExt" sig="getMatrixSubArrayBoundsExt()" />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L1144" sourceLabel="shared.ts:1144" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L1155" sourceLabel="shared.ts:1155" />
 
 Returns two float32 triangle coordinate arrays from inside of the source triangle array, with their bounds and squared geocentric radii.
 
 <MemberHeading id="loadimage" depth="3" name="loadImage" sig="loadImage(url: string): Promise.<Image>" />
 
-<MemberMeta badges="async" sourceHref="/source/utils/shared-ts/#L1218" sourceLabel="shared.ts:1218" />
+<MemberMeta badges="async" sourceHref="/source/utils/shared-ts/#L1229" sourceLabel="shared.ts:1229" />
 
 Promise for load images
 
@@ -381,7 +381,7 @@ Promise for load images
 
 <MemberHeading id="isimageloaded" depth="3" name="isImageLoaded" sig="isImageLoaded(image: HTMLImageElement): boolean" />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L1301" sourceLabel="shared.ts:1301" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L1312" sourceLabel="shared.ts:1312" />
 
 Gets image is loaded
 
@@ -395,7 +395,7 @@ Gets image is loaded
 
 <MemberHeading id="gettileimageresolution" depth="3" name="getTileImageResolution" sig="getTileImageResolution(x, y, z, imageSize, ellipsoid)" />
 
-<MemberMeta sourceHref="/source/utils/shared-ts/#L1359" sourceLabel="shared.ts:1359" />
+<MemberMeta sourceHref="/source/utils/shared-ts/#L1370" sourceLabel="shared.ts:1370" />
 
 **Parameters**
 
@@ -492,7 +492,7 @@ Converts XML to JSON
 ): Float64Array"
 />
 
-<MemberMeta badges="static" sourceHref="/source/utils/shared-ts/#L1075" sourceLabel="shared.ts:1075" />
+<MemberMeta badges="static" sourceHref="/source/utils/shared-ts/#L1086" sourceLabel="shared.ts:1086" />
 
 Returns 64-bit triangle coordinate array from inside of the source triangle array.
 
@@ -521,7 +521,7 @@ Returns 64-bit triangle coordinate array from inside of the source triangle arra
 ): Float32Array"
 />
 
-<MemberMeta badges="static" sourceHref="/source/utils/shared-ts/#L1112" sourceLabel="shared.ts:1112" />
+<MemberMeta badges="static" sourceHref="/source/utils/shared-ts/#L1123" sourceLabel="shared.ts:1123" />
 
 Returns 32-bit triangle coordinate array from inside of the source triangle array.
 

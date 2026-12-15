@@ -151,7 +151,7 @@ Sets url rewrite callback, used for custom url rewriting for every tile loading.
 
 <MemberHeading id="hasimagerytiles" depth="3" name="hasImageryTiles" sig="hasImageryTiles(): boolean" />
 
-<MemberMeta badges="abstract" sourceHref="/source/layer/layer-ts/#L485" sourceLabel="Layer.ts:485" />
+<MemberMeta badges="abstract" sourceHref="/source/layer/layer-ts/#L497" sourceLabel="Layer.ts:497" />
 
 _Inherited from `Layer#hasImageryTiles`_
 
@@ -165,7 +165,7 @@ Returns true if a layer has imagery tiles.
 
 <MemberHeading id="getid" depth="3" name="getID" sig="getID(): number" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L494" sourceLabel="Layer.ts:494" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L506" sourceLabel="Layer.ts:506" />
 
 _Inherited from `Layer#getID`_
 
@@ -179,7 +179,7 @@ Gets layer identifier.
 
 <MemberHeading id="isequal" depth="3" name="isEqual" sig="isEqual(layer: Layer): boolean" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L515" sourceLabel="Layer.ts:515" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L527" sourceLabel="Layer.ts:527" />
 
 _Inherited from `Layer#isEqual`_
 
@@ -197,7 +197,7 @@ Compares layers instances.
 
 <MemberHeading id="assignplanet" depth="3" name="_assignPlanet" sig="_assignPlanet(planet: Planet)" />
 
-<MemberMeta badges="abstract,protected" sourceHref="/source/layer/layer-ts/#L525" sourceLabel="Layer.ts:525" />
+<MemberMeta badges="abstract,protected" sourceHref="/source/layer/layer-ts/#L537" sourceLabel="Layer.ts:537" />
 
 _Inherited from `Layer#_assignPlanet`_
 
@@ -211,7 +211,7 @@ Assign the planet.
 
 <MemberHeading id="bindpicking" depth="3" name="_bindPicking" sig="_bindPicking()" />
 
-<MemberMeta badges="abstract,protected" sourceHref="/source/layer/layer-ts/#L565" sourceLabel="Layer.ts:565" />
+<MemberMeta badges="abstract,protected" sourceHref="/source/layer/layer-ts/#L577" sourceLabel="Layer.ts:577" />
 
 _Inherited from `Layer#_bindPicking`_
 
@@ -221,7 +221,7 @@ Assign picking color to the layer.
 
 <MemberHeading id="addto" depth="3" name="addTo" sig="addTo(planet: Planet)" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L574" sourceLabel="Layer.ts:574" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L586" sourceLabel="Layer.ts:586" />
 
 _Inherited from `Layer#addTo`_
 
@@ -235,7 +235,7 @@ Adds layer to the planet.
 
 <MemberHeading id="remove" depth="3" name="remove" sig="remove(): Layer" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L585" sourceLabel="Layer.ts:585" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L597" sourceLabel="Layer.ts:597" />
 
 _Inherited from `Layer#remove`_
 
@@ -249,7 +249,7 @@ Removes from a planet.
 
 <MemberHeading id="clear" depth="3" name="clear" sig="clear()" />
 
-<MemberMeta badges="abstract" sourceHref="/source/layer/layer-ts/#L611" sourceLabel="Layer.ts:611" />
+<MemberMeta badges="abstract" sourceHref="/source/layer/layer-ts/#L623" sourceLabel="Layer.ts:623" />
 
 _Inherited from `Layer#clear`_
 
@@ -259,7 +259,7 @@ Clears layer material.
 
 <MemberHeading id="setattribution" depth="3" name="setAttribution" sig="setAttribution(html: string)" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L630" sourceLabel="Layer.ts:630" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L642" sourceLabel="Layer.ts:642" />
 
 _Inherited from `Layer#setAttribution`_
 
@@ -273,7 +273,7 @@ Sets layer attribution text.
 
 <MemberHeading id="getattribution" depth="3" name="getAttribution" sig="getAttribution(): string" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L642" sourceLabel="Layer.ts:642" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L654" sourceLabel="Layer.ts:654" />
 
 _Inherited from `Layer#getAttribution`_
 
@@ -287,7 +287,7 @@ Gets layer attribution.
 
 <MemberHeading id="setheight" depth="3" name="setHeight" sig="setHeight(height: number)" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L651" sourceLabel="Layer.ts:651" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L663" sourceLabel="Layer.ts:663" />
 
 _Inherited from `Layer#setHeight`_
 
@@ -301,7 +301,7 @@ Sets height over the ground.
 
 <MemberHeading id="getheight" depth="3" name="getHeight" sig="getHeight(): number" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L661" sourceLabel="Layer.ts:661" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L673" sourceLabel="Layer.ts:673" />
 
 _Inherited from `Layer#getHeight`_
 
@@ -315,7 +315,7 @@ Gets layer height.
 
 <MemberHeading id="setzindex" depth="3" name="setZIndex" sig="setZIndex(zIndex: number)" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L670" sourceLabel="Layer.ts:670" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L682" sourceLabel="Layer.ts:682" />
 
 _Inherited from `Layer#setZIndex`_
 
@@ -329,7 +329,7 @@ Sets z-index.
 
 <MemberHeading id="getzindex" depth="3" name="getZIndex" sig="getZIndex(): number" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L680" sourceLabel="Layer.ts:680" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L692" sourceLabel="Layer.ts:692" />
 
 _Inherited from `Layer#getZIndex`_
 
@@ -343,7 +343,7 @@ Gets z-index.
 
 <MemberHeading id="bringtofront" depth="3" name="bringToFront" sig="bringToFront()" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L688" sourceLabel="Layer.ts:688" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L700" sourceLabel="Layer.ts:700" />
 
 _Inherited from `Layer#bringToFront`_
 
@@ -353,7 +353,7 @@ Sets z-index to the maximum value relative to other layers on the planet.
 
 <MemberHeading id="isbaselayer" depth="3" name="isBaseLayer" sig="isBaseLayer(): boolean" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L703" sourceLabel="Layer.ts:703" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L715" sourceLabel="Layer.ts:715" />
 
 _Inherited from `Layer#isBaseLayer`_
 
@@ -367,7 +367,7 @@ Returns true if the layer is a base.
 
 <MemberHeading id="setbaselayer" depth="3" name="setBaseLayer" sig="setBaseLayer(isBaseLayer: boolean)" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L712" sourceLabel="Layer.ts:712" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L724" sourceLabel="Layer.ts:724" />
 
 _Inherited from `Layer#setBaseLayer`_
 
@@ -381,7 +381,7 @@ Sets base layer type flag.
 
 <MemberHeading id="getvisibility" depth="3" name="getVisibility" sig="getVisibility(): boolean" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L808" sourceLabel="Layer.ts:808" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L820" sourceLabel="Layer.ts:820" />
 
 _Inherited from `Layer#getVisibility`_
 
@@ -395,7 +395,7 @@ Gets layer visibility.
 
 <MemberHeading id="setextent" depth="3" name="setExtent" sig="setExtent(extent: Extent)" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L817" sourceLabel="Layer.ts:817" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L829" sourceLabel="Layer.ts:829" />
 
 _Inherited from `Layer#setExtent`_
 
@@ -409,7 +409,7 @@ Sets visible geographical extent.
 
 <MemberHeading id="getextent" depth="3" name="getExtent" sig="getExtent(): Extent" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L842" sourceLabel="Layer.ts:842" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L854" sourceLabel="Layer.ts:854" />
 
 _Inherited from `Layer#getExtent`_
 
@@ -423,7 +423,7 @@ Gets layer extent.
 
 <MemberHeading id="getextentmerc" depth="3" name="getExtentMerc" sig="getExtentMerc(): Extent" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L851" sourceLabel="Layer.ts:851" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L863" sourceLabel="Layer.ts:863" />
 
 _Inherited from `Layer#getExtentMerc`_
 
@@ -437,7 +437,7 @@ Gets layer web-mercator extent.
 
 <MemberHeading id="flyextent" depth="3" name="flyExtent" sig="flyExtent()" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L859" sourceLabel="Layer.ts:859" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L871" sourceLabel="Layer.ts:871" />
 
 _Inherited from `Layer#flyExtent`_
 
@@ -447,7 +447,7 @@ Fly extent.
 
 <MemberHeading id="viewextent" depth="3" name="viewExtent" sig="viewExtent()" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L867" sourceLabel="Layer.ts:867" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L879" sourceLabel="Layer.ts:879" />
 
 _Inherited from `Layer#viewExtent`_
 
@@ -463,7 +463,7 @@ View extent.
 
 <MemberHeading id="pickingcolor" depth="3" name="_pickingColor" sig="_pickingColor: Vec3" />
 
-<MemberMeta badges="protected" sourceHref="/source/layer/layer-ts/#L323" sourceLabel="Layer.ts:323" />
+<MemberMeta badges="protected" sourceHref="/source/layer/layer-ts/#L319" sourceLabel="Layer.ts:319" />
 
 _Inherited from `Layer#_pickingColor`_
 
@@ -471,9 +471,19 @@ _Inherited from `Layer#_pickingColor`_
 
 Layer picking color. Assign when added to the planet.
 
+<MemberHeading id="name" depth="3" name="name" sig="name: string" />
+
+<MemberMeta sourceHref="/source/layer/layer-ts/#L361" sourceLabel="Layer.ts:361" />
+
+_Inherited from `Layer#name`_
+
+**Overrides:&#x20;**`Layer#name`
+
+Layer user name.
+
 <MemberHeading id="nighttexturecoefficient" depth="3" name="nightTextureCoefficient" sig="nightTextureCoefficient: number" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L459" sourceLabel="Layer.ts:459" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L471" sourceLabel="Layer.ts:471" />
 
 _Inherited from `Layer#nightTextureCoefficient`_
 
@@ -483,7 +493,7 @@ Night texture blending coefficient.
 
 <MemberHeading id="id" depth="3" name="_id" sig="_id" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L505" sourceLabel="Layer.ts:505" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L517" sourceLabel="Layer.ts:517" />
 
 _Inherited from `Layer#_id`_
 
@@ -491,7 +501,7 @@ _Inherited from `Layer#_id`_
 
 <MemberHeading id="planet" depth="3" name="planet" sig="planet" />
 
-<MemberMeta sourceHref="/source/layer/layer-ts/#L621" sourceLabel="Layer.ts:621" />
+<MemberMeta sourceHref="/source/layer/layer-ts/#L633" sourceLabel="Layer.ts:633" />
 
 _Inherited from `Layer#planet`_
 

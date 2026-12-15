@@ -677,7 +677,7 @@ Returns the rectangles of the image points on the cube faces, in the native coor
 
 <MemberHeading id="stretchchannel" depth="3" name="stretchChannel" sig="stretchChannel()" />
 
-<MemberMeta sourceHref="/source/layer/geotifflayer-ts/#L52" sourceLabel="GeoTIFFLayer.ts:52" />
+<MemberMeta sourceHref="/source/layer/geotifflayer-ts/#L53" sourceLabel="GeoTIFFLayer.ts:53" />
 
 Fills the contrast stretch of a channel from the band statistics, keeping an explicit stretch untouched.
 
@@ -690,7 +690,7 @@ Fills the contrast stretch of a channel from the band statistics, keeping an exp
 ): Array.<Entity>"
 />
 
-<MemberMeta sourceHref="/source/layer/vector-ts/#L52" sourceLabel="Vector.ts:52" />
+<MemberMeta sourceHref="/source/layer/vector-ts/#L53" sourceLabel="Vector.ts:53" />
 
 Creates entity instance array.
 
@@ -767,6 +767,12 @@ Converts raw RGB/RGBA raster array(s) directly to an ImageData.
 <MemberMeta badges="async" sourceHref="/source/layer/geotiff/geotiffreader-ts/#L32" sourceLabel="GeoTIFFReader.ts:32" />
 
 Finds why a url failed to open, geotiff tells only "Request failed".
+
+<MemberHeading id="skipfailedsource" depth="3" name="skipFailedSource" sig="skipFailedSource()" />
+
+<MemberMeta sourceHref="/source/layer/geotiff/multigeotiffreader-ts/#L31" sourceLabel="MultiGeoTIFFReader.ts:31" />
+
+A source that failed to read is skipped. If the connection is lost, the whole tile fails, so it is not kept without the source and loads again when the connection is restored.
 
 <MemberHeading id="parsecrscode" depth="3" name="parseCrsCode" sig="parseCrsCode()" />
 
@@ -1875,6 +1881,35 @@ Returns the lower median of the first n values, partially reorders them.
 **Returns**
 
 - `number`
+
+<MemberHeading id="settheme" depth="3" name="setTheme" sig="setTheme(themeName: string)" />
+
+<MemberMeta sourceHref="/source/theme-ts/#L14" sourceLabel="theme.ts:14" />
+
+Switches the ui theme: puts the theme class on the body.
+
+A theme of your own is a class of its own, ".my-theme" with the og css variables it overrides.
+
+**Parameters**
+
+- `themeName` (string) — Theme class name.
+
+**Example**
+
+```js
+og.setTheme("og-theme-light");
+og.setTheme("my-theme");
+```
+
+<MemberHeading id="gettheme" depth="3" name="getTheme" sig="getTheme(): string" />
+
+<MemberMeta sourceHref="/source/theme-ts/#L25" sourceLabel="theme.ts:25" />
+
+Theme class the ui renders with.
+
+**Returns**
+
+- `string`
 
 <MemberHeading id="isvertical" depth="3" name="isVertical" sig="isVertical()" />
 

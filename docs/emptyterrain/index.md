@@ -7,9 +7,15 @@ description: Class represents a terrain provider without elevation data.
 
 # EmptyTerrain
 
-<SourceLink href="/source/terrain/emptyterrain-ts/#L78" label="EmptyTerrain.ts:78" />
+<SourceLink href="/source/terrain/emptyterrain-ts/#L87" label="EmptyTerrain.ts:87" />
 
 Class represents a terrain provider without elevation data.
+
+**Fires**
+
+- `event:changename`
+- `event:load`
+- `event:loadend`
 
 ---
 
@@ -38,7 +44,7 @@ Class represents a terrain provider without elevation data.
 
 <MemberHeading id="seturlrewritecallback" depth="3" name="setUrlRewriteCallback" sig="setUrlRewriteCallback(ur: UrlRewriteFunc)" />
 
-<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L249" sourceLabel="EmptyTerrain.ts:249" />
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L269" sourceLabel="EmptyTerrain.ts:269" />
 
 Sets url rewrite callback, used for custom url rewriting for every tile loading.
 
@@ -48,7 +54,7 @@ Sets url rewrite callback, used for custom url rewriting for every tile loading.
 
 <MemberHeading id="setattribution" depth="3" name="setAttribution" sig="setAttribution(html: string)" />
 
-<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L264" sourceLabel="EmptyTerrain.ts:264" />
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L284" sourceLabel="EmptyTerrain.ts:284" />
 
 Sets terrain provider attribution text.
 
@@ -58,7 +64,7 @@ Sets terrain provider attribution text.
 
 <MemberHeading id="getattribution" depth="3" name="getAttribution" sig="getAttribution(): string" />
 
-<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L276" sourceLabel="EmptyTerrain.ts:276" />
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L296" sourceLabel="EmptyTerrain.ts:296" />
 
 Gets terrain provider attribution.
 
@@ -68,7 +74,7 @@ Gets terrain provider attribution.
 
 <MemberHeading id="handlesegmentterrain" depth="3" name="handleSegmentTerrain" sig="handleSegmentTerrain(segment: Segment)" />
 
-<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L334" sourceLabel="EmptyTerrain.ts:334" />
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L354" sourceLabel="EmptyTerrain.ts:354" />
 
 Loads or creates segment elevation data.
 
@@ -78,7 +84,7 @@ Loads or creates segment elevation data.
 
 <MemberHeading id="getextent" depth="3" name="getExtent" sig="getExtent(): Extent" />
 
-<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L349" sourceLabel="EmptyTerrain.ts:349" />
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L369" sourceLabel="EmptyTerrain.ts:369" />
 
 Returns the terrain extent, the whole globe by default.
 
@@ -88,13 +94,13 @@ Returns the terrain extent, the whole globe by default.
 
 <MemberHeading id="flyextent" depth="3" name="flyExtent" sig="flyExtent()" />
 
-<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L357" sourceLabel="EmptyTerrain.ts:357" />
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L377" sourceLabel="EmptyTerrain.ts:377" />
 
 Flies the camera of the planet the terrain is active on to the terrain extent.
 
 <MemberHeading id="getmaxheight" depth="3" name="getMaxHeight" sig="getMaxHeight(): number" />
 
-<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L366" sourceLabel="EmptyTerrain.ts:366" />
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L386" sourceLabel="EmptyTerrain.ts:386" />
 
 Returns the highest terrain point over the ellipsoid with the terrain height factor, in meters.
 
@@ -104,7 +110,7 @@ Returns the highest terrain point over the ellipsoid with the terrain height fac
 
 <MemberHeading id="getcacheinfo" depth="3" name="getCacheInfo" sig="getCacheInfo(): ITerrainCacheInfo | null" />
 
-<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L389" sourceLabel="EmptyTerrain.ts:389" />
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L409" sourceLabel="EmptyTerrain.ts:409" />
 
 Returns the cache state, null when the terrain has no cache.
 
@@ -114,9 +120,15 @@ Returns the cache state, null when the terrain has no cache.
 
 ## Instance Fields
 
+<MemberHeading id="name" depth="3" name="name" sig="name: string" />
+
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L253" sourceLabel="EmptyTerrain.ts:253" />
+
+Provider name.
+
 <MemberHeading id="iconsrc" depth="3" name="iconSrc" sig="iconSrc" />
 
-<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L285" sourceLabel="EmptyTerrain.ts:285" />
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L305" sourceLabel="EmptyTerrain.ts:305" />
 
 Gets terrain provider icon.
 
@@ -126,7 +138,7 @@ Gets terrain provider icon.
 
 <MemberHeading id="iconsrc" depth="3" name="iconSrc" sig="iconSrc" />
 
-<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L294" sourceLabel="EmptyTerrain.ts:294" />
+<MemberMeta sourceHref="/source/terrain/emptyterrain-ts/#L314" sourceLabel="EmptyTerrain.ts:314" />
 
 Sets terrain provider icon.
 

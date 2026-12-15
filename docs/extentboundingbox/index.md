@@ -6,7 +6,7 @@ longname: ExtentBoundingBox
 
 # ExtentBoundingBox
 
-<SourceLink href="/source/globe-ts/#L129" label="Globe.ts:129" />
+<SourceLink href="/source/globe-ts/#L130" label="Globe.ts:130" />
 
 **Type**
 

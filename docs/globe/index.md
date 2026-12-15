@@ -7,7 +7,7 @@ description: Creates a WebGL context with globe.
 
 # Globe
 
-<SourceLink href="/source/globe-ts/#L200" label="Globe.ts:200" />
+<SourceLink href="/source/globe-ts/#L202" label="Globe.ts:202" />
 
 Creates a WebGL context with globe.
 
@@ -72,6 +72,7 @@ globus = new Globe({
   - `options.quadTreeStrategyPrototype` (number, optional) — Prototype of quadTree. QuadTreeStrategy for Earth is default.
   - `options.msaa` (number, optional, default: 0) — MSAA antialiasing parameter: 2,4,8,16. Default is 0.
   - `options.hdrFormat` (string, optional, default: "\\"RGBA16F\\"") — Format of the forward and HDR render targets: "RGBA16F", "SRGB8\_ALPHA8" or "RGBA8". The 8-bit ones halve their memory traffic but clip colors above 1.0, so they suit scenes without the atmosphere.
+  - `options.floatDepth` (boolean, optional, default: false) — Uses 32-bit float depth buffer, keeps very distant objects visible.
   - `options.deferredDisabled` (boolean, optional, default: false) — Disables deferred and WOIT pipelines and renders objects with forward shaders.
   - `options.pixelRatio` (number, optional) — Device pixel ratio. Default is current screen DPI.
   - `options.atmosphereEnabled` (boolean, optional) — Enables atmosphere effect.
@@ -92,13 +93,13 @@ globus = new Globe({
 
 <MemberHeading id="fadein" depth="3" name="fadeIn" sig="fadeIn()" />
 
-<MemberMeta sourceHref="/source/globe-ts/#L520" sourceLabel="Globe.ts:520" />
+<MemberMeta sourceHref="/source/globe-ts/#L523" sourceLabel="Globe.ts:523" />
 
 Starts screen brightness fading in effect by the duration time.
 
 <MemberHeading id="fadeout" depth="3" name="fadeOut" sig="fadeOut()" />
 
-<MemberMeta sourceHref="/source/globe-ts/#L528" sourceLabel="Globe.ts:528" />
+<MemberMeta sourceHref="/source/globe-ts/#L531" sourceLabel="Globe.ts:531" />
 
 Starts screen brightness fading out effect by the duration time.
 
@@ -106,12 +107,12 @@ Starts screen brightness fading out effect by the duration time.
 
 <MemberHeading id="inner" depth="3" name="$inner" sig="$inner: Element" />
 
-<MemberMeta sourceHref="/source/globe-ts/#L253" sourceLabel="Globe.ts:253" />
+<MemberMeta sourceHref="/source/globe-ts/#L255" sourceLabel="Globe.ts:255" />
 
 Dom element where WebGL canvas creates
 
 <MemberHeading id="extensions" depth="3" name="extensions" sig="extensions: ExtensionHost" />
 
-<MemberMeta sourceHref="/source/globe-ts/#L507" sourceLabel="Globe.ts:507" />
+<MemberMeta sourceHref="/source/globe-ts/#L510" sourceLabel="Globe.ts:510" />
 
 Globe extensions, the renderer extensions host.

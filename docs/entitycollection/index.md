@@ -7,7 +7,7 @@ description: An observable collection of og.Entity instances where each entity h
 
 # EntityCollection
 
-<SourceLink href="/source/entity/entitycollection-ts/#L108" label="EntityCollection.ts:108" />
+<SourceLink href="/source/entity/entitycollection-ts/#L109" label="EntityCollection.ts:109" />
 
 An observable collection of og.Entity instances where each entity has a unique id. Entity collection provides handlers for each type of entity like billboard, label or 3ds object.
 
@@ -19,6 +19,7 @@ An observable collection of og.Entity instances where each entity has a unique i
 - `event:remove`
 - `event:entityadd`
 - `event:entityremove`
+- `event:entitychangename`
 - `event:visibilitychange`
 - `event:mousemove`
 - `event:mouseenter`
@@ -76,7 +77,7 @@ An observable collection of og.Entity instances where each entity has a unique i
 
 <MemberHeading id="setvisibility" depth="3" name="setVisibility" sig="setVisibility(visibility: boolean)" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L379" sourceLabel="EntityCollection.ts:379" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L380" sourceLabel="EntityCollection.ts:380" />
 
 Sets collection visibility.
 
@@ -86,13 +87,13 @@ Sets collection visibility.
 
 <MemberHeading id="requestredraw" depth="3" name="requestRedraw" sig="requestRedraw()" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L391" sourceLabel="EntityCollection.ts:391" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L392" sourceLabel="EntityCollection.ts:392" />
 
 Requests the next frame to be rendered.
 
 <MemberHeading id="settime" depth="3" name="setTime" sig="setTime(time: number)" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L400" sourceLabel="EntityCollection.ts:400" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L401" sourceLabel="EntityCollection.ts:401" />
 
 Sets the current time of polylines and strips with path times.
 
@@ -102,7 +103,7 @@ Sets the current time of polylines and strips with path times.
 
 <MemberHeading id="settimeopacity" depth="3" name="setTimeOpacity" sig="setTimeOpacity(past: number, future: number)" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L412" sourceLabel="EntityCollection.ts:412" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L413" sourceLabel="EntityCollection.ts:413" />
 
 Sets opacity multipliers of the path parts passed and ahead of the current time.
 
@@ -113,7 +114,7 @@ Sets opacity multipliers of the path parts passed and ahead of the current time.
 
 <MemberHeading id="getvisibility" depth="3" name="getVisibility" sig="getVisibility(): boolean" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L423" sourceLabel="EntityCollection.ts:423" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L424" sourceLabel="EntityCollection.ts:424" />
 
 Returns collection visibility.
 
@@ -123,7 +124,7 @@ Returns collection visibility.
 
 <MemberHeading id="setopacity" depth="3" name="setOpacity" sig="setOpacity(opacity: number)" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L432" sourceLabel="EntityCollection.ts:432" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L433" sourceLabel="EntityCollection.ts:433" />
 
 Sets collection opacity.
 
@@ -133,7 +134,7 @@ Sets collection opacity.
 
 <MemberHeading id="setpickingenabled" depth="3" name="setPickingEnabled" sig="setPickingEnabled(enable: boolean)" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L442" sourceLabel="EntityCollection.ts:442" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L443" sourceLabel="EntityCollection.ts:443" />
 
 Sets collection picking ability.
 
@@ -143,7 +144,7 @@ Sets collection picking ability.
 
 <MemberHeading id="setreceiveprojectors" depth="3" name="setReceiveProjectors" sig="setReceiveProjectors(enable: boolean)" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L457" sourceLabel="EntityCollection.ts:457" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L458" sourceLabel="EntityCollection.ts:458" />
 
 Sets whether this collection receives projector effects.
 
@@ -153,7 +154,7 @@ Sets whether this collection receives projector effects.
 
 <MemberHeading id="setreceiveframetransparency" depth="3" name="setReceiveFrameTransparency" sig="setReceiveFrameTransparency(enable: boolean)" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L466" sourceLabel="EntityCollection.ts:466" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L467" sourceLabel="EntityCollection.ts:467" />
 
 Sets whether this collection receives frame transparency.
 
@@ -163,7 +164,7 @@ Sets whether this collection receives frame transparency.
 
 <MemberHeading id="setreceiveshadows" depth="3" name="setReceiveShadows" sig="setReceiveShadows(enable: boolean)" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L475" sourceLabel="EntityCollection.ts:475" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L476" sourceLabel="EntityCollection.ts:476" />
 
 Sets whether this collection receives shadow map effects.
 
@@ -173,7 +174,7 @@ Sets whether this collection receives shadow map effects.
 
 <MemberHeading id="getopacity" depth="3" name="getOpacity" sig="getOpacity(): number" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L484" sourceLabel="EntityCollection.ts:484" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L485" sourceLabel="EntityCollection.ts:485" />
 
 Gets collection opacity.
 
@@ -193,7 +194,7 @@ Gets collection opacity.
 )"
 />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L499" sourceLabel="EntityCollection.ts:499" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L500" sourceLabel="EntityCollection.ts:500" />
 
 Sets scale by distance parameters.
 
@@ -206,13 +207,13 @@ Sets scale by distance parameters.
 
 <MemberHeading id="applyterraincollision" depth="3" name="applyTerrainCollision" sig="applyTerrainCollision()" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L522" sourceLabel="EntityCollection.ts:522" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L523" sourceLabel="EntityCollection.ts:523" />
 
 Aligns collection entities to terrain. Currently applies to polyline entities.
 
 <MemberHeading id="add" depth="3" name="add" sig="add(entity: Entity): EntityCollection" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L663" sourceLabel="EntityCollection.ts:663" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L664" sourceLabel="EntityCollection.ts:664" />
 
 Adds entity to the collection and returns collection.
 
@@ -226,7 +227,7 @@ Adds entity to the collection and returns collection.
 
 <MemberHeading id="addentities" depth="3" name="addEntities" sig="addEntities(entities: Array.<Entity>): EntityCollection" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L680" sourceLabel="EntityCollection.ts:680" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L681" sourceLabel="EntityCollection.ts:681" />
 
 Adds entities array to the collection and returns collection.
 
@@ -240,7 +241,7 @@ Adds entities array to the collection and returns collection.
 
 <MemberHeading id="belongs" depth="3" name="belongs" sig="belongs(entity: Entity): boolean" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L693" sourceLabel="EntityCollection.ts:693" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L694" sourceLabel="EntityCollection.ts:694" />
 
 Returns true if the entity belongs to this collection, otherwise returns false.
 
@@ -254,7 +255,7 @@ Returns true if the entity belongs to this collection, otherwise returns false.
 
 <MemberHeading id="removeentity" depth="3" name="removeEntity" sig="removeEntity(entity: Entity)" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L756" sourceLabel="EntityCollection.ts:756" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L757" sourceLabel="EntityCollection.ts:757" />
 
 Removes entity from this collection.
 
@@ -264,13 +265,13 @@ Removes entity from this collection.
 
 <MemberHeading id="createpickingcolors" depth="3" name="createPickingColors" sig="createPickingColors()" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L775" sourceLabel="EntityCollection.ts:775" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L776" sourceLabel="EntityCollection.ts:776" />
 
 Creates or refresh collected entities picking color.
 
 <MemberHeading id="reindexentitiesarray" depth="3" name="reindexEntitiesArray" sig="reindexEntitiesArray(startIndex: number)" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L801" sourceLabel="EntityCollection.ts:801" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L802" sourceLabel="EntityCollection.ts:802" />
 
 Refresh collected entities indexes from startIndex entities collection array position.
 
@@ -280,7 +281,7 @@ Refresh collected entities indexes from startIndex entities collection array pos
 
 <MemberHeading id="addto" depth="3" name="addTo" sig="addTo(scene: Scene, isHidden?: boolean): EntityCollection" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L815" sourceLabel="EntityCollection.ts:815" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L816" sourceLabel="EntityCollection.ts:816" />
 
 Adds this collection to render node.
 
@@ -295,7 +296,7 @@ Adds this collection to render node.
 
 <MemberHeading id="bindscene" depth="3" name="bindScene" sig="bindScene(scene: Scene)" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L827" sourceLabel="EntityCollection.ts:827" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L828" sourceLabel="EntityCollection.ts:828" />
 
 This function is called in the Scene assign function.
 
@@ -305,7 +306,7 @@ This function is called in the Scene assign function.
 
 <MemberHeading id="updategeodeticcoordinates" depth="3" name="_updateGeodeticCoordinates" sig="_updateGeodeticCoordinates(ellipsoid: Ellipsoid)" />
 
-<MemberMeta badges="protected" sourceHref="/source/entity/entitycollection-ts/#L862" sourceLabel="EntityCollection.ts:862" />
+<MemberMeta badges="protected" sourceHref="/source/entity/entitycollection-ts/#L863" sourceLabel="EntityCollection.ts:863" />
 
 Updates coordinates all lonLat entities in collection after collection attached to the planet node.
 
@@ -315,31 +316,31 @@ Updates coordinates all lonLat entities in collection after collection attached 
 
 <MemberHeading id="updatebillboardstextureatlas" depth="3" name="updateBillboardsTextureAtlas" sig="updateBillboardsTextureAtlas()" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L875" sourceLabel="EntityCollection.ts:875" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L876" sourceLabel="EntityCollection.ts:876" />
 
 Updates billboard texture atlas.
 
 <MemberHeading id="updatelabelsfontatlas" depth="3" name="updateLabelsFontAtlas" sig="updateLabelsFontAtlas()" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L886" sourceLabel="EntityCollection.ts:886" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L887" sourceLabel="EntityCollection.ts:887" />
 
 Updates labels font atlas.
 
 <MemberHeading id="updatestroketextureatlas" depth="3" name="updateStrokeTextureAtlas" sig="updateStrokeTextureAtlas()" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L901" sourceLabel="EntityCollection.ts:901" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L902" sourceLabel="EntityCollection.ts:902" />
 
 Updates stroke texture atlas.
 
 <MemberHeading id="remove" depth="3" name="remove" sig="remove()" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L916" sourceLabel="EntityCollection.ts:916" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L917" sourceLabel="EntityCollection.ts:917" />
 
 Removes collection from render node.
 
 <MemberHeading id="getentities" depth="3" name="getEntities" sig="getEntities(): Array.<Entity>" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L930" sourceLabel="EntityCollection.ts:930" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L931" sourceLabel="EntityCollection.ts:931" />
 
 Gets entity array.
 
@@ -349,7 +350,7 @@ Gets entity array.
 
 <MemberHeading id="each" depth="3" name="each" sig="each(callback: function)" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L939" sourceLabel="EntityCollection.ts:939" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L940" sourceLabel="EntityCollection.ts:940" />
 
 Safety entities loop.
 
@@ -359,7 +360,7 @@ Safety entities loop.
 
 <MemberHeading id="clear" depth="3" name="clear" sig="clear()" />
 
-<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L951" sourceLabel="EntityCollection.ts:951" />
+<MemberMeta sourceHref="/source/entity/entitycollection-ts/#L952" sourceLabel="EntityCollection.ts:952" />
 
 Removes all entities from collection and clear handlers.
 
@@ -367,192 +368,198 @@ Removes all entities from collection and clear handlers.
 
 <MemberHeading id="draw" depth="3" name="draw" sig="draw" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1038" sourceLabel="EntityCollection.ts:1038" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1040" sourceLabel="EntityCollection.ts:1040" />
 
 Triggered when collection entities begin draw.
 
 <MemberHeading id="drawend" depth="3" name="drawend" sig="drawend" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1044" sourceLabel="EntityCollection.ts:1044" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1046" sourceLabel="EntityCollection.ts:1046" />
 
 Triggered after collection has drawn.
 
 <MemberHeading id="add" depth="3" name="add" sig="add" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1050" sourceLabel="EntityCollection.ts:1050" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1052" sourceLabel="EntityCollection.ts:1052" />
 
 Triggered when added to the render node.
 
 <MemberHeading id="remove" depth="3" name="remove" sig="remove" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1056" sourceLabel="EntityCollection.ts:1056" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1058" sourceLabel="EntityCollection.ts:1058" />
 
 Triggered when removed from the render node.
 
 <MemberHeading id="entityadd" depth="3" name="entityadd" sig="entityadd" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1062" sourceLabel="EntityCollection.ts:1062" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1064" sourceLabel="EntityCollection.ts:1064" />
 
 Triggered when new entity added to the collection.
 
 <MemberHeading id="entityremove" depth="3" name="entityremove" sig="entityremove" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1068" sourceLabel="EntityCollection.ts:1068" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1070" sourceLabel="EntityCollection.ts:1070" />
 
 Triggered when entity removes from the collection.
 
+<MemberHeading id="entitychangename" depth="3" name="entitychangename" sig="entitychangename" />
+
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1076" sourceLabel="EntityCollection.ts:1076" />
+
+Triggered when entity name changes.
+
 <MemberHeading id="visibilitychange" depth="3" name="visibilitychange" sig="visibilitychange" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1074" sourceLabel="EntityCollection.ts:1074" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1082" sourceLabel="EntityCollection.ts:1082" />
 
 Triggered when visibility changes.
 
 <MemberHeading id="mousemove" depth="3" name="mousemove" sig="mousemove" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1080" sourceLabel="EntityCollection.ts:1080" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1088" sourceLabel="EntityCollection.ts:1088" />
 
 Triggered when mouse moves over the entity.
 
 <MemberHeading id="mouseenter" depth="3" name="mouseenter" sig="mouseenter" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1086" sourceLabel="EntityCollection.ts:1086" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1094" sourceLabel="EntityCollection.ts:1094" />
 
 Triggered when mouse has entered over the entity.
 
 <MemberHeading id="mouseleave" depth="3" name="mouseleave" sig="mouseleave" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1092" sourceLabel="EntityCollection.ts:1092" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1100" sourceLabel="EntityCollection.ts:1100" />
 
 Triggered when mouse leaves the entity.
 
 <MemberHeading id="lclick" depth="3" name="lclick" sig="lclick" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1098" sourceLabel="EntityCollection.ts:1098" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1106" sourceLabel="EntityCollection.ts:1106" />
 
 Mouse left button clicked.
 
 <MemberHeading id="rclick" depth="3" name="rclick" sig="rclick" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1104" sourceLabel="EntityCollection.ts:1104" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1112" sourceLabel="EntityCollection.ts:1112" />
 
 Mouse right button clicked.
 
 <MemberHeading id="mclick" depth="3" name="mclick" sig="mclick" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1110" sourceLabel="EntityCollection.ts:1110" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1118" sourceLabel="EntityCollection.ts:1118" />
 
 Mouse right button clicked.
 
 <MemberHeading id="ldblclick" depth="3" name="ldblclick" sig="ldblclick" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1116" sourceLabel="EntityCollection.ts:1116" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1124" sourceLabel="EntityCollection.ts:1124" />
 
 Mouse left button double click.
 
 <MemberHeading id="rdblclick" depth="3" name="rdblclick" sig="rdblclick" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1122" sourceLabel="EntityCollection.ts:1122" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1130" sourceLabel="EntityCollection.ts:1130" />
 
 Mouse right button double click.
 
 <MemberHeading id="mdblclick" depth="3" name="mdblclick" sig="mdblclick" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1128" sourceLabel="EntityCollection.ts:1128" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1136" sourceLabel="EntityCollection.ts:1136" />
 
 Mouse middle button double click.
 
 <MemberHeading id="lup" depth="3" name="lup" sig="lup" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1134" sourceLabel="EntityCollection.ts:1134" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1142" sourceLabel="EntityCollection.ts:1142" />
 
 Mouse left button up(stop pressing).
 
 <MemberHeading id="rup" depth="3" name="rup" sig="rup" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1140" sourceLabel="EntityCollection.ts:1140" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1148" sourceLabel="EntityCollection.ts:1148" />
 
 Mouse right button up(stop pressing).
 
 <MemberHeading id="mup" depth="3" name="mup" sig="mup" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1146" sourceLabel="EntityCollection.ts:1146" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1154" sourceLabel="EntityCollection.ts:1154" />
 
 Mouse middle button up(stop pressing).
 
 <MemberHeading id="ldown" depth="3" name="ldown" sig="ldown" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1152" sourceLabel="EntityCollection.ts:1152" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1160" sourceLabel="EntityCollection.ts:1160" />
 
 Mouse left button is just pressed down(start pressing).
 
 <MemberHeading id="rdown" depth="3" name="rdown" sig="rdown" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1158" sourceLabel="EntityCollection.ts:1158" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1166" sourceLabel="EntityCollection.ts:1166" />
 
 Mouse right button is just pressed down(start pressing).
 
 <MemberHeading id="mdown" depth="3" name="mdown" sig="mdown" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1164" sourceLabel="EntityCollection.ts:1164" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1172" sourceLabel="EntityCollection.ts:1172" />
 
 Mouse middle button is just pressed down(start pressing).
 
 <MemberHeading id="lhold" depth="3" name="lhold" sig="lhold" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1170" sourceLabel="EntityCollection.ts:1170" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1178" sourceLabel="EntityCollection.ts:1178" />
 
 Mouse left button is pressing.
 
 <MemberHeading id="rhold" depth="3" name="rhold" sig="rhold" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1176" sourceLabel="EntityCollection.ts:1176" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1184" sourceLabel="EntityCollection.ts:1184" />
 
 Mouse right button is pressing.
 
 <MemberHeading id="mhold" depth="3" name="mhold" sig="mhold" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1182" sourceLabel="EntityCollection.ts:1182" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1190" sourceLabel="EntityCollection.ts:1190" />
 
 Mouse middle button is pressing.
 
 <MemberHeading id="mousewheel" depth="3" name="mousewheel" sig="mousewheel" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1188" sourceLabel="EntityCollection.ts:1188" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1196" sourceLabel="EntityCollection.ts:1196" />
 
 Mouse wheel is rotated.
 
 <MemberHeading id="touchmove" depth="3" name="touchmove" sig="touchmove" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1194" sourceLabel="EntityCollection.ts:1194" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1202" sourceLabel="EntityCollection.ts:1202" />
 
 Triggered when touch moves over the entity.
 
 <MemberHeading id="touchstart" depth="3" name="touchstart" sig="touchstart" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1200" sourceLabel="EntityCollection.ts:1200" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1208" sourceLabel="EntityCollection.ts:1208" />
 
 Triggered when entity begins to touch.
 
 <MemberHeading id="touchend" depth="3" name="touchend" sig="touchend" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1206" sourceLabel="EntityCollection.ts:1206" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1214" sourceLabel="EntityCollection.ts:1214" />
 
 Triggered when entity ends touching.
 
 <MemberHeading id="doubletouch" depth="3" name="doubletouch" sig="doubletouch" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1212" sourceLabel="EntityCollection.ts:1212" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1220" sourceLabel="EntityCollection.ts:1220" />
 
 Triggered entity double touch.
 
 <MemberHeading id="touchleave" depth="3" name="touchleave" sig="touchleave" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1218" sourceLabel="EntityCollection.ts:1218" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1226" sourceLabel="EntityCollection.ts:1226" />
 
 Triggered when touching leaves entity.
 
 <MemberHeading id="touchenter" depth="3" name="touchenter" sig="touchenter" />
 
-<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1224" sourceLabel="EntityCollection.ts:1224" />
+<MemberMeta badges="event" sourceHref="/source/entity/entitycollection-ts/#L1232" sourceLabel="EntityCollection.ts:1232" />
 
 Triggered when touch enters over the entity.

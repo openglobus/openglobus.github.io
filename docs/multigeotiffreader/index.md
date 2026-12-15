@@ -7,7 +7,7 @@ description: MultiGeoTIFFReader manages multiple Cloud-Optimized GeoTIFF (COG) s
 
 # MultiGeoTIFFReader
 
-<SourceLink href="/source/layer/geotiff/multigeotiffreader-ts/#L31" label="MultiGeoTIFFReader.ts:31" />
+<SourceLink href="/source/layer/geotiff/multigeotiffreader-ts/#L46" label="MultiGeoTIFFReader.ts:46" />
 
 MultiGeoTIFFReader manages multiple Cloud-Optimized GeoTIFF (COG) sources, enabling multi-band compositing (e.g. RGB or NDVI across separate band files) and spatial mosaics (merging adjacent COG tiles into a unified layer).
 
@@ -23,30 +23,30 @@ MultiGeoTIFFReader manages multiple Cloud-Optimized GeoTIFF (COG) sources, enabl
 
 <MemberHeading id="init" depth="3" name="init" sig="init()" />
 
-<MemberMeta badges="async" sourceHref="/source/layer/geotiff/multigeotiffreader-ts/#L55" sourceLabel="MultiGeoTIFFReader.ts:55" />
+<MemberMeta badges="async" sourceHref="/source/layer/geotiff/multigeotiffreader-ts/#L70" sourceLabel="MultiGeoTIFFReader.ts:70" />
 
 Initializes all GeoTIFF sources and builds unified extent and band mappings.
 
 <MemberHeading id="unionnativebbox" depth="3" name="_unionNativeBBox" sig="_unionNativeBBox()" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/multigeotiffreader-ts/#L221" sourceLabel="MultiGeoTIFFReader.ts:221" />
+<MemberMeta sourceHref="/source/layer/geotiff/multigeotiffreader-ts/#L236" sourceLabel="MultiGeoTIFFReader.ts:236" />
 
 Union of the native bounding boxes of all sources, valid only when they share a CRS.
 
 <MemberHeading id="setrenderoptions" depth="3" name="setRenderOptions" sig="setRenderOptions()" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/multigeotiffreader-ts/#L245" sourceLabel="MultiGeoTIFFReader.ts:245" />
+<MemberMeta sourceHref="/source/layer/geotiff/multigeotiffreader-ts/#L260" sourceLabel="MultiGeoTIFFReader.ts:260" />
 
 Applies rendering options to this reader and to every child reader.
 
 <MemberHeading id="readtilerasters" depth="3" name="readTileRasters" sig="readTileRasters()" />
 
-<MemberMeta badges="async" sourceHref="/source/layer/geotiff/multigeotiffreader-ts/#L271" sourceLabel="MultiGeoTIFFReader.ts:271" />
+<MemberMeta badges="async" sourceHref="/source/layer/geotiff/multigeotiffreader-ts/#L286" sourceLabel="MultiGeoTIFFReader.ts:286" />
 
 Reads rasters for a tile from the underlying GeoTIFF sources.
 
 <MemberHeading id="destroy" depth="3" name="destroy" sig="destroy()" />
 
-<MemberMeta sourceHref="/source/layer/geotiff/multigeotiffreader-ts/#L480" sourceLabel="MultiGeoTIFFReader.ts:480" />
+<MemberMeta sourceHref="/source/layer/geotiff/multigeotiffreader-ts/#L498" sourceLabel="MultiGeoTIFFReader.ts:498" />
 
 Cleans up child readers and shared worker pool.

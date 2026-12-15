@@ -7,7 +7,7 @@ description: High-level WebGL interface that runs the WebGL handler in real time
 
 # Renderer
 
-<SourceLink href="/source/renderer/renderer-ts/#L158" label="Renderer.ts:158" />
+<SourceLink href="/source/renderer/renderer-ts/#L160" label="Renderer.ts:160" />
 
 High-level WebGL interface that runs the WebGL handler in real time.
 
@@ -55,7 +55,7 @@ High-level WebGL interface that runs the WebGL handler in real time.
 **Parameters**
 
 - `handler` ([Handler](/handler) | string | HTMLCanvasElement) — WebGL handler instance or canvas target selector/element.
-- `params` (IRendererParams, optional, default: "{}") — Renderer parameters: - controls: Control instances to add to the renderer - msaa: MSAA (Multi-Sample Anti-Aliasing) level - autoActivate: Start rendering automatically after creation - deferredDisabled: Disable deferred shading pipeline and render deferred objects with forward shaders - fontsSrc: Path to font resources - gamma: Gamma correction value - exposure: HDR exposure value - frameOpacity: Scene objects opacity used with transparentBackground to achieve an AR effect - toneMapping: HDR tone mapping operator - dpi: Device pixel ratio - clearColor: RGBA clear color array - lightPosition: Light position `[x, y, z]` - lightAmbient: Light ambient color `[r, g, b]` - lightDiffuse: Light diffuse color `[r, g, b]` - lightSpecular: Light specular `[r, g, b, shininess]`
+- `params` (IRendererParams, optional, default: "{}") — Renderer parameters: - controls: Control instances to add to the renderer - msaa: MSAA (Multi-Sample Anti-Aliasing) level - depthComponent: Depth buffer format, "DEPTH\_COMPONENT24" (default) or "DEPTH\_COMPONENT32F" - autoActivate: Start rendering automatically after creation - deferredDisabled: Disable deferred shading pipeline and render deferred objects with forward shaders - fontsSrc: Path to font resources - gamma: Gamma correction value - exposure: HDR exposure value - frameOpacity: Scene objects opacity used with transparentBackground to achieve an AR effect - toneMapping: HDR tone mapping operator - dpi: Device pixel ratio - clearColor: RGBA clear color array - lightPosition: Light position `[x, y, z]` - lightAmbient: Light ambient color `[r, g, b]` - lightDiffuse: Light diffuse color `[r, g, b]` - lightSpecular: Light specular `[r, g, b, shininess]`
 
 ---
 
@@ -63,7 +63,7 @@ High-level WebGL interface that runs the WebGL handler in real time.
 
 <MemberHeading id="settonemapping" depth="3" name="setToneMapping" sig="setToneMapping(operator: string)" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L648" sourceLabel="Renderer.ts:648" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L650" sourceLabel="Renderer.ts:650" />
 
 Sets HDR tone mapping operator and recompiles tone mapping shader.
 
@@ -73,7 +73,7 @@ Sets HDR tone mapping operator and recompiles tone mapping shader.
 
 <MemberHeading id="gettonemapping" depth="3" name="getToneMapping" sig="getToneMapping(): string" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L670" sourceLabel="Renderer.ts:670" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L672" sourceLabel="Renderer.ts:672" />
 
 Returns HDR tone mapping operator.
 
@@ -83,13 +83,13 @@ Returns HDR tone mapping operator.
 
 <MemberHeading id="applydepthforcamera" depth="3" name="applyDepthForCamera" sig="applyDepthForCamera()" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L693" sourceLabel="Renderer.ts:693" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L695" sourceLabel="Renderer.ts:695" />
 
 Sets depth compare and clear value for the camera (reverse-Z vs classic). Pass null to restore the classic depth state: depthFunc(LESS), clearDepth(1), and clip-control NEGATIVE\_ONE\_TO\_ONE.
 
 <MemberHeading id="seteventsactivity" depth="3" name="setEventsActivity" sig="setEventsActivity(activity: boolean)" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L719" sourceLabel="Renderer.ts:719" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L721" sourceLabel="Renderer.ts:721" />
 
 Enables or disables renderer events.
 
@@ -99,7 +99,7 @@ Enables or disables renderer events.
 
 <MemberHeading id="addpickingcallback" depth="3" name="addPickingCallback" sig="addPickingCallback(sender: any, callback: function): number" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L749" sourceLabel="Renderer.ts:749" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L751" sourceLabel="Renderer.ts:751" />
 
 Adds a picking render callback.
 
@@ -114,7 +114,7 @@ Adds a picking render callback.
 
 <MemberHeading id="removepickingcallback" depth="3" name="removePickingCallback" sig="removePickingCallback(id: number)" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L764" sourceLabel="Renderer.ts:764" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L766" sourceLabel="Renderer.ts:766" />
 
 Removes a picking render callback.
 
@@ -124,7 +124,7 @@ Removes a picking render callback.
 
 <MemberHeading id="assignpickingcolor" depth="3" name="assignPickingColor" sig="assignPickingColor(obj: Object)" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L790" sourceLabel="Renderer.ts:790" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L792" sourceLabel="Renderer.ts:792" />
 
 Assigns a picking color to an object.
 
@@ -134,7 +134,7 @@ Assigns a picking color to an object.
 
 <MemberHeading id="clearpickingcolor" depth="3" name="clearPickingColor" sig="clearPickingColor(obj: Object)" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L820" sourceLabel="Renderer.ts:820" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L822" sourceLabel="Renderer.ts:822" />
 
 Removes the picking color from an object.
 
@@ -154,7 +154,7 @@ Removes the picking color from an object.
 )"
 />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L878" sourceLabel="Renderer.ts:878" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L885" sourceLabel="Renderer.ts:885" />
 
 Binds the lighting features (projectors, shadows) to a program, the ones its feature variant has. Texture units left undefined take each manager's default.
 
@@ -167,7 +167,7 @@ Binds the lighting features (projectors, shadows) to a program, the ones its fea
 
 <MemberHeading id="getwidth" depth="3" name="getWidth" sig="getWidth(): number" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L901" sourceLabel="Renderer.ts:901" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L908" sourceLabel="Renderer.ts:908" />
 
 Returns the canvas client width.
 
@@ -177,7 +177,7 @@ Returns the canvas client width.
 
 <MemberHeading id="getheight" depth="3" name="getHeight" sig="getHeight(): number" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L910" sourceLabel="Renderer.ts:910" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L917" sourceLabel="Renderer.ts:917" />
 
 Returns the canvas client height.
 
@@ -187,7 +187,7 @@ Returns the canvas client height.
 
 <MemberHeading id="getviewportcenter" depth="3" name="getViewportCenter" sig="getViewportCenter(): Vec2" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L919" sourceLabel="Renderer.ts:919" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L926" sourceLabel="Renderer.ts:926" />
 
 Returns the canvas viewport center.
 
@@ -197,7 +197,7 @@ Returns the canvas viewport center.
 
 <MemberHeading id="addcontrol" depth="3" name="addControl" sig="addControl(control: Control)" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L929" sourceLabel="Renderer.ts:929" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L936" sourceLabel="Renderer.ts:936" />
 
 Adds a control to the renderer.
 
@@ -207,7 +207,7 @@ Adds a control to the renderer.
 
 <MemberHeading id="addcontrols" depth="3" name="addControls" sig="addControls(cArr: Array.<Control>)" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L939" sourceLabel="Renderer.ts:939" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L946" sourceLabel="Renderer.ts:946" />
 
 Adds an array of controls to the renderer.
 
@@ -217,7 +217,7 @@ Adds an array of controls to the renderer.
 
 <MemberHeading id="removecontrol" depth="3" name="removeControl" sig="removeControl(control: Control)" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L950" sourceLabel="Renderer.ts:950" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L957" sourceLabel="Renderer.ts:957" />
 
 Removes a control from the renderer.
 
@@ -227,25 +227,25 @@ Removes a control from the renderer.
 
 <MemberHeading id="getinnercontainer" depth="3" name="getInnerContainer" sig="getInnerContainer()" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L803" sourceLabel="Renderer.ts:803" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L810" sourceLabel="Renderer.ts:810" />
 
 The element the canvas is drawn in.
 
 <MemberHeading id="getuicontainer" depth="3" name="getUIContainer" sig="getUIContainer()" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L811" sourceLabel="Renderer.ts:811" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L818" sourceLabel="Renderer.ts:818" />
 
 Where the interface goes: the container given for it, or the inner one.
 
 <MemberHeading id="initialize" depth="3" name="initialize" sig="initialize()" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L1012" sourceLabel="Renderer.ts:1012" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L1019" sourceLabel="Renderer.ts:1019" />
 
 Renderer initialization.
 
 <MemberHeading id="addscene" depth="3" name="addScene" sig="addScene(scene: Scene)" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L1275" sourceLabel="Renderer.ts:1275" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L1283" sourceLabel="Renderer.ts:1283" />
 
 Adds a scene to the renderer.
 
@@ -255,7 +255,7 @@ Adds a scene to the renderer.
 
 <MemberHeading id="addscenebefore" depth="3" name="addSceneBefore" sig="addSceneBefore(scene: Scene, sceneBefore: Scene)" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L1298" sourceLabel="Renderer.ts:1298" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L1306" sourceLabel="Renderer.ts:1306" />
 
 Adds a scene to the renderer before a specific node.
 
@@ -266,7 +266,7 @@ Adds a scene to the renderer before a specific node.
 
 <MemberHeading id="addscenes" depth="3" name="addScenes" sig="addScenes(nodesArr: Array.<Scene>)" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L1320" sourceLabel="Renderer.ts:1320" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L1328" sourceLabel="Renderer.ts:1328" />
 
 Adds scenes to the renderer.
 
@@ -276,55 +276,55 @@ Adds scenes to the renderer.
 
 <MemberHeading id="enqueueentitycollectionstodraw" depth="3" name="enqueueEntityCollectionsToDraw" sig="enqueueEntityCollectionsToDraw()" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L1364" sourceLabel="Renderer.ts:1364" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L1372" sourceLabel="Renderer.ts:1372" />
 
 TODO: replace with cache-friendly linked list by BillboardHandler, LabelHandler etc.
 
 <MemberHeading id="markfordepthrefresh" depth="3" name="markForDepthRefresh" sig="markForDepthRefresh()" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L1375" sourceLabel="Renderer.ts:1375" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L1383" sourceLabel="Renderer.ts:1383" />
 
 Forces the depth buffer to be refreshed in the next frame. Has an effect for terrain altitude estimate precision.
 
 <MemberHeading id="requestredraw" depth="3" name="requestRedraw" sig="requestRedraw()" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L1714" sourceLabel="Renderer.ts:1714" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L1722" sourceLabel="Renderer.ts:1722" />
 
 Requests the next frame to be rendered.
 
 <MemberHeading id="draw" depth="3" name="draw" sig="draw()" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L1737" sourceLabel="Renderer.ts:1737" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L1745" sourceLabel="Renderer.ts:1745" />
 
 Draw nodes.
 
 <MemberHeading id="screenframe" depth="3" name="_screenFrame" sig="_screenFrame()" />
 
-<MemberMeta badges="protected" sourceHref="/source/renderer/renderer-ts/#L1907" sourceLabel="Renderer.ts:1907" />
+<MemberMeta badges="protected" sourceHref="/source/renderer/renderer-ts/#L1915" sourceLabel="Renderer.ts:1915" />
 
 Tone maps the forward image onto the canvas.
 
 <MemberHeading id="screenframedirect" depth="3" name="_screenFrameDirect" sig="_screenFrameDirect()" />
 
-<MemberMeta badges="protected" sourceHref="/source/renderer/renderer-ts/#L1923" sourceLabel="Renderer.ts:1923" />
+<MemberMeta badges="protected" sourceHref="/source/renderer/renderer-ts/#L1931" sourceLabel="Renderer.ts:1931" />
 
 Tone maps the forward image straight into the canvas. The tone mapping reads the image texel by texel (texelFetch at gl\_FragCoord), so the image must be the canvas size. toneMappingFramebuffer (screenTexture.screen) is not written.
 
 <MemberHeading id="screenframeoutput" depth="3" name="_screenFrameOutput" sig="_screenFrameOutput()" />
 
-<MemberMeta badges="protected" sourceHref="/source/renderer/renderer-ts/#L1945" sourceLabel="Renderer.ts:1945" />
+<MemberMeta badges="protected" sourceHref="/source/renderer/renderer-ts/#L1953" sourceLabel="Renderer.ts:1953" />
 
 Tone maps the forward image into toneMappingFramebuffer, then draws the current output texture (screen, picking, depth, frustum) on the canvas.
 
 <MemberHeading id="resolveforwardtexture" depth="3" name="_resolveForwardTexture" sig="_resolveForwardTexture()" />
 
-<MemberMeta badges="protected" sourceHref="/source/renderer/renderer-ts/#L1975" sourceLabel="Renderer.ts:1975" />
+<MemberMeta badges="protected" sourceHref="/source/renderer/renderer-ts/#L1983" sourceLabel="Renderer.ts:1983" />
 
 Returns the texture holding the forward image; with MSAA it resolves it into hdrFramebuffer first.
 
 <MemberHeading id="drawtonemapping" depth="3" name="_drawToneMapping" sig="_drawToneMapping()" />
 
-<MemberMeta badges="protected" sourceHref="/source/renderer/renderer-ts/#L1987" sourceLabel="Renderer.ts:1987" />
+<MemberMeta badges="protected" sourceHref="/source/renderer/renderer-ts/#L1995" sourceLabel="Renderer.ts:1995" />
 
 Draws the tone mapped image into the bound framebuffer. Leaves the screen quad bound for the next pass.
 
@@ -337,7 +337,7 @@ Draws the tone mapped image into the bound framebuffer. Leaves the screen quad b
 ): number | undefined"
 />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2201" sourceLabel="Renderer.ts:2201" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2209" sourceLabel="Renderer.ts:2209" />
 
 Returns the distance from the active (screen) camera to the 3d-surface using the defined screen coordinates
 
@@ -358,7 +358,7 @@ Returns the distance from the active (screen) camera to the 3d-surface using the
 ): Vec3 | undefined"
 />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2240" sourceLabel="Renderer.ts:2240" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2248" sourceLabel="Renderer.ts:2248" />
 
 Returns 3d coordinates from screen coordinates
 
@@ -372,13 +372,13 @@ Returns 3d coordinates from screen coordinates
 
 <MemberHeading id="start" depth="3" name="start" sig="start()" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2308" sourceLabel="Renderer.ts:2308" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2316" sourceLabel="Renderer.ts:2316" />
 
 Function starts renderer
 
 <MemberHeading id="addprogram" depth="3" name="addProgram" sig="addProgram(program: ShaderProgram)" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2405" sourceLabel="Renderer.ts:2405" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2413" sourceLabel="Renderer.ts:2413" />
 
 Adds a shader program to the renderer if it has not been added yet.
 
@@ -388,7 +388,7 @@ Adds a shader program to the renderer if it has not been added yet.
 
 <MemberHeading id="addprograms" depth="3" name="addPrograms" sig="addPrograms(...programs: ShaderProgram | Array.<ShaderProgram>)" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2416" sourceLabel="Renderer.ts:2416" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2424" sourceLabel="Renderer.ts:2424" />
 
 Adds one or more programs to the renderer. Supports both individual programs and nested program arrays.
 
@@ -398,7 +398,7 @@ Adds one or more programs to the renderer. Supports both individual programs and
 
 <MemberHeading id="addshaders" depth="3" name="addShaders" sig="addShaders(...programs: ShaderProgram | Array.<ShaderProgram>)" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2431" sourceLabel="Renderer.ts:2431" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L2439" sourceLabel="Renderer.ts:2439" />
 
 Alias for `Renderer.addPrograms`.
 
@@ -410,55 +410,65 @@ Alias for `Renderer.addPrograms`.
 
 <MemberHeading id="billboardstextureatlas" depth="3" name="billboardsTextureAtlas" sig="billboardsTextureAtlas: TextureAtlas" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L476" sourceLabel="Renderer.ts:476" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L478" sourceLabel="Renderer.ts:478" />
 
 Texture atlas for the billboard images.
 
 <MemberHeading id="fontatlas" depth="3" name="fontAtlas" sig="fontAtlas: FontAtlas" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L483" sourceLabel="Renderer.ts:483" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L485" sourceLabel="Renderer.ts:485" />
 
 Texture font atlas for the font families and styles.
 
 <MemberHeading id="stroketextureatlas" depth="3" name="strokeTextureAtlas" sig="strokeTextureAtlas: TextureAtlas" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L490" sourceLabel="Renderer.ts:490" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L492" sourceLabel="Renderer.ts:492" />
 
 Texture atlas for the rays, polylines, and strips.
 
 <MemberHeading id="exposure" depth="3" name="exposure" sig="exposure: number" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L568" sourceLabel="Renderer.ts:568" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L570" sourceLabel="Renderer.ts:570" />
 
 HDR exposure.
 
 <MemberHeading id="gamma" depth="3" name="gamma" sig="gamma: number" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L584" sourceLabel="Renderer.ts:584" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L586" sourceLabel="Renderer.ts:586" />
 
 Gamma correction value.
 
 <MemberHeading id="whitepoint" depth="3" name="whitepoint" sig="whitepoint: number" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L600" sourceLabel="Renderer.ts:600" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L602" sourceLabel="Renderer.ts:602" />
 
 Tone mapping white point.
 
 <MemberHeading id="frameopacity" depth="3" name="frameOpacity" sig="frameOpacity: number" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L616" sourceLabel="Renderer.ts:616" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L618" sourceLabel="Renderer.ts:618" />
 
 Scene objects opacity used with transparentBackground to achieve an AR effect.
 
 <MemberHeading id="brightthreshold" depth="3" name="brightThreshold" sig="brightThreshold: number" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L632" sourceLabel="Renderer.ts:632" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L634" sourceLabel="Renderer.ts:634" />
 
 Bloom bright pass threshold.
 
+<MemberHeading id="depthcomponent" depth="3" name="depthComponent" sig="depthComponent" />
+
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L849" sourceLabel="Renderer.ts:849" />
+
+Format of the depth buffers (IRendererParams.depthComponent).
+
+**Returns**
+
+- `string`
+
 <MemberHeading id="hdrformat" depth="3" name="hdrFormat" sig="hdrFormat" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L851" sourceLabel="Renderer.ts:851" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L858" sourceLabel="Renderer.ts:858" />
 
 Format of the forward and HDR render targets (IRendererParams.hdrFormat).
 
@@ -468,7 +478,7 @@ Format of the forward and HDR render targets (IRendererParams.hdrFormat).
 
 <MemberHeading id="activelightingfeatures" depth="3" name="activeLightingFeatures" sig="activeLightingFeatures" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L861" sourceLabel="Renderer.ts:861" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L868" sourceLabel="Renderer.ts:868" />
 
 Lighting features with something active, a variant mask of LIGHTING\_FEATURE\_\* bits: programs with lighting feature switches draw with program.variant(renderer.activeLightingFeatures).
 
@@ -478,6 +488,6 @@ Lighting features with something active, a variant mask of LIGHTING\_FEATURE\_\*
 
 <MemberHeading id="isidle" depth="3" name="isIdle" sig="isIdle" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L1722" sourceLabel="Renderer.ts:1722" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L1730" sourceLabel="Renderer.ts:1730" />
 
 Returns true when the renderer skips frames because nothing has been changed.

@@ -42,9 +42,15 @@ Floating dialog window with a draggable header, a resizable body and a close but
 
 ## Instance Methods
 
+<MemberHeading id="close" depth="3" name="close" sig="close()" />
+
+<MemberMeta sourceHref="/source/ui/dialog-ts/#L336" sourceLabel="Dialog.ts:336" />
+
+Hides the dialog when `useHide` is set, which fires "visibility", or removes it, which fires "remove".
+
 <MemberHeading id="positionnearelementonfirstopen" depth="3" name="positionNearElementOnFirstOpen" sig="positionNearElementOnFirstOpen(anchorEl, rootEl, gap, placement)" />
 
-<MemberMeta sourceHref="/source/ui/dialog-ts/#L290" sourceLabel="Dialog.ts:290" />
+<MemberMeta sourceHref="/source/ui/dialog-ts/#L291" sourceLabel="Dialog.ts:291" />
 
 Places the dialog next to an anchor element, once, on its first open.
 
