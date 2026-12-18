@@ -9,7 +9,7 @@ description: Terrain with the heights of a GeoTIFF or COG elevation band.
 
 **Extends:&#x20;**[`ProceduralTerrain`](/proceduralterrain)
 
-<SourceLink href="/source/terrain/geotiffterrain-ts/#L45" label="GeoTiffTerrain.ts:45" />
+<SourceLink href="/source/terrain/geotiffterrain-ts/#L54" label="GeoTiffTerrain.ts:54" />
 
 Terrain with the heights of a GeoTIFF or COG elevation band.
 
@@ -40,6 +40,9 @@ Terrain with the heights of a GeoTIFF or COG elevation band.
   - `options.noDataValues` (Array.\<number>, optional, default: "\[-10000]") — Heights of no data, GeoTIFF nodata pixels become the first one.
   - `options.nodata` (number | null, optional) — GeoTIFF nodata value, from the GeoTIFF by default.
   - `options.crs` (number | string, optional) — GeoTIFF CRS, when the GeoTIFF has another one or none: 2193, "EPSG:2193", "+proj=..." or WKT.
+  - `options.projFunc` (ProjFunc, optional) — Returns { project, unproject } functions of a CRS code, for a projection that crs can not define.
+  - `options.workerPoolSize` (number, optional) — Number of decompression workers of the terrain own pool, by default, the pool is shared with other GeoTIFF terrains and layers.
+  - `options.geotiffWorkerPool` (Pool, optional) — geotiff.js worker pool to use, the terrain does not destroy it.
 
 ---
 
@@ -47,19 +50,19 @@ Terrain with the heights of a GeoTIFF or COG elevation band.
 
 <MemberHeading id="openreader" depth="3" name="_openReader" sig="_openReader()" />
 
-<MemberMeta sourceHref="/source/terrain/geotiffterrain-ts/#L87" sourceLabel="GeoTiffTerrain.ts:87" />
+<MemberMeta sourceHref="/source/terrain/geotiffterrain-ts/#L96" sourceLabel="GeoTiffTerrain.ts:96" />
 
 Opens the sources. Also used to open them again when the terrain is active again.
 
 <MemberHeading id="whenready" depth="3" name="whenReady" sig="whenReady()" />
 
-<MemberMeta sourceHref="/source/terrain/geotiffterrain-ts/#L136" sourceLabel="GeoTiffTerrain.ts:136" />
+<MemberMeta sourceHref="/source/terrain/geotiffterrain-ts/#L145" sourceLabel="GeoTiffTerrain.ts:145" />
 
 Resolves when the sources are open, rejects with the error when they do not open.
 
 <MemberHeading id="flyextent" depth="3" name="flyExtent" sig="flyExtent()" />
 
-<MemberMeta sourceHref="/source/terrain/geotiffterrain-ts/#L173" sourceLabel="GeoTiffTerrain.ts:173" />
+<MemberMeta sourceHref="/source/terrain/geotiffterrain-ts/#L182" sourceLabel="GeoTiffTerrain.ts:182" />
 
 **Overrides:&#x20;**`ProceduralTerrain#flyExtent`
 

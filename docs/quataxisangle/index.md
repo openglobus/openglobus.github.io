@@ -6,7 +6,7 @@ longname: QuatAxisAngle
 
 # QuatAxisAngle
 
-<SourceLink href="/source/math/quat-ts/#L500" label="Quat.ts:500" />
+<SourceLink href="/source/math/quat-ts/#L535" label="Quat.ts:535" />
 
 **Properties**
 

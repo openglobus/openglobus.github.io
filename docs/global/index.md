@@ -828,7 +828,7 @@ Returns null if workers are unavailable (decoding runs on the main thread).
 
 <MemberHeading id="quat" depth="3" name="Quat" sig="Quat(x?: Number, y?: Number, z?: Number, w?: Number): Quat" />
 
-<MemberMeta sourceHref="/source/math/quat-ts/#L1152" sourceLabel="Quat.ts:1152" />
+<MemberMeta sourceHref="/source/math/quat-ts/#L1187" sourceLabel="Quat.ts:1187" />
 
 Creates Quat instance.
 

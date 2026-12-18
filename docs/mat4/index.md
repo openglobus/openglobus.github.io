@@ -213,12 +213,12 @@ Sets current rotation matrix around the aligned axis and angle.
 
 <MemberMeta sourceHref="/source/math/mat4-ts/#L575" sourceLabel="Mat4.ts:575" />
 
-Gets the rotation matrix from one vector to another.
+Gets the rotation matrix from one unit vector to another.
 
 **Parameters**
 
-- `a` ([Vec3](/vec3)) — First vector.
-- `b` ([Vec3](/vec3)) — Second vector.
+- `a` ([Vec3](/vec3)) — First vector, unit length.
+- `b` ([Vec3](/vec3)) — Second vector, unit length.
 
 **Returns**
 
