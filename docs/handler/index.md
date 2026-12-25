@@ -7,7 +7,7 @@ description: A WebGL handler for accessing low-level WebGL capabilities.
 
 # Handler
 
-<SourceLink href="/source/webgl/handler-ts/#L92" label="Handler.ts:92" />
+<SourceLink href="/source/webgl/handler-ts/#L93" label="Handler.ts:93" />
 
 A WebGL handler for accessing low-level WebGL capabilities.
 
@@ -37,7 +37,7 @@ A WebGL handler for accessing low-level WebGL capabilities.
 
 <MemberHeading id="setframecallback" depth="3" name="setFrameCallback" sig="setFrameCallback(callback: function)" />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L401" sourceLabel="Handler.ts:401" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L406" sourceLabel="Handler.ts:406" />
 
 Sets animation frame function.
 
@@ -59,7 +59,7 @@ Sets animation frame function.
 ): WebGLTexture | null"
 />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L416" sourceLabel="Handler.ts:416" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L421" sourceLabel="Handler.ts:421" />
 
 Creates an empty immutable 2D texture (WebGL2).
 
@@ -91,7 +91,7 @@ Creates an empty immutable 2D texture (WebGL2).
 ): WebGLTexture | null"
 />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L452" sourceLabel="Handler.ts:452" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L457" sourceLabel="Handler.ts:457" />
 
 Creates an empty immutable 2D array texture (WebGL2).
 
@@ -121,7 +121,7 @@ Creates an empty immutable 2D array texture (WebGL2).
 ): WebGLTexture | null"
 />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L486" sourceLabel="Handler.ts:486" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L491" sourceLabel="Handler.ts:491" />
 
 Creates Empty NEAREST filtered texture.
 
@@ -148,7 +148,7 @@ Creates Empty NEAREST filtered texture.
 ): WebGLTexture | null"
 />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L516" sourceLabel="Handler.ts:516" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L521" sourceLabel="Handler.ts:521" />
 
 Creates empty LINEAR filtered texture.
 
@@ -175,7 +175,7 @@ Creates empty LINEAR filtered texture.
 ): WebGLTexture | null"
 />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L546" sourceLabel="Handler.ts:546" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L551" sourceLabel="Handler.ts:551" />
 
 Creates NEAREST filter texture.
 
@@ -202,7 +202,7 @@ Creates NEAREST filter texture.
 ): WebGLTexture | null"
 />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L580" sourceLabel="Handler.ts:580" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L585" sourceLabel="Handler.ts:585" />
 
 Creates LINEAR filter texture.
 
@@ -229,7 +229,7 @@ Creates LINEAR filter texture.
 ): WebGLTexture | null"
 />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L616" sourceLabel="Handler.ts:616" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L621" sourceLabel="Handler.ts:621" />
 
 Creates MIPMAP filter texture.
 
@@ -256,7 +256,7 @@ Creates MIPMAP filter texture.
 ): WebGLTexture | null"
 />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L652" sourceLabel="Handler.ts:652" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L657" sourceLabel="Handler.ts:657" />
 
 Creates ANISOTROPY filter texture.
 
@@ -282,7 +282,7 @@ Creates ANISOTROPY filter texture.
 ): WebGLTexture | null"
 />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L696" sourceLabel="Handler.ts:696" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L701" sourceLabel="Handler.ts:701" />
 
 Creates cube texture.
 
@@ -312,7 +312,7 @@ Creates cube texture.
 ): ShaderProgram"
 />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L758" sourceLabel="Handler.ts:758" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L763" sourceLabel="Handler.ts:763" />
 
 Adds shader program to the handler.
 
@@ -327,7 +327,7 @@ Adds shader program to the handler.
 
 <MemberHeading id="removeprogram" depth="3" name="removeProgram" sig="removeProgram(name: string)" />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L777" sourceLabel="Handler.ts:777" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L782" sourceLabel="Handler.ts:782" />
 
 Removes shader program from handler.
 
@@ -337,7 +337,7 @@ Removes shader program from handler.
 
 <MemberHeading id="addprograms" depth="3" name="addPrograms" sig="addPrograms(programsArr: Array.<ShaderProgram>)" />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L786" sourceLabel="Handler.ts:786" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L791" sourceLabel="Handler.ts:791" />
 
 Adds shader programs to the handler.
 
@@ -345,9 +345,20 @@ Adds shader programs to the handler.
 
 - `programsArr` (Array.\<[ShaderProgram](/shaderprogram)>) — Shader program array.
 
+<MemberHeading id="setprogramdefine" depth="3" name="setProgramDefine" sig="setProgramDefine(name: string, value: number | string)" />
+
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L803" sourceLabel="Handler.ts:803" />
+
+Sets a preprocessor define for all shader programs and rebuilds the ones that use it.
+
+**Parameters**
+
+- `name` (string) — Define name.
+- `value` (number | string) — Define value.
+
 <MemberHeading id="initprogram" depth="3" name="_initProgram" sig="_initProgram(program: ShaderProgram)" />
 
-<MemberMeta badges="protected" sourceHref="/source/webgl/handler-ts/#L797" sourceLabel="Handler.ts:797" />
+<MemberMeta badges="protected" sourceHref="/source/webgl/handler-ts/#L821" sourceLabel="Handler.ts:821" />
 
 Used in addProgram
 
@@ -357,7 +368,7 @@ Used in addProgram
 
 <MemberHeading id="initializeextension" depth="3" name="initializeExtension" sig="initializeExtension(extensionStr: string, showLog: boolean): any" />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L828" sourceLabel="Handler.ts:828" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L852" sourceLabel="Handler.ts:852" />
 
 Initialize additional WebGL extensions.
 
@@ -372,19 +383,19 @@ Initialize additional WebGL extensions.
 
 <MemberHeading id="initialize" depth="3" name="initialize" sig="initialize()" />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L863" sourceLabel="Handler.ts:863" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L887" sourceLabel="Handler.ts:887" />
 
 Main function that initializes handler.
 
 <MemberHeading id="setdefaults" depth="3" name="_setDefaults" sig="_setDefaults()" />
 
-<MemberMeta badges="protected" sourceHref="/source/webgl/handler-ts/#L941" sourceLabel="Handler.ts:941" />
+<MemberMeta badges="protected" sourceHref="/source/webgl/handler-ts/#L965" sourceLabel="Handler.ts:965" />
 
 Sets default gl render parameters. Used in init function.
 
 <MemberHeading id="setclipcontrolzerotoone" depth="3" name="setClipControlZeroToOne" sig="setClipControlZeroToOne(useZeroToOne: boolean)" />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L978" sourceLabel="Handler.ts:978" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L1002" sourceLabel="Handler.ts:1002" />
 
 Switches clip-control depth range between ZERO\_TO\_ONE and NEGATIVE\_ONE\_TO\_ONE. If EXT\_clip\_control is unavailable, the internal ZERO\_TO\_ONE flag is reset to false.
 
@@ -404,7 +415,7 @@ Switches clip-control depth range between ZERO\_TO\_ONE and NEGATIVE\_ONE\_TO\_O
 ): WebGLBufferExt"
 />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L1004" sourceLabel="Handler.ts:1004" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L1028" sourceLabel="Handler.ts:1028" />
 
 Creates ARRAY\_BUFFER storage for frequently updated data.
 
@@ -430,7 +441,7 @@ Creates ARRAY\_BUFFER storage for frequently updated data.
 ): WebGLBufferExt"
 />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L1028" sourceLabel="Handler.ts:1028" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L1052" sourceLabel="Handler.ts:1052" />
 
 Uploads data to an existing ARRAY\_BUFFER via bufferSubData.
 
@@ -456,7 +467,7 @@ Uploads data to an existing ARRAY\_BUFFER via bufferSubData.
 ): WebGLBufferExt"
 />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L1045" sourceLabel="Handler.ts:1045" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L1069" sourceLabel="Handler.ts:1069" />
 
 Creates and initializes ARRAY\_BUFFER from a typed array.
 
@@ -481,7 +492,7 @@ Creates and initializes ARRAY\_BUFFER from a typed array.
 ): WebGLBufferExt"
 />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L1068" sourceLabel="Handler.ts:1068" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L1092" sourceLabel="Handler.ts:1092" />
 
 Creates ARRAY\_BUFFER storage with a specific byte length and no initial data.
 
@@ -506,7 +517,7 @@ Creates ARRAY\_BUFFER storage with a specific byte length and no initial data.
 ): Object"
 />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L1088" sourceLabel="Handler.ts:1088" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L1112" sourceLabel="Handler.ts:1112" />
 
 Creates ELEMENT ARRAY buffer.
 
@@ -523,7 +534,7 @@ Creates ELEMENT ARRAY buffer.
 
 <MemberHeading id="setsize" depth="3" name="setSize" sig="setSize(w: number, h: number)" />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L1115" sourceLabel="Handler.ts:1115" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L1139" sourceLabel="Handler.ts:1139" />
 
 Sets handler canvas size.
 
@@ -534,7 +545,7 @@ Sets handler canvas size.
 
 <MemberHeading id="getwidth" depth="3" name="getWidth" sig="getWidth(): number" />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L1148" sourceLabel="Handler.ts:1148" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L1172" sourceLabel="Handler.ts:1172" />
 
 Returns context screen width.
 
@@ -544,7 +555,7 @@ Returns context screen width.
 
 <MemberHeading id="getheight" depth="3" name="getHeight" sig="getHeight(): number" />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L1157" sourceLabel="Handler.ts:1157" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L1181" sourceLabel="Handler.ts:1181" />
 
 Returns context screen height.
 
@@ -554,7 +565,7 @@ Returns context screen height.
 
 <MemberHeading id="getclientaspect" depth="3" name="getClientAspect" sig="getClientAspect(): number" />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L1166" sourceLabel="Handler.ts:1166" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L1190" sourceLabel="Handler.ts:1190" />
 
 Returns canvas aspect ratio.
 
@@ -564,7 +575,7 @@ Returns canvas aspect ratio.
 
 <MemberHeading id="getcenter" depth="3" name="getCenter" sig="getCenter(): number" />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L1175" sourceLabel="Handler.ts:1175" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L1199" sourceLabel="Handler.ts:1199" />
 
 Returns canvas center coordinates.
 
@@ -574,25 +585,25 @@ Returns canvas center coordinates.
 
 <MemberHeading id="clearframe" depth="3" name="clearFrame" sig="clearFrame()" />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L1235" sourceLabel="Handler.ts:1235" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L1259" sourceLabel="Handler.ts:1259" />
 
 Clearing gl frame.
 
 <MemberHeading id="start" depth="3" name="start" sig="start()" />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L1245" sourceLabel="Handler.ts:1245" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L1269" sourceLabel="Handler.ts:1269" />
 
 Starts animation loop.
 
 <MemberHeading id="iswebgl2" depth="3" name="isWebGl2" sig="isWebGl2()" />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L1268" sourceLabel="Handler.ts:1268" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L1292" sourceLabel="Handler.ts:1292" />
 
 Check is gl context type equals webgl2
 
 <MemberHeading id="animationframecallback" depth="3" name="_animationFrameCallback" sig="_animationFrameCallback()" />
 
-<MemberMeta badges="protected" sourceHref="/source/webgl/handler-ts/#L1276" sourceLabel="Handler.ts:1276" />
+<MemberMeta badges="protected" sourceHref="/source/webgl/handler-ts/#L1300" sourceLabel="Handler.ts:1300" />
 
 Make animation.
 
@@ -606,7 +617,7 @@ Make animation.
 )"
 />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L1292" sourceLabel="Handler.ts:1292" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L1316" sourceLabel="Handler.ts:1316" />
 
 Creates a default 2x2 texture and passes it to callback. If `params.color` is set, a solid color texture is created. If `params.url` is set, the image is loaded asynchronously. Otherwise a fallback gray texture is created.
 
@@ -617,7 +628,7 @@ Creates a default 2x2 texture and passes it to callback. If `params.color` is se
 
 <MemberHeading id="deletetexture" depth="3" name="deleteTexture" sig="deleteTexture(texture: WebGLTextureExt | null | undefined)" />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L1329" sourceLabel="Handler.ts:1329" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L1353" sourceLabel="Handler.ts:1353" />
 
 Deletes texture if it is not marked as default.
 
@@ -627,7 +638,7 @@ Deletes texture if it is not marked as default.
 
 <MemberHeading id="destroy" depth="3" name="destroy" sig="destroy()" />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L1339" sourceLabel="Handler.ts:1339" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L1363" sourceLabel="Handler.ts:1363" />
 
 Releases handler resources, WebGL objects, observers and canvas.
 
@@ -643,7 +654,7 @@ Releases handler resources, WebGL objects, observers and canvas.
 ): any"
 />
 
-<MemberMeta badges="static" sourceHref="/source/webgl/handler-ts/#L361" sourceLabel="Handler.ts:361" />
+<MemberMeta badges="static" sourceHref="/source/webgl/handler-ts/#L366" sourceLabel="Handler.ts:366" />
 
 The return value is null if the extension is not supported, or an extension object otherwise.
 
@@ -666,7 +677,7 @@ The return value is null if the extension is not supported, or an extension obje
 ): WebGLContextExt | null"
 />
 
-<MemberMeta badges="static" sourceHref="/source/webgl/handler-ts/#L377" sourceLabel="Handler.ts:377" />
+<MemberMeta badges="static" sourceHref="/source/webgl/handler-ts/#L382" sourceLabel="Handler.ts:382" />
 
 Returns a drawing context on the canvas, or null if the context identifier is not supported.
 
@@ -683,19 +694,19 @@ Returns a drawing context on the canvas, or null if the context identifier is no
 
 <MemberHeading id="idlemode" depth="3" name="idleMode" sig="idleMode" />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L305" sourceLabel="Handler.ts:305" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L310" sourceLabel="Handler.ts:310" />
 
 Idle mode skips a frame rendering when nothing has been changed since the previous frame.
 
 <MemberHeading id="isidle" depth="3" name="isIdle" sig="isIdle" />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L319" sourceLabel="Handler.ts:319" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L324" sourceLabel="Handler.ts:324" />
 
 Returns true when the idle mode is on and nothing has requested a frame yet, i.e. the next frame is going to be skipped.
 
 <MemberHeading id="isfloattexturefilterable" depth="3" name="isFloatTextureFilterable" sig="isFloatTextureFilterable" />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L845" sourceLabel="Handler.ts:845" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L869" sourceLabel="Handler.ts:869" />
 
 True when 32 bit float textures can be sampled with LINEAR filter.
 
@@ -705,7 +716,7 @@ True when 32 bit float textures can be sampled with LINEAR filter.
 
 <MemberHeading id="floattexturefilter" depth="3" name="floatTextureFilter" sig="floatTextureFilter" />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L855" sourceLabel="Handler.ts:855" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L879" sourceLabel="Handler.ts:879" />
 
 Texture filter for 32 bit float textures. Falls back to NEAREST where OES\_texture\_float\_linear is unavailable, iOS in particular.
 
@@ -715,7 +726,7 @@ Texture filter for 32 bit float textures. Falls back to NEAREST where OES\_textu
 
 <MemberHeading id="isclipcontrolzerotoone" depth="3" name="isClipControlZeroToOne" sig="isClipControlZeroToOne" />
 
-<MemberMeta sourceHref="/source/webgl/handler-ts/#L968" sourceLabel="Handler.ts:968" />
+<MemberMeta sourceHref="/source/webgl/handler-ts/#L992" sourceLabel="Handler.ts:992" />
 
 Returns true when clip-control depth range is currently ZERO\_TO\_ONE.
 

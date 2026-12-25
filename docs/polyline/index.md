@@ -61,8 +61,8 @@ Changes cartesian point coordinates of the path
 **Parameters**
 
 - `coordinates` ([Vec3](/vec3)) — New coordinates
-- `index` (number, optional, default: 0) — Path segment index
-- `segmentIndex` (number, optional, default: 0) — Index of the point in the path segment
+- `index` (number, optional, default: 0) — Index of the point in the path segment
+- `segmentIndex` (number, optional, default: 0) — Path segment index
 - `skipLonLat` (boolean, optional, default: false) — Do not update geodetic coordinates
 
 <MemberHeading id="removepoint" depth="3" name="removePoint" sig="removePoint(index: number, segmentIndex?: number)" />

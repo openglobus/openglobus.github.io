@@ -6,7 +6,7 @@ longname: HandlerEventType
 
 # HandlerEventType
 
-<SourceLink href="/source/webgl/handler-ts/#L81" label="Handler.ts:81" />
+<SourceLink href="/source/webgl/handler-ts/#L82" label="Handler.ts:82" />
 
 **Type**
 

@@ -7,7 +7,7 @@ description: Control displays mouse or screen center Earth coordinates.
 
 # EarthCoordinates
 
-<SourceLink href="/source/control/earthcoordinates-ts/#L44" label="EarthCoordinates.ts:44" />
+<SourceLink href="/source/control/earthcoordinates-ts/#L52" label="EarthCoordinates.ts:52" />
 
 Control displays mouse or screen center Earth coordinates.
 

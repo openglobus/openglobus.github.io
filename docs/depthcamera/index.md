@@ -7,7 +7,7 @@ description: Camera that renders a depth frame of the renderer scenes for projec
 
 # DepthCamera
 
-<SourceLink href="/source/renderer/depthcamera/depthcamera-ts/#L143" label="DepthCamera.ts:143" />
+<SourceLink href="/source/renderer/depthcamera/depthcamera-ts/#L145" label="DepthCamera.ts:145" />
 
 Camera that renders a depth frame of the renderer scenes for projectors and shadow maps. The planets give it their terrain nodes, the scenes their 3D objects.
 
@@ -40,6 +40,7 @@ Camera that renders a depth frame of the renderer scenes for projectors and shad
   - `options.planet` ([Planet](/planet), optional) — Planet the camera is bound to: PlanetCamera, lon/lat coordinates, footprint. Default is the first planet of the renderer at its start, a planet added after the start has to be given here. The terrain nodes come from all the planets anyway.
   - `options.depthBiasWorld` (number, optional, default: 1) — Occlusion bias of the receivers in meters.
   - `options.normalBias` (number, optional, default: 0.45) — Offset of the receiver point along its normal in meters.
+  - `options.casterDistance` (number, optional, default: 0) — How far in front of the near plane the casters are drawn too, in meters. They get the depth of the near plane. Only for an orthographic camera.
   - `options.lonLat` ([LonLat](/lonlat) | Array.\<number>, optional) — Start position with a planet, `[lon, lat, height]`. Without lonLat and eye the camera looks down at lon 0, lat 0 from the focus distance.
   - `options.lookLonLat` ([LonLat](/lonlat) | Array.\<number>, optional) — Point to look at with a planet, `[lon, lat, height]`.
   - `options.eye` ([Vec3](/vec3) | Array.\<number>, optional) — Start position in cartesian coordinates, also without a planet.
@@ -55,22 +56,33 @@ Camera that renders a depth frame of the renderer scenes for projectors and shad
 
 <MemberHeading id="init" depth="3" name="init" sig="init(planet: Planet | null, renderer: Renderer)" />
 
-<MemberMeta sourceHref="/source/renderer/depthcamera/depthcamera-ts/#L392" sourceLabel="DepthCamera.ts:392" />
+<MemberMeta sourceHref="/source/renderer/depthcamera/depthcamera-ts/#L398" sourceLabel="DepthCamera.ts:398" />
 
 **Parameters**
 
 - `planet` ([Planet](/planet) | null) — Default planet to bind the camera to when it has none.
 - `renderer` ([Renderer](/renderer)) — Renderer.
 
+<MemberHeading id="setsize" depth="3" name="setSize" sig="setSize(width: number, height: number)" />
+
+<MemberMeta sourceHref="/source/renderer/depthcamera/depthcamera-ts/#L433" sourceLabel="DepthCamera.ts:433" />
+
+Sets the depth frame size.
+
+**Parameters**
+
+- `width` (number) — Frame width in pixels.
+- `height` (number) — Frame height in pixels.
+
 <MemberHeading id="frame" depth="3" name="frame" sig="frame()" />
 
-<MemberMeta sourceHref="/source/renderer/depthcamera/depthcamera-ts/#L426" sourceLabel="DepthCamera.ts:426" />
+<MemberMeta sourceHref="/source/renderer/depthcamera/depthcamera-ts/#L447" sourceLabel="DepthCamera.ts:447" />
 
 Renders the depth frame of all renderer scenes. Planets give the nodes they have collected for this camera, so it runs after the planet collection, and prepareFrame before it.
 
 <MemberHeading id="quantizeorthotexelsize" depth="3" name="_quantizeOrthoTexelSize" sig="_quantizeOrthoTexelSize()" />
 
-<MemberMeta sourceHref="/source/renderer/depthcamera/depthcamera-ts/#L633" sourceLabel="DepthCamera.ts:633" />
+<MemberMeta sourceHref="/source/renderer/depthcamera/depthcamera-ts/#L667" sourceLabel="DepthCamera.ts:667" />
 
 Quantizes the orthographic extent and keeps the previous size while it still fits to prevent jitter.
 
@@ -78,6 +90,6 @@ Quantizes the orthographic extent and keeps the previous size while it still fit
 
 <MemberHeading id="planet" depth="3" name="planet" sig="planet" />
 
-<MemberMeta sourceHref="/source/renderer/depthcamera/depthcamera-ts/#L269" sourceLabel="DepthCamera.ts:269" />
+<MemberMeta sourceHref="/source/renderer/depthcamera/depthcamera-ts/#L275" sourceLabel="DepthCamera.ts:275" />
 
 Planet the camera is geographically bound to (PlanetCamera, footprint, lon/lat), null without a planet.

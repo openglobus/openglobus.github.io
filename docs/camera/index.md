@@ -258,7 +258,7 @@ Sets camera projection.
 
 <MemberHeading id="setnearfar" depth="3" name="setNearFar" sig="setNearFar(near: number, far?: number, frustumIndex?: number)" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L886" sourceLabel="Camera.ts:886" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L887" sourceLabel="Camera.ts:887" />
 
 Updates near/far planes for one frustum.
 
@@ -270,7 +270,7 @@ Updates near/far planes for one frustum.
 
 <MemberHeading id="setfrustums" depth="3" name="setFrustums" sig="setFrustums(frustums: Array.<NumberArray2>)" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L895" sourceLabel="Camera.ts:895" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L896" sourceLabel="Camera.ts:896" />
 
 Replaces camera frustum ranges.
 
@@ -280,7 +280,7 @@ Replaces camera frustum ranges.
 
 <MemberHeading id="setviewangle" depth="3" name="setViewAngle" sig="setViewAngle(angle: number)" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L958" sourceLabel="Camera.ts:958" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L959" sourceLabel="Camera.ts:959" />
 
 Sets camera view angle in degrees
 
@@ -290,7 +290,7 @@ Sets camera view angle in degrees
 
 <MemberHeading id="sethorizontalviewangle" depth="3" name="setHorizontalViewAngle" sig="setHorizontalViewAngle(angle: number)" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L968" sourceLabel="Camera.ts:968" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L969" sourceLabel="Camera.ts:969" />
 
 Sets camera horizontal view angle in degrees.
 
@@ -300,7 +300,7 @@ Sets camera horizontal view angle in degrees.
 
 <MemberHeading id="getviewangle" depth="3" name="getViewAngle" sig="getViewAngle(): number" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L978" sourceLabel="Camera.ts:978" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L979" sourceLabel="Camera.ts:979" />
 
 Returns camera vertical view angle in degrees.
 
@@ -310,7 +310,7 @@ Returns camera vertical view angle in degrees.
 
 <MemberHeading id="set" depth="3" name="set" sig="set(eye: Vec3, look: Vec3, up: Vec3): Camera" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1017" sourceLabel="Camera.ts:1017" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1018" sourceLabel="Camera.ts:1018" />
 
 Sets camera to eye position
 
@@ -326,7 +326,7 @@ Sets camera to eye position
 
 <MemberHeading id="look" depth="3" name="look" sig="look(look: Vec3, up?: Vec3)" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1040" sourceLabel="Camera.ts:1040" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1041" sourceLabel="Camera.ts:1041" />
 
 Sets camera look point
 
@@ -337,7 +337,7 @@ Sets camera look point
 
 <MemberHeading id="slide" depth="3" name="slide" sig="slide(du: number, dv: number, dn: number)" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1056" sourceLabel="Camera.ts:1056" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1057" sourceLabel="Camera.ts:1057" />
 
 Slides camera to vector d - (du, dv, dn)
 
@@ -349,7 +349,7 @@ Slides camera to vector d - (du, dv, dn)
 
 <MemberHeading id="setroll" depth="3" name="setRoll" sig="setRoll(angle: number)" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1067" sourceLabel="Camera.ts:1067" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1068" sourceLabel="Camera.ts:1068" />
 
 Roll the camera to the angle in radians
 
@@ -359,7 +359,7 @@ Roll the camera to the angle in radians
 
 <MemberHeading id="setpitch" depth="3" name="setPitch" sig="setPitch(angle: number)" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1080" sourceLabel="Camera.ts:1080" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1081" sourceLabel="Camera.ts:1081" />
 
 Pitch the camera to the angle in radians
 
@@ -369,7 +369,7 @@ Pitch the camera to the angle in radians
 
 <MemberHeading id="setyaw" depth="3" name="setYaw" sig="setYaw(angle: number)" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1093" sourceLabel="Camera.ts:1093" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1094" sourceLabel="Camera.ts:1094" />
 
 Yaw the camera to the angle in radians
 
@@ -379,7 +379,7 @@ Yaw the camera to the angle in radians
 
 <MemberHeading id="setpitchyawroll" depth="3" name="setPitchYawRoll" sig="setPitchYawRoll(pitch: number, yaw: number, roll: number)" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1108" sourceLabel="Camera.ts:1108" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1109" sourceLabel="Camera.ts:1109" />
 
 Sets camera orientation from Euler angles.
 
@@ -391,7 +391,7 @@ Sets camera orientation from Euler angles.
 
 <MemberHeading id="getpitch" depth="3" name="getPitch" sig="getPitch(): number" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1119" sourceLabel="Camera.ts:1119" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1120" sourceLabel="Camera.ts:1120" />
 
 Returns pitch angle.
 
@@ -401,7 +401,7 @@ Returns pitch angle.
 
 <MemberHeading id="getyaw" depth="3" name="getYaw" sig="getYaw(): number" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1128" sourceLabel="Camera.ts:1128" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1129" sourceLabel="Camera.ts:1129" />
 
 Returns yaw angle.
 
@@ -411,7 +411,7 @@ Returns yaw angle.
 
 <MemberHeading id="getroll" depth="3" name="getRoll" sig="getRoll(): number" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1137" sourceLabel="Camera.ts:1137" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1138" sourceLabel="Camera.ts:1138" />
 
 Returns roll angle.
 
@@ -421,7 +421,7 @@ Returns roll angle.
 
 <MemberHeading id="getabsolutepitch" depth="3" name="getAbsolutePitch" sig="getAbsolutePitch(): number" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1146" sourceLabel="Camera.ts:1146" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1147" sourceLabel="Camera.ts:1147" />
 
 Returns absolute pitch angle.
 
@@ -431,7 +431,7 @@ Returns absolute pitch angle.
 
 <MemberHeading id="getabsoluteyaw" depth="3" name="getAbsoluteYaw" sig="getAbsoluteYaw(): number" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1155" sourceLabel="Camera.ts:1155" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1156" sourceLabel="Camera.ts:1156" />
 
 Returns absolute yaw angle.
 
@@ -441,7 +441,7 @@ Returns absolute yaw angle.
 
 <MemberHeading id="getabsoluteroll" depth="3" name="getAbsoluteRoll" sig="getAbsoluteRoll(): number" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1164" sourceLabel="Camera.ts:1164" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1165" sourceLabel="Camera.ts:1165" />
 
 Returns absolute roll angle.
 
@@ -451,7 +451,7 @@ Returns absolute roll angle.
 
 <MemberHeading id="getrotation" depth="3" name="getRotation" sig="getRotation(): Quat" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1173" sourceLabel="Camera.ts:1173" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1174" sourceLabel="Camera.ts:1174" />
 
 Returns camera rotation quaternion.
 
@@ -461,7 +461,7 @@ Returns camera rotation quaternion.
 
 <MemberHeading id="setrotation" depth="3" name="setRotation" sig="setRotation(rot: Quat, up?: Vec3, right?: Vec3, back?: Vec3)" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1185" sourceLabel="Camera.ts:1185" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1186" sourceLabel="Camera.ts:1186" />
 
 Sets camera orientation from a quaternion.
 
@@ -474,7 +474,7 @@ Sets camera orientation from a quaternion.
 
 <MemberHeading id="rotate" depth="3" name="rotate" sig="rotate(rot: Quat)" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1197" sourceLabel="Camera.ts:1197" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1198" sourceLabel="Camera.ts:1198" />
 
 Rotates current camera basis by quaternion.
 
@@ -484,7 +484,7 @@ Rotates current camera basis by quaternion.
 
 <MemberHeading id="unproject2v" depth="3" name="unproject2v" sig="unproject2v(pos: Vec2, dist?: number, outPos?: Vec3): Vec3" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1212" sourceLabel="Camera.ts:1212" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1213" sourceLabel="Camera.ts:1213" />
 
 Returns normal vector direction to the unprojected screen point from camera eye
 
@@ -510,7 +510,7 @@ Returns normal vector direction to the unprojected screen point from camera eye
 ): Vec3"
 />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1225" sourceLabel="Camera.ts:1225" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1226" sourceLabel="Camera.ts:1226" />
 
 Returns normal vector direction to the unprojected screen point from camera eye
 
@@ -527,7 +527,7 @@ Returns normal vector direction to the unprojected screen point from camera eye
 
 <MemberHeading id="getray" depth="3" name="getRay" sig="getRay(x: number, y: number): Ray" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1280" sourceLabel="Camera.ts:1280" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1281" sourceLabel="Camera.ts:1281" />
 
 Returns a world-space ray corresponding to the given screen point. For perspective camera the ray shares camera eye as origin. For orthographic camera the origin is offset across the view plane, and the direction equals the camera forward vector.
 
@@ -542,7 +542,7 @@ Returns a world-space ray corresponding to the given screen point. For perspecti
 
 <MemberHeading id="getray2v" depth="3" name="getRay2v" sig="getRay2v(pos: Vec2): Ray" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1301" sourceLabel="Camera.ts:1301" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1302" sourceLabel="Camera.ts:1302" />
 
 Returns a world-space ray corresponding to the given screen point.
 
@@ -556,7 +556,7 @@ Returns a world-space ray corresponding to the given screen point.
 
 <MemberHeading id="project3v" depth="3" name="project3v" sig="project3v(v: Vec3): Vec2" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1311" sourceLabel="Camera.ts:1311" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1312" sourceLabel="Camera.ts:1312" />
 
 Gets projected 3d point to the 2d screen coordinates
 
@@ -570,7 +570,7 @@ Gets projected 3d point to the 2d screen coordinates
 
 <MemberHeading id="project" depth="3" name="project" sig="project(x: number, y: number, z: number): Vec2" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1323" sourceLabel="Camera.ts:1323" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1324" sourceLabel="Camera.ts:1324" />
 
 Gets projected 3d point to the 2d screen coordinates
 
@@ -596,7 +596,7 @@ Gets projected 3d point to the 2d screen coordinates
 )"
 />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1337" sourceLabel="Camera.ts:1337" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1338" sourceLabel="Camera.ts:1338" />
 
 Rotates camera around center point
 
@@ -619,7 +619,7 @@ Rotates camera around center point
 )"
 />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1357" sourceLabel="Camera.ts:1357" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1358" sourceLabel="Camera.ts:1358" />
 
 Rotates camera around the center point by horizontal.
 
@@ -632,7 +632,7 @@ Rotates camera around the center point by horizontal.
 
 <MemberHeading id="rotatevertical" depth="3" name="rotateVertical" sig="rotateVertical(angle: number, center?: Vec3)" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1366" sourceLabel="Camera.ts:1366" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1367" sourceLabel="Camera.ts:1367" />
 
 Rotates camera around the center point by vertical.
 
@@ -643,7 +643,7 @@ Rotates camera around the center point by vertical.
 
 <MemberHeading id="projectedsize" depth="3" name="projectedSize" sig="projectedSize(p: Vec3, r: Vec3): number" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1378" sourceLabel="Camera.ts:1378" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1379" sourceLabel="Camera.ts:1379" />
 
 Gets 3d size factor. Uses in LOD distance calculation. It is a very important function used in Node.ts
 
@@ -658,7 +658,7 @@ Gets 3d size factor. Uses in LOD distance calculation. It is a very important fu
 
 <MemberHeading id="getviewmatrix" depth="3" name="getViewMatrix" sig="getViewMatrix(): NumberArray16" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1394" sourceLabel="Camera.ts:1394" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1395" sourceLabel="Camera.ts:1395" />
 
 Returns model matrix.
 
@@ -668,7 +668,7 @@ Returns model matrix.
 
 <MemberHeading id="getnormalmatrix" depth="3" name="getNormalMatrix" sig="getNormalMatrix(): NumberArray9" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1403" sourceLabel="Camera.ts:1403" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1404" sourceLabel="Camera.ts:1404" />
 
 Returns camera normal matrix.
 
@@ -678,7 +678,7 @@ Returns camera normal matrix.
 
 <MemberHeading id="setcurrentfrustum" depth="3" name="setCurrentFrustum" sig="setCurrentFrustum(k: number)" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1412" sourceLabel="Camera.ts:1412" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1413" sourceLabel="Camera.ts:1413" />
 
 Sets current active frustum index.
 
@@ -688,7 +688,7 @@ Sets current active frustum index.
 
 <MemberHeading id="getcurrentfrustum" depth="3" name="getCurrentFrustum" sig="getCurrentFrustum(): number" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1423" sourceLabel="Camera.ts:1423" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1424" sourceLabel="Camera.ts:1424" />
 
 Returns current active frustum index.
 
@@ -698,7 +698,7 @@ Returns current active frustum index.
 
 <MemberHeading id="containssphere" depth="3" name="containsSphere" sig="containsSphere(sphere: Sphere): boolean" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1433" sourceLabel="Camera.ts:1433" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1434" sourceLabel="Camera.ts:1434" />
 
 Checks whether the sphere intersects any camera frustum.
 
@@ -712,7 +712,7 @@ Checks whether the sphere intersects any camera frustum.
 
 <MemberHeading id="containspoint" depth="3" name="containsPoint" sig="containsPoint(point: Vec3): boolean" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1448" sourceLabel="Camera.ts:1448" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1449" sourceLabel="Camera.ts:1449" />
 
 Checks whether a point is inside any camera frustum.
 
@@ -726,7 +726,7 @@ Checks whether a point is inside any camera frustum.
 
 <MemberHeading id="getprojectionmatrix" depth="3" name="getProjectionMatrix" sig="getProjectionMatrix(): NumberArray16" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1471" sourceLabel="Camera.ts:1471" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1472" sourceLabel="Camera.ts:1472" />
 
 Returns projection matrix.
 
@@ -736,7 +736,7 @@ Returns projection matrix.
 
 <MemberHeading id="getprojectionviewmatrix" depth="3" name="getProjectionViewMatrix" sig="getProjectionViewMatrix(): NumberArray16" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1480" sourceLabel="Camera.ts:1480" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1481" sourceLabel="Camera.ts:1481" />
 
 Returns projection-view matrix.
 
@@ -746,7 +746,7 @@ Returns projection-view matrix.
 
 <MemberHeading id="getprojectionviewrtematrix" depth="3" name="getProjectionViewRTEMatrix" sig="getProjectionViewRTEMatrix(): NumberArray16" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1489" sourceLabel="Camera.ts:1489" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1490" sourceLabel="Camera.ts:1490" />
 
 Returns projection-view RTE matrix.
 
@@ -756,7 +756,7 @@ Returns projection-view RTE matrix.
 
 <MemberHeading id="getinverseprojectionviewmatrix" depth="3" name="getInverseProjectionViewMatrix" sig="getInverseProjectionViewMatrix(): NumberArray16" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1498" sourceLabel="Camera.ts:1498" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1499" sourceLabel="Camera.ts:1499" />
 
 Returns inverse projection-view matrix.
 
@@ -766,7 +766,7 @@ Returns inverse projection-view matrix.
 
 <MemberHeading id="getinverseprojectionmatrix" depth="3" name="getInverseProjectionMatrix" sig="getInverseProjectionMatrix(): NumberArray16" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1507" sourceLabel="Camera.ts:1507" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1508" sourceLabel="Camera.ts:1508" />
 
 Returns inverse projection matrix.
 
@@ -776,7 +776,7 @@ Returns inverse projection matrix.
 
 <MemberHeading id="viewdistance" depth="3" name="viewDistance" sig="viewDistance(cartesian: Vec3, distance?: number)" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1517" sourceLabel="Camera.ts:1517" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1518" sourceLabel="Camera.ts:1518" />
 
 Places camera at a fixed distance from a point and looks at it.
 
@@ -787,7 +787,7 @@ Places camera at a fixed distance from a point and looks at it.
 
 <MemberHeading id="copy" depth="3" name="copy" sig="copy(cam: Camera)" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1529" sourceLabel="Camera.ts:1529" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1530" sourceLabel="Camera.ts:1530" />
 
 Copies camera pose and projection settings from another camera.
 
@@ -797,7 +797,7 @@ Copies camera pose and projection settings from another camera.
 
 <MemberHeading id="getaltitude" depth="3" name="getAltitude" sig="getAltitude(): number" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1546" sourceLabel="Camera.ts:1546" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1547" sourceLabel="Camera.ts:1547" />
 
 Returns camera altitude value for base camera.
 
@@ -909,7 +909,7 @@ Returns viewport height.
 
 <MemberHeading id="viewangle" depth="3" name="viewAngle" sig="viewAngle" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L996" sourceLabel="Camera.ts:996" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L997" sourceLabel="Camera.ts:997" />
 
 Returns camera vertical view angle in degrees.
 
@@ -919,7 +919,7 @@ Returns camera vertical view angle in degrees.
 
 <MemberHeading id="verticalviewangle" depth="3" name="verticalViewAngle" sig="verticalViewAngle" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L996" sourceLabel="Camera.ts:996" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L997" sourceLabel="Camera.ts:997" />
 
 Returns camera vertical view angle in degrees.
 
@@ -929,7 +929,7 @@ Returns camera vertical view angle in degrees.
 
 <MemberHeading id="horizontalviewangle" depth="3" name="horizontalViewAngle" sig="horizontalViewAngle" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1005" sourceLabel="Camera.ts:1005" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1006" sourceLabel="Camera.ts:1006" />
 
 Returns camera horizontal view angle in degrees.
 
@@ -939,7 +939,7 @@ Returns camera horizontal view angle in degrees.
 
 <MemberHeading id="frustum" depth="3" name="frustum" sig="frustum" />
 
-<MemberMeta sourceHref="/source/camera/camera-ts/#L1462" sourceLabel="Camera.ts:1462" />
+<MemberMeta sourceHref="/source/camera/camera-ts/#L1463" sourceLabel="Camera.ts:1463" />
 
 Returns current active frustum.
 

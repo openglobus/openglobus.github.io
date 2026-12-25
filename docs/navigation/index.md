@@ -9,7 +9,7 @@ description: Navigation.
 
 **Extends:&#x20;**[`Control`](/control)
 
-<SourceLink href="/source/control/navigation-ts/#L113" label="Navigation.ts:113" />
+<SourceLink href="/source/control/navigation-ts/#L117" label="Navigation.ts:117" />
 
 Navigation.
 
@@ -47,13 +47,19 @@ Navigation.
 
 <MemberHeading id="ismoving" depth="3" name="isMoving" sig="isMoving(): boolean" />
 
-<MemberMeta sourceHref="/source/control/navigation-ts/#L323" sourceLabel="Navigation.ts:323" />
+<MemberMeta sourceHref="/source/control/navigation-ts/#L327" sourceLabel="Navigation.ts:327" />
 
 Returns true while the inertia has not been damped yet.
 
 **Returns**
 
 - `boolean`
+
+<MemberHeading id="zoomorthographic" depth="3" name="_zoomOrthographic" sig="_zoomOrthographic()" />
+
+<MemberMeta badges="protected" sourceHref="/source/control/navigation-ts/#L904" sourceLabel="Navigation.ts:904" />
+
+Scales the orthographic view around the target point, the point stays under the cursor.
 
 <MemberHeading id="oninit" depth="3" name="oninit" sig="oninit()" />
 

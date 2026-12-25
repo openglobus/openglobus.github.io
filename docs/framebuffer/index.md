@@ -7,7 +7,7 @@ description: Class represents framebuffer.
 
 # Framebuffer
 
-<SourceLink href="/source/webgl/framebuffer-ts/#L69" label="Framebuffer.ts:69" />
+<SourceLink href="/source/webgl/framebuffer-ts/#L70" label="Framebuffer.ts:70" />
 
 Class represents framebuffer.
 
@@ -33,15 +33,21 @@ Class represents framebuffer.
 
 <MemberHeading id="init" depth="3" name="init" sig="init()" />
 
-<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L177" sourceLabel="Framebuffer.ts:177" />
+<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L178" sourceLabel="Framebuffer.ts:178" />
 
 Framebuffer initialization.
 
 <MemberHeading id="readpixelbuffers" depth="3" name="readPixelBuffers" sig="readPixelBuffers()" />
 
-<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L226" sourceLabel="Framebuffer.ts:226" />
+<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L227" sourceLabel="Framebuffer.ts:227" />
 
 Synchronously reads all configured async pixel buffers for the current framebuffer state. Use when the same-frame CPU readback is required.
+
+<MemberHeading id="ensurepixelbufferdata" depth="3" name="_ensurePixelBufferData" sig="_ensurePixelBufferData()" />
+
+<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L262" sourceLabel="Framebuffer.ts:262" />
+
+Pixels are allocated by the first read.
 
 <MemberHeading
   id="readpixels"
@@ -57,7 +63,7 @@ Synchronously reads all configured async pixel buffers for the current framebuff
 )"
 />
 
-<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L387" sourceLabel="Framebuffer.ts:387" />
+<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L376" sourceLabel="Framebuffer.ts:376" />
 
 Gets pixel RGBA color from framebuffer by coordinates.
 
@@ -72,7 +78,7 @@ Gets pixel RGBA color from framebuffer by coordinates.
 
 <MemberHeading id="readallpixels" depth="3" name="readAllPixels" sig="readAllPixels(res: TypedArray, attachmentIndex?: number)" />
 
-<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L409" sourceLabel="Framebuffer.ts:409" />
+<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L398" sourceLabel="Framebuffer.ts:398" />
 
 Reads all pixels(RGBA colors) from framebuffer.
 
@@ -83,7 +89,7 @@ Reads all pixels(RGBA colors) from framebuffer.
 
 <MemberHeading id="getimage" depth="3" name="getImage" sig="getImage(): HTMLImageElement" />
 
-<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L430" sourceLabel="Framebuffer.ts:430" />
+<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L419" sourceLabel="Framebuffer.ts:419" />
 
 Gets JavaScript image that in the framebuffer.
 
@@ -103,7 +109,7 @@ Gets JavaScript image that in the framebuffer.
 ): void"
 />
 
-<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L452" sourceLabel="Framebuffer.ts:452" />
+<MemberMeta sourceHref="/source/webgl/framebuffer-ts/#L441" sourceLabel="Framebuffer.ts:441" />
 
 Reads pixel data from the buffer at the specified normalized coordinates.
 

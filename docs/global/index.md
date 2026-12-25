@@ -140,7 +140,7 @@ Converts UTC julian date to the javascript date object.
 
 <MemberHeading id="taitodate" depth="3" name="TAItoDate" sig="TAItoDate(tai: JulianDate): Date" />
 
-<MemberMeta sourceHref="/source/astro/jd-ts/#L314" sourceLabel="jd.ts:314" />
+<MemberMeta sourceHref="/source/astro/jd-ts/#L301" sourceLabel="jd.ts:301" />
 
 Converts TAI julian date to the javascript date object.
 
@@ -162,7 +162,7 @@ Converts TAI julian date to the javascript date object.
 ): JulianDate"
 />
 
-<MemberMeta sourceHref="/source/astro/jd-ts/#L330" sourceLabel="jd.ts:330" />
+<MemberMeta sourceHref="/source/astro/jd-ts/#L317" sourceLabel="jd.ts:317" />
 
 Adds milliseconds to the julian date.
 
@@ -177,7 +177,7 @@ Adds milliseconds to the julian date.
 
 <MemberHeading id="addseconds" depth="3" name="addSeconds" sig="addSeconds(jd: JulianDate, seconds: number): JulianDate" />
 
-<MemberMeta sourceHref="/source/astro/jd-ts/#L340" sourceLabel="jd.ts:340" />
+<MemberMeta sourceHref="/source/astro/jd-ts/#L327" sourceLabel="jd.ts:327" />
 
 Adds seconds to the julian date.
 
@@ -192,7 +192,7 @@ Adds seconds to the julian date.
 
 <MemberHeading id="addhours" depth="3" name="addHours" sig="addHours(jd: JulianDate, hours: number): JulianDate" />
 
-<MemberMeta sourceHref="/source/astro/jd-ts/#L350" sourceLabel="jd.ts:350" />
+<MemberMeta sourceHref="/source/astro/jd-ts/#L337" sourceLabel="jd.ts:337" />
 
 Adds hours to the julian date.
 
@@ -207,7 +207,7 @@ Adds hours to the julian date.
 
 <MemberHeading id="addminutes" depth="3" name="addMinutes" sig="addMinutes(jd: JulianDate, minutes: number): JulianDate" />
 
-<MemberMeta sourceHref="/source/astro/jd-ts/#L360" sourceLabel="jd.ts:360" />
+<MemberMeta sourceHref="/source/astro/jd-ts/#L347" sourceLabel="jd.ts:347" />
 
 Adds minutes to the julian date.
 
@@ -222,7 +222,7 @@ Adds minutes to the julian date.
 
 <MemberHeading id="adddays" depth="3" name="addDays" sig="addDays(jd: JulianDate, days: number): JulianDate" />
 
-<MemberMeta sourceHref="/source/astro/jd-ts/#L370" sourceLabel="jd.ts:370" />
+<MemberMeta sourceHref="/source/astro/jd-ts/#L357" sourceLabel="jd.ts:357" />
 
 Adds days to the julian date.
 
@@ -237,7 +237,7 @@ Adds days to the julian date.
 
 <MemberHeading id="getmilliseconds" depth="3" name="getMilliseconds" sig="getMilliseconds(jd: JulianDate): number" />
 
-<MemberMeta sourceHref="/source/astro/jd-ts/#L379" sourceLabel="jd.ts:379" />
+<MemberMeta sourceHref="/source/astro/jd-ts/#L366" sourceLabel="jd.ts:366" />
 
 Gets milliseconds of a julian date.
 
@@ -251,7 +251,7 @@ Gets milliseconds of a julian date.
 
 <MemberHeading id="getseconds" depth="3" name="getSeconds" sig="getSeconds(jd: JulianDate): number" />
 
-<MemberMeta sourceHref="/source/astro/jd-ts/#L390" sourceLabel="jd.ts:390" />
+<MemberMeta sourceHref="/source/astro/jd-ts/#L377" sourceLabel="jd.ts:377" />
 
 Gets seconds of a julian date.
 
@@ -265,7 +265,7 @@ Gets seconds of a julian date.
 
 <MemberHeading id="gethours" depth="3" name="getHours" sig="getHours(jd: JulianDate): number" />
 
-<MemberMeta sourceHref="/source/astro/jd-ts/#L400" sourceLabel="jd.ts:400" />
+<MemberMeta sourceHref="/source/astro/jd-ts/#L387" sourceLabel="jd.ts:387" />
 
 Gets hours of a julian date.
 
@@ -279,7 +279,7 @@ Gets hours of a julian date.
 
 <MemberHeading id="getminutes" depth="3" name="getMinutes" sig="getMinutes(jd: JulianDate): number" />
 
-<MemberMeta sourceHref="/source/astro/jd-ts/#L424" sourceLabel="jd.ts:424" />
+<MemberMeta sourceHref="/source/astro/jd-ts/#L398" sourceLabel="jd.ts:398" />
 
 Gets minutes of a julian date.
 
@@ -293,7 +293,7 @@ Gets minutes of a julian date.
 
 <MemberHeading id="getdays" depth="3" name="getDays" sig="getDays(jd: JulianDate): number" />
 
-<MemberMeta sourceHref="/source/astro/jd-ts/#L434" sourceLabel="jd.ts:434" />
+<MemberMeta sourceHref="/source/astro/jd-ts/#L408" sourceLabel="jd.ts:408" />
 
 Gets days of a julian date.
 
@@ -307,7 +307,7 @@ Gets days of a julian date.
 
 <MemberHeading id="secondstodays" depth="3" name="secondsToDays" sig="secondsToDays(s: number): number" />
 
-<MemberMeta sourceHref="/source/astro/jd-ts/#L443" sourceLabel="jd.ts:443" />
+<MemberMeta sourceHref="/source/astro/jd-ts/#L417" sourceLabel="jd.ts:417" />
 
 Returns days in seconds.
 
@@ -321,7 +321,7 @@ Returns days in seconds.
 
 <MemberHeading id="daystoseconds" depth="3" name="daysToSeconds" sig="daysToSeconds(d: number): number" />
 
-<MemberMeta sourceHref="/source/astro/jd-ts/#L452" sourceLabel="jd.ts:452" />
+<MemberMeta sourceHref="/source/astro/jd-ts/#L426" sourceLabel="jd.ts:426" />
 
 Returns seconds in days.
 
@@ -332,6 +332,24 @@ Returns seconds in days.
 **Returns**
 
 - `number` — Seconds
+
+<MemberHeading id="getleastalignedaxis" depth="3" name="getLeastAlignedAxis" sig="getLeastAlignedAxis()" />
+
+<MemberMeta sourceHref="/source/control/planetcascadeshadowmap/shadowcamerafit-ts/#L66" sourceLabel="ShadowCameraFit.ts:66" />
+
+Fallback seed for the light space up vector, for when the preferred one turns out to be parallel to the light.
+
+<MemberHeading id="getstablelightup" depth="3" name="getStableLightUp" sig="getStableLightUp()" />
+
+<MemberMeta sourceHref="/source/control/planetcascadeshadowmap/shadowcamerafit-ts/#L82" sourceLabel="ShadowCameraFit.ts:82" />
+
+Up vector of the light space basis, that is, how the shadow rectangle is turned around the sun direction.
+
+<MemberHeading id="getdiagonallightup" depth="3" name="getDiagonalLightUp" sig="getDiagonalLightUp()" />
+
+<MemberMeta sourceHref="/source/control/planetcascadeshadowmap/shadowcamerafit-ts/#L96" sourceLabel="ShadowCameraFit.ts:96" />
+
+Up vector that puts the vertical under the camera on the diagonal of the map: vertical edges then step one texel at a time instead of in long runs. The vertical is rounded, so that the texel grid stays put while the camera moves.
 
 <MemberHeading id="formatdate" depth="3" name="formatDate" sig="formatDate()" />
 
@@ -1434,7 +1452,7 @@ Registers the CRS in `proj4`, taking its definition from epsg.io. Returns whethe
 
 <MemberHeading id="normalizehdrformat" depth="3" name="normalizeHdrFormat" sig="normalizeHdrFormat(format?: string): HdrFormat" />
 
-<MemberMeta sourceHref="/source/renderer/renderer-ts/#L56" sourceLabel="Renderer.ts:56" />
+<MemberMeta sourceHref="/source/renderer/renderer-ts/#L52" sourceLabel="Renderer.ts:52" />
 
 The hdrFormat option as a supported format, RGBA16F when it is missing or unknown.
 
@@ -2046,45 +2064,6 @@ Examples:
 
 The "default" value means that the texture will be created using the default behavior of Handler.createTextureDefault(...) for this parameter.
 
-<MemberHeading id="getellipsoidhit" depth="3" name="getEllipsoidHit" sig="getEllipsoidHit()" />
-
-<MemberMeta sourceHref="/source/utils/camerafootprint-ts/#L13" sourceLabel="cameraFootprint.ts:13" />
-
-Points under the screen corners, as \[leftTop, rightTop, leftBottom, rightBottom].
-
-<MemberHeading id="gethorizonpointbydirection" depth="3" name="getHorizonPointByDirection" sig="getHorizonPointByDirection()" />
-
-<MemberMeta sourceHref="/source/utils/camerafootprint-ts/#L31" sourceLabel="cameraFootprint.ts:31" />
-
-Returns the horizon point in the given direction: the tangency point of the line drawn from the camera to the sphere of radius `radius`. Seen from the sphere center, that point sits `r^2 / d` along the camera up axis and `r * sqrt(d^2 - r^2) / d` along the horizontal direction.
-
-<MemberHeading id="getfootprintboundaryonscreensegment" depth="3" name="getFootprintBoundaryOnScreenSegment" sig="getFootprintBoundaryOnScreenSegment()" />
-
-<MemberMeta sourceHref="/source/utils/camerafootprint-ts/#L57" sourceLabel="cameraFootprint.ts:57" />
-
-Search for the boundary point between a hit and a miss along a screen row.
-
-<MemberHeading
-  id="getcamerafootprint"
-  depth="3"
-  name="getCameraFootprint"
-  sig="getCameraFootprint(
-	camera: PlanetCamera,
-	screenMargin?: number,
-	ellipsoid?: Ellipsoid,
-)"
-/>
-
-<MemberMeta sourceHref="/source/utils/camerafootprint-ts/#L99" sourceLabel="cameraFootprint.ts:99" />
-
-Reference surface points under the four screen corners, as \[leftTop, rightTop, leftBottom, rightBottom].
-
-**Parameters**
-
-- `camera` ([PlanetCamera](/planetcamera)) — Camera to take the footprint of.
-- `screenMargin` (number, optional, default: 100) — Border of the screen, in screen pixels, the corners are sampled inside of.
-- `ellipsoid` ([Ellipsoid](/ellipsoid), optional) — Reference surface, the planet ellipsoid by default. See CameraFootprint for one raised to the terrain under the camera.
-
 <MemberHeading id="setgeoidmodel" depth="3" name="setGeoidModel" sig="setGeoidModel()" />
 
 <MemberMeta sourceHref="/source/utils/plaingrid-js/#L19" sourceLabel="plainGrid.js:19" />
@@ -2113,36 +2092,6 @@ Writes the (gridSize + 1) x (gridSize + 1) plain vertices of the segment, relati
 - `gridSize` (number) — Grid size.
 - `outVertices` (Float64Array) — Vertices.
 - `outNormals` (Float32Array) — Normals.
-
-<MemberHeading id="projperp" depth="3" name="projPerp" sig="projPerp()" />
-
-<MemberMeta sourceHref="/source/utils/shadowcamerafit-ts/#L59" sourceLabel="shadowCameraFit.ts:59" />
-
-Last fit measurements, for readouts and debugging.
-
-<MemberHeading id="getleastalignedaxis" depth="3" name="getLeastAlignedAxis" sig="getLeastAlignedAxis()" />
-
-<MemberMeta sourceHref="/source/utils/shadowcamerafit-ts/#L172" sourceLabel="shadowCameraFit.ts:172" />
-
-Fallback seed for the light space up vector, for when the preferred one turns out to be parallel to the light.
-
-<MemberHeading id="getstablelightup" depth="3" name="getStableLightUp" sig="getStableLightUp()" />
-
-<MemberMeta sourceHref="/source/utils/shadowcamerafit-ts/#L188" sourceLabel="shadowCameraFit.ts:188" />
-
-Up vector of the light space basis, that is, how the shadow rectangle is turned around the sun direction.
-
-<MemberHeading id="getrelief" depth="3" name="getRelief" sig="getRelief()" />
-
-<MemberMeta sourceHref="/source/utils/shadowcamerafit-ts/#L203" sourceLabel="shadowCameraFit.ts:203" />
-
-How high the rendered terrain rises above a reference radius, and how deep it drops below it, as two positive heights. A max radius of 0 means no terrain is known.
-
-<MemberHeading id="getcasterminz" depth="3" name="getCasterMinZ" sig="getCasterMinZ()" />
-
-<MemberMeta sourceHref="/source/utils/shadowcamerafit-ts/#L238" sourceLabel="shadowCameraFit.ts:238" />
-
-Light space depth of the closest point of the caster volume. A caster whose shadow lands on a footprint point stands on the light ray through that point, height / sin(sun elevation) away from it. Only the near plane has to clear it: it shares the light space XY of its shadow, so it is already inside the fitted bounds sideways.
 
 <MemberHeading id="tzoffsetminutes" depth="3" name="tzOffsetMinutes" sig="tzOffsetMinutes(tzid: string, date: Date): number" />
 
@@ -2218,13 +2167,13 @@ Mat4 factory.
 
 <MemberHeading id="currpickingcolor" depth="3" name="_currPickingColor" sig="_currPickingColor: Array.<number>" />
 
-<MemberMeta sourceHref="/source/renderer/rendererevents-ts/#L170" sourceLabel="RendererEvents.ts:170" />
+<MemberMeta sourceHref="/source/renderer/rendererevents-ts/#L171" sourceLabel="RendererEvents.ts:171" />
 
 Stores current picking rgb color.
 
 <MemberHeading id="prevpickingcolor" depth="3" name="_prevPickingColor" sig="_prevPickingColor: Array.<number>" />
 
-<MemberMeta sourceHref="/source/renderer/rendererevents-ts/#L177" sourceLabel="RendererEvents.ts:177" />
+<MemberMeta sourceHref="/source/renderer/rendererevents-ts/#L178" sourceLabel="RendererEvents.ts:178" />
 
 Stores previous picked rgb color.
 
@@ -2277,295 +2226,301 @@ Triggered when all tiles have loaded or loading has stopped.
 
 <MemberHeading id="projchanged" depth="3" name="projchanged" sig="projchanged" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1066" sourceLabel="RendererEvents.ts:1066" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1067" sourceLabel="RendererEvents.ts:1067" />
 
 Triggered when camera projection is changed
 
 <MemberHeading id="changerelativecenter" depth="3" name="changerelativecenter" sig="changerelativecenter" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1072" sourceLabel="RendererEvents.ts:1072" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1073" sourceLabel="RendererEvents.ts:1073" />
 
 Triggered when a relative center is changed
 
 <MemberHeading id="predraw" depth="3" name="predraw" sig="predraw" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1078" sourceLabel="RendererEvents.ts:1078" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1079" sourceLabel="RendererEvents.ts:1079" />
 
 Triggered before the scene frame is rendered (before render nodes).
 
 <MemberHeading id="draw" depth="3" name="draw" sig="draw" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1084" sourceLabel="RendererEvents.ts:1084" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1085" sourceLabel="RendererEvents.ts:1085" />
 
 Called after the scene frame callback and before the deferred, WOIT, and forward rendering passes.
 
 <MemberHeading id="forwardpass" depth="3" name="forwardpass" sig="forwardpass" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1090" sourceLabel="RendererEvents.ts:1090" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1091" sourceLabel="RendererEvents.ts:1091" />
 
 Triggered for forward pass
 
 <MemberHeading id="forwardpass" depth="3" name="forwardpass" sig="forwardpass" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1096" sourceLabel="RendererEvents.ts:1096" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1097" sourceLabel="RendererEvents.ts:1097" />
 
 Triggered after all
 
 <MemberHeading id="transparentpass" depth="3" name="transparentpass" sig="transparentpass" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1102" sourceLabel="RendererEvents.ts:1102" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1103" sourceLabel="RendererEvents.ts:1103" />
 
 Triggered for WOIT (transparency) pass
 
 <MemberHeading id="gbufferpass" depth="3" name="gbufferpass" sig="gbufferpass" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1108" sourceLabel="RendererEvents.ts:1108" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1109" sourceLabel="RendererEvents.ts:1109" />
 
 Triggered for deferred opaque geometry pass
 
+<MemberHeading id="depthrange" depth="3" name="depthrange" sig="depthrange" />
+
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1116" sourceLabel="RendererEvents.ts:1116" />
+
+Triggered when the view depths of a frame are read, a few frames after it. They are read while the event has handlers or DepthRange.requestRead() is called.
+
 <MemberHeading id="postdraw" depth="3" name="postdraw" sig="postdraw" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1114" sourceLabel="RendererEvents.ts:1114" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1122" sourceLabel="RendererEvents.ts:1122" />
 
 Triggered after a scene frame is rendered (after render nodes).
 
 <MemberHeading id="resize" depth="3" name="resize" sig="resize" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1120" sourceLabel="RendererEvents.ts:1120" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1128" sourceLabel="RendererEvents.ts:1128" />
 
 Triggered when the screen is resized.
 
 <MemberHeading id="resizeend" depth="3" name="resizeend" sig="resizeend" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1126" sourceLabel="RendererEvents.ts:1126" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1134" sourceLabel="RendererEvents.ts:1134" />
 
 Triggered when the screen is resized.
 
 <MemberHeading id="mouseenter" depth="3" name="mouseenter" sig="mouseenter" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1132" sourceLabel="RendererEvents.ts:1132" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1140" sourceLabel="RendererEvents.ts:1140" />
 
 Mouse enters the work screen
 
 <MemberHeading id="mouseleave" depth="3" name="mouseleave" sig="mouseleave" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1138" sourceLabel="RendererEvents.ts:1138" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1146" sourceLabel="RendererEvents.ts:1146" />
 
 Mouse leaves the work screen
 
 <MemberHeading id="mousemove" depth="3" name="mousemove" sig="mousemove" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1144" sourceLabel="RendererEvents.ts:1144" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1152" sourceLabel="RendererEvents.ts:1152" />
 
 Mouse is moving.
 
 <MemberHeading id="mousestop" depth="3" name="mousestop" sig="mousestop" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1150" sourceLabel="RendererEvents.ts:1150" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1158" sourceLabel="RendererEvents.ts:1158" />
 
 Mouse is just stopped.
 
 <MemberHeading id="lclick" depth="3" name="lclick" sig="lclick" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1156" sourceLabel="RendererEvents.ts:1156" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1164" sourceLabel="RendererEvents.ts:1164" />
 
 Mouse left button clicked.
 
 <MemberHeading id="rclick" depth="3" name="rclick" sig="rclick" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1162" sourceLabel="RendererEvents.ts:1162" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1170" sourceLabel="RendererEvents.ts:1170" />
 
 Mouse right button clicked.
 
 <MemberHeading id="mclick" depth="3" name="mclick" sig="mclick" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1168" sourceLabel="RendererEvents.ts:1168" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1176" sourceLabel="RendererEvents.ts:1176" />
 
 Mouse middle button clicked.
 
 <MemberHeading id="ldblclick" depth="3" name="ldblclick" sig="ldblclick" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1174" sourceLabel="RendererEvents.ts:1174" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1182" sourceLabel="RendererEvents.ts:1182" />
 
 Mouse left button double-click.
 
 <MemberHeading id="rdblclick" depth="3" name="rdblclick" sig="rdblclick" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1180" sourceLabel="RendererEvents.ts:1180" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1188" sourceLabel="RendererEvents.ts:1188" />
 
 Mouse right button double click.
 
 <MemberHeading id="mdblclick" depth="3" name="mdblclick" sig="mdblclick" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1186" sourceLabel="RendererEvents.ts:1186" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1194" sourceLabel="RendererEvents.ts:1194" />
 
 Mouse middle button double click.
 
 <MemberHeading id="lup" depth="3" name="lup" sig="lup" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1192" sourceLabel="RendererEvents.ts:1192" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1200" sourceLabel="RendererEvents.ts:1200" />
 
 Mouse left button up (stop pressing).
 
 <MemberHeading id="rup" depth="3" name="rup" sig="rup" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1198" sourceLabel="RendererEvents.ts:1198" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1206" sourceLabel="RendererEvents.ts:1206" />
 
 Mouse the right button up (stop pressing).
 
 <MemberHeading id="mup" depth="3" name="mup" sig="mup" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1204" sourceLabel="RendererEvents.ts:1204" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1212" sourceLabel="RendererEvents.ts:1212" />
 
 Mouse the middle button up (stop pressing).
 
 <MemberHeading id="ldown" depth="3" name="ldown" sig="ldown" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1210" sourceLabel="RendererEvents.ts:1210" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1218" sourceLabel="RendererEvents.ts:1218" />
 
 Mouse left button is just pressed down (start pressing).
 
 <MemberHeading id="rdown" depth="3" name="rdown" sig="rdown" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1216" sourceLabel="RendererEvents.ts:1216" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1224" sourceLabel="RendererEvents.ts:1224" />
 
 Mouse right button is just pressed down (start pressing).
 
 <MemberHeading id="mdown" depth="3" name="mdown" sig="mdown" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1222" sourceLabel="RendererEvents.ts:1222" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1230" sourceLabel="RendererEvents.ts:1230" />
 
 Mouse middle button is just pressed down (start pressing).
 
 <MemberHeading id="lhold" depth="3" name="lhold" sig="lhold" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1228" sourceLabel="RendererEvents.ts:1228" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1236" sourceLabel="RendererEvents.ts:1236" />
 
 Mouse left button is pressing.
 
 <MemberHeading id="rhold" depth="3" name="rhold" sig="rhold" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1234" sourceLabel="RendererEvents.ts:1234" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1242" sourceLabel="RendererEvents.ts:1242" />
 
 Mouse right button is pressing.
 
 <MemberHeading id="mhold" depth="3" name="mhold" sig="mhold" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1240" sourceLabel="RendererEvents.ts:1240" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1248" sourceLabel="RendererEvents.ts:1248" />
 
 Mouse middle button is pressing.
 
 <MemberHeading id="mousewheel" depth="3" name="mousewheel" sig="mousewheel" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1246" sourceLabel="RendererEvents.ts:1246" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1254" sourceLabel="RendererEvents.ts:1254" />
 
 Mouse wheel is rotated.
 
 <MemberHeading id="touchstart" depth="3" name="touchstart" sig="touchstart" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1252" sourceLabel="RendererEvents.ts:1252" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1260" sourceLabel="RendererEvents.ts:1260" />
 
 Triggered when touching starts.
 
 <MemberHeading id="touchend" depth="3" name="touchend" sig="touchend" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1258" sourceLabel="RendererEvents.ts:1258" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1266" sourceLabel="RendererEvents.ts:1266" />
 
 Triggered when touching ends.
 
 <MemberHeading id="touchcancel" depth="3" name="touchcancel" sig="touchcancel" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1264" sourceLabel="RendererEvents.ts:1264" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1272" sourceLabel="RendererEvents.ts:1272" />
 
 Triggered when touching cancel.
 
 <MemberHeading id="touchmove" depth="3" name="touchmove" sig="touchmove" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1270" sourceLabel="RendererEvents.ts:1270" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1278" sourceLabel="RendererEvents.ts:1278" />
 
 Triggered when touch is move.
 
 <MemberHeading id="doubletouch" depth="3" name="doubletouch" sig="doubletouch" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1276" sourceLabel="RendererEvents.ts:1276" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1284" sourceLabel="RendererEvents.ts:1284" />
 
 Triggered when double touch.
 
 <MemberHeading id="touchleave" depth="3" name="touchleave" sig="touchleave" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1282" sourceLabel="RendererEvents.ts:1282" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1290" sourceLabel="RendererEvents.ts:1290" />
 
 Triggered when touch leaves a picked object.
 
 <MemberHeading id="touchenter" depth="3" name="touchenter" sig="touchenter" />
 
-<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1288" sourceLabel="RendererEvents.ts:1288" />
+<MemberMeta badges="event" sourceHref="/source/renderer/rendererevents-ts/#L1296" sourceLabel="RendererEvents.ts:1296" />
 
 Triggered when touch enter picking an object.
 
 <MemberHeading id="draw" depth="3" name="draw" sig="draw" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2956" sourceLabel="Planet.ts:2956" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2953" sourceLabel="Planet.ts:2953" />
 
 Triggered before globe frame begins to render.
 
 <MemberHeading id="layeradd" depth="3" name="layeradd" sig="layeradd" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2962" sourceLabel="Planet.ts:2962" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2959" sourceLabel="Planet.ts:2959" />
 
 Triggered when a layer is added to the planet.
 
 <MemberHeading id="baselayerchange" depth="3" name="baselayerchange" sig="baselayerchange" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2968" sourceLabel="Planet.ts:2968" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2965" sourceLabel="Planet.ts:2965" />
 
 Triggered when the base layer changes.
 
 <MemberHeading id="layerremove" depth="3" name="layerremove" sig="layerremove" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2974" sourceLabel="Planet.ts:2974" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2971" sourceLabel="Planet.ts:2971" />
 
 Triggered when a layer is removed from the planet.
 
 <MemberHeading id="layervisibilitychange" depth="3" name="layervisibilitychange" sig="layervisibilitychange" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2980" sourceLabel="Planet.ts:2980" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2977" sourceLabel="Planet.ts:2977" />
 
 Triggered when layer visibility changes.
 
 <MemberHeading id="rendercompleted" depth="3" name="rendercompleted" sig="rendercompleted" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2986" sourceLabel="Planet.ts:2986" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2983" sourceLabel="Planet.ts:2983" />
 
 Triggered when all data is loaded.
 
 <MemberHeading id="terraincompleted" depth="3" name="terraincompleted" sig="terraincompleted" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2992" sourceLabel="Planet.ts:2992" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2989" sourceLabel="Planet.ts:2989" />
 
 Triggered when all terrain data is loaded.
 
 <MemberHeading id="layerloadend" depth="3" name="layerloadend" sig="layerloadend" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2998" sourceLabel="Planet.ts:2998" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L2995" sourceLabel="Planet.ts:2995" />
 
 Triggered when layer data finishes loading.
 
 <MemberHeading id="terrainadd" depth="3" name="terrainadd" sig="terrainadd" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L3004" sourceLabel="Planet.ts:3004" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L3001" sourceLabel="Planet.ts:3001" />
 
 Triggered when a terrain provider is added to the planet.
 
 <MemberHeading id="terrainremove" depth="3" name="terrainremove" sig="terrainremove" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L3010" sourceLabel="Planet.ts:3010" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L3007" sourceLabel="Planet.ts:3007" />
 
 Triggered when a terrain provider is removed from the planet.
 
 <MemberHeading id="terrainchange" depth="3" name="terrainchange" sig="terrainchange" />
 
-<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L3016" sourceLabel="Planet.ts:3016" />
+<MemberMeta badges="event" sourceHref="/source/scene/planet-ts/#L3013" sourceLabel="Planet.ts:3013" />
 
 Triggered when the current terrain provider changes.
 
@@ -2774,6 +2729,54 @@ Maps a clicked entity to the one the gizmo selects, `null` keeps it unselectable
 <MemberMeta sourceHref="/source/control/entitygizmo/entitygizmoscene-ts/#L59" sourceLabel="EntityGizmoScene.ts:59" />
 
 Payload of `transformstart`, `transformchange`, `transformend` and `transformcancel`.
+
+<MemberHeading id="minsunelevationsin" depth="3" name="MIN_SUN_ELEVATION_SIN" sig="MIN_SUN_ELEVATION_SIN" />
+
+<MemberMeta sourceHref="/source/control/planetcascadeshadowmap/shadowcamerafit-ts/#L26" sourceLabel="ShadowCameraFit.ts:26" />
+
+Sun elevation of about 1 degree, the lowest the caster distance toward the Sun is computed for. Under it the distance grows without bound.
+
+<MemberHeading id="verticalsteps" depth="3" name="VERTICAL_STEPS" sig="VERTICAL_STEPS" />
+
+<MemberMeta sourceHref="/source/control/planetcascadeshadowmap/shadowcamerafit-ts/#L37" sourceLabel="ShadowCameraFit.ts:37" />
+
+Fit measurements, for readouts and debugging.
+
+<MemberHeading id="minqualityfalloff" depth="3" name="MIN_QUALITY_FALLOFF" sig="MIN_QUALITY_FALLOFF" />
+
+<MemberMeta sourceHref="/source/control/planetcascadeshadowmap/shadowcascadefit-ts/#L32" sourceLabel="ShadowCascadeFit.ts:32" />
+
+Steepest quality falloff. Past it all the slices get coarser together, so that the far ones are not starved.
+
+<MemberHeading id="minsliceratio" depth="3" name="MIN_SLICE_RATIO" sig="MIN_SLICE_RATIO" />
+
+<MemberMeta sourceHref="/source/control/planetcascadeshadowmap/shadowcascadefit-ts/#L35" sourceLabel="ShadowCascadeFit.ts:35" />
+
+Far to near depth ratio of the thinnest slice.
+
+<MemberHeading id="minslicedepth" depth="3" name="MIN_SLICE_DEPTH" sig="MIN_SLICE_DEPTH" />
+
+<MemberMeta sourceHref="/source/control/planetcascadeshadowmap/shadowcascadefit-ts/#L38" sourceLabel="ShadowCascadeFit.ts:38" />
+
+Nearest view depth a slice starts at, in world units.
+
+<MemberHeading id="nearslicestep" depth="3" name="NEAR_SLICE_STEP" sig="NEAR_SLICE_STEP" />
+
+<MemberMeta sourceHref="/source/control/planetcascadeshadowmap/shadowcascadefit-ts/#L41" sourceLabel="ShadowCascadeFit.ts:41" />
+
+Depth step between the starts of the near slices, in world units.
+
+<MemberHeading id="nearqualityshare" depth="3" name="NEAR_QUALITY_SHARE" sig="NEAR_QUALITY_SHARE" />
+
+<MemberMeta sourceHref="/source/control/planetcascadeshadowmap/shadowcascadefit-ts/#L44" sourceLabel="ShadowCascadeFit.ts:44" />
+
+Share of the texels per pixel of its thinnest slice a slice keeps, when even that falls below minTexelsPerPixel.
+
+<MemberHeading id="depthmargin" depth="3" name="DEPTH_MARGIN" sig="DEPTH_MARGIN" />
+
+<MemberMeta sourceHref="/source/control/planetcascadeshadowmap/viewdepthtiles-ts/#L26" sourceLabel="ViewDepthTiles.ts:26" />
+
+Share by which the seen depths are widened, for the view having moved since they were read.
 
 <MemberHeading id="mars" depth="3" name="mars" sig="mars: Ellipsoid" />
 
@@ -3090,7 +3093,7 @@ Max image/video sources per forward draw call, PROJECTOR\_MAX\_SOURCES in projec
 
 <MemberHeading id="defaultmaxnodes" depth="3" name="DEFAULT_MAX_NODES" sig="DEFAULT_MAX_NODES: number" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L121" sourceLabel="Planet.ts:121" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L119" sourceLabel="Planet.ts:119" />
 
 Maximum created nodes count. The more nodes count the more memory usage. When the maximum node count is exceeded, memClear() will be called.
 
@@ -3098,7 +3101,7 @@ Maximum created nodes count. The more nodes count the more memory usage. When th
 
 <MemberHeading id="raycandidates" depth="3" name="_rayCandidates" sig="_rayCandidates" />
 
-<MemberMeta sourceHref="/source/scene/planet-ts/#L127" sourceLabel="Planet.ts:127" />
+<MemberMeta sourceHref="/source/scene/planet-ts/#L125" sourceLabel="Planet.ts:125" />
 
 A segment the ray of Planet.getRayDistanceTerrain may hit, with the distance where the ray enters its bounding sphere.
 
@@ -3116,31 +3119,31 @@ Array sizes for projectors.glsl, filled in with stringTemplate2() by every progr
 
 <MemberHeading id="lightingfeatureuniforms" depth="3" name="lightingFeatureUniforms" sig="lightingFeatureUniforms" />
 
-<MemberMeta sourceHref="/source/shaders/common/uniforms-ts/#L52" sourceLabel="uniforms.ts:52" />
+<MemberMeta sourceHref="/source/shaders/common/uniforms-ts/#L43" sourceLabel="uniforms.ts:43" />
 
 Uniforms of lightingFeatures.glsl; the ones of a feature switched off are inactive in that variant.
 
 <MemberHeading id="shadowfeatureuniforms" depth="3" name="shadowFeatureUniforms" sig="shadowFeatureUniforms" />
 
-<MemberMeta sourceHref="/source/shaders/common/uniforms-ts/#L55" sourceLabel="uniforms.ts:55" />
+<MemberMeta sourceHref="/source/shaders/common/uniforms-ts/#L46" sourceLabel="uniforms.ts:46" />
 
 Uniforms of programs that receive shadows but no projectors.
 
 <MemberHeading id="lightingfeaturedefines" depth="3" name="lightingFeatureDefines" sig="lightingFeatureDefines" />
 
-<MemberMeta sourceHref="/source/shaders/common/uniforms-ts/#L62" sourceLabel="uniforms.ts:62" />
+<MemberMeta sourceHref="/source/shaders/common/uniforms-ts/#L50" sourceLabel="uniforms.ts:50" />
 
 Switch defines of lightingFeatures.glsl. Compiled-in projector and shadow code slows the fragment stage on some GPUs even with nothing active (Mali-G57: +3.5 ms a frame for the terrain at 1920x1150), so programs that include it draw with program.variant(renderer.activeLightingFeatures).
 
 <MemberHeading id="shadowfeaturedefines" depth="3" name="shadowFeatureDefines" sig="shadowFeatureDefines" />
 
-<MemberMeta sourceHref="/source/shaders/common/uniforms-ts/#L69" sourceLabel="uniforms.ts:69" />
+<MemberMeta sourceHref="/source/shaders/common/uniforms-ts/#L59" sourceLabel="uniforms.ts:59" />
 
 Switch defines of programs that receive shadows but no projectors.
 
 <MemberHeading id="lightingfeatureprojectors" depth="3" name="LIGHTING_FEATURE_PROJECTORS" sig="LIGHTING_FEATURE_PROJECTORS" />
 
-<MemberMeta sourceHref="/source/shaders/common/uniforms-ts/#L75" sourceLabel="uniforms.ts:75" />
+<MemberMeta sourceHref="/source/shaders/common/uniforms-ts/#L64" sourceLabel="uniforms.ts:64" />
 
 Bits of the lighting feature switches in variant masks.
 
@@ -3233,48 +3236,6 @@ A finger is blunter than a cursor and needs more of an edge to catch.
 <MemberMeta sourceHref="/source/utils/normalsarray-ts/#L6" sourceLabel="normalsArray.ts:6" />
 
 The normals of the normal map: Float16Array where the browser has it, half the memory, Float32Array otherwise.
-
-<MemberHeading id="shadowcasterrelieffactor" depth="3" name="SHADOW_CASTER_RELIEF_FACTOR" sig="SHADOW_CASTER_RELIEF_FACTOR" />
-
-<MemberMeta sourceHref="/source/utils/shadowcamerafit-ts/#L11" sourceLabel="shadowCameraFit.ts:11" />
-
-How high above the footprint a caster may stand and still reach the shadow map. Raising it is cheap. It only moves the camera sunward.
-
-<MemberHeading id="shadowcasterheightsteps" depth="3" name="SHADOW_CASTER_HEIGHT_STEPS" sig="SHADOW_CASTER_HEIGHT_STEPS" />
-
-<MemberMeta sourceHref="/source/utils/shadowcamerafit-ts/#L20" sourceLabel="shadowCameraFit.ts:20" />
-
-Controls shadow camera height snapping. A value of 1 uses 128, 256, 512 m, etc., preventing small movements every frame.
-
-<MemberHeading id="minsunelevationsin" depth="3" name="MIN_SUN_ELEVATION_SIN" sig="MIN_SUN_ELEVATION_SIN" />
-
-<MemberMeta sourceHref="/source/utils/shadowcamerafit-ts/#L26" sourceLabel="shadowCameraFit.ts:26" />
-
-Sun elevation of about 1 degree, the lowest the caster distance toward the Sun is computed for. Under it the distance grows without bound.
-
-<MemberHeading id="shadowreceiverdepthpadding" depth="3" name="SHADOW_RECEIVER_DEPTH_PADDING" sig="SHADOW_RECEIVER_DEPTH_PADDING" />
-
-<MemberMeta sourceHref="/source/utils/shadowcamerafit-ts/#L32" sourceLabel="shadowCameraFit.ts:32" />
-
-Minimum far-plane margin for terrain below the fitted receivers. fit() adds the measured terrain descent to this value.
-
-<MemberHeading id="shadoworthotexelpadding" depth="3" name="SHADOW_ORTHO_TEXEL_PADDING" sig="SHADOW_ORTHO_TEXEL_PADDING" />
-
-<MemberMeta sourceHref="/source/utils/shadowcamerafit-ts/#L38" sourceLabel="shadowCameraFit.ts:38" />
-
-Extra border around the fitted bounds, in texels. Keeps soft-shadow samples inside the map and prevents edge artifacts.
-
-<MemberHeading id="orthotexelquantizationsteps" depth="3" name="ORTHO_TEXEL_QUANTIZATION_STEPS" sig="ORTHO_TEXEL_QUANTIZATION_STEPS" />
-
-<MemberMeta sourceHref="/source/utils/shadowcamerafit-ts/#L45" sourceLabel="shadowCameraFit.ts:45" />
-
-Snaps the fitted extent to four size levels per doubling. Slack delays shrinking, preventing texel-grid movement and shadow shimmer. See \_quantizeOrthoTexelSize().
-
-<MemberHeading id="minshadoworthosize" depth="3" name="MIN_SHADOW_ORTHO_SIZE" sig="MIN_SHADOW_ORTHO_SIZE" />
-
-<MemberMeta sourceHref="/source/utils/shadowcamerafit-ts/#L55" sourceLabel="shadowCameraFit.ts:55" />
-
-Smallest bounds padding and far-near gap, in world units.
 
 <MemberHeading id="defaultsrc" depth="3" name="DEFAULT_SRC" sig="DEFAULT_SRC" />
 

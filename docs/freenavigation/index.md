@@ -51,7 +51,7 @@ The control conflicts with the [Navigation](/navigation) control, so an active [
 
 - `options` (IFreeNavigationParams, optional) — Free navigation options:
   - `options.speed` (number, optional) — Initial selected movement speed in m/s. Default is 0
-  - `options.minSpeed` (number, optional) — Minimal selected movement speed in m/s. Default is -300
+  - `options.minSpeed` (number, optional) — Minimal selected movement speed in m/s, a negative one reverses the movement keys. Default is 0
   - `options.maxSpeed` (number, optional) — Maximal selected movement speed in m/s. Default is 1000000
   - `options.speedStep` (number, optional) — Mouse wheel speed step near the zero speed in m/s. Default is 1
   - `options.speedFactor` (number, optional) — Relative speed increment per one mouse wheel step. Default is 0.45

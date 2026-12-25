@@ -35,7 +35,7 @@ Represents 3D object on the the globe or 3d space
 
 <MemberHeading id="getposition" depth="3" name="getPosition" sig="getPosition(): Vec3" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L169" sourceLabel="GeoObject.ts:169" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L168" sourceLabel="GeoObject.ts:168" />
 
 Gets the position of the geo object.
 
@@ -45,7 +45,7 @@ Gets the position of the geo object.
 
 <MemberHeading id="setopacity" depth="3" name="setOpacity" sig="setOpacity(a: number)" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L222" sourceLabel="GeoObject.ts:222" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L221" sourceLabel="GeoObject.ts:221" />
 
 Sets the opacity of the geo object.
 
@@ -55,7 +55,7 @@ Sets the opacity of the geo object.
 
 <MemberHeading id="getopacity" depth="3" name="getOpacity" sig="getOpacity(): number" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L231" sourceLabel="GeoObject.ts:231" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L230" sourceLabel="GeoObject.ts:230" />
 
 Gets the opacity of the geo object.
 
@@ -65,7 +65,7 @@ Gets the opacity of the geo object.
 
 <MemberHeading id="setcolor" depth="3" name="setColor" sig="setColor(r: number, g: number, b: number, a?: number)" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L242" sourceLabel="GeoObject.ts:242" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L241" sourceLabel="GeoObject.ts:241" />
 
 Sets the color of the geo object.
 
@@ -78,7 +78,7 @@ Sets the color of the geo object.
 
 <MemberHeading id="setcolor4v" depth="3" name="setColor4v" sig="setColor4v(color: Vec3 | Vec4)" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L255" sourceLabel="GeoObject.ts:255" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L254" sourceLabel="GeoObject.ts:254" />
 
 Sets color.
 
@@ -88,7 +88,7 @@ Sets color.
 
 <MemberHeading id="setvisibility" depth="3" name="setVisibility" sig="setVisibility(visibility: boolean)" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L268" sourceLabel="GeoObject.ts:268" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L267" sourceLabel="GeoObject.ts:267" />
 
 Sets geo object visibility.
 
@@ -98,7 +98,7 @@ Sets geo object visibility.
 
 <MemberHeading id="getvisibility" depth="3" name="getVisibility" sig="getVisibility(): boolean" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L282" sourceLabel="GeoObject.ts:282" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L281" sourceLabel="GeoObject.ts:281" />
 
 Returns geo object visibility.
 
@@ -108,7 +108,7 @@ Returns geo object visibility.
 
 <MemberHeading id="setposition" depth="3" name="setPosition" sig="setPosition(x: number, y: number, z: number)" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L293" sourceLabel="GeoObject.ts:293" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L292" sourceLabel="GeoObject.ts:292" />
 
 Sets geo object position.
 
@@ -120,7 +120,7 @@ Sets geo object position.
 
 <MemberHeading id="setposition3v" depth="3" name="setPosition3v" sig="setPosition3v(position: Vec3)" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L319" sourceLabel="GeoObject.ts:319" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L318" sourceLabel="GeoObject.ts:318" />
 
 Sets geo object position.
 
@@ -130,7 +130,7 @@ Sets geo object position.
 
 <MemberHeading id="setobject" depth="3" name="setObject" sig="setObject(object: Object3d)" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L327" sourceLabel="GeoObject.ts:327" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L326" sourceLabel="GeoObject.ts:326" />
 
 Sets Object3d for the object
 
@@ -140,7 +140,7 @@ Sets Object3d for the object
 
 <MemberHeading id="setobjectsrc" depth="3" name="setObjectSrc" sig="setObjectSrc(src: string)" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L335" sourceLabel="GeoObject.ts:335" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L334" sourceLabel="GeoObject.ts:334" />
 
 Sets the object url source.
 
@@ -150,7 +150,7 @@ Sets the object url source.
 
 <MemberHeading id="setcolorhtml" depth="3" name="setColorHTML" sig="setColorHTML(color: string)" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L344" sourceLabel="GeoObject.ts:344" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L343" sourceLabel="GeoObject.ts:343" />
 
 Sets object HTML color.
 
@@ -160,7 +160,7 @@ Sets object HTML color.
 
 <MemberHeading id="setscale" depth="3" name="setScale" sig="setScale(scale: number)" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L353" sourceLabel="GeoObject.ts:353" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L352" sourceLabel="GeoObject.ts:352" />
 
 Sets scales.
 
@@ -170,7 +170,7 @@ Sets scales.
 
 <MemberHeading id="setscale3v" depth="3" name="setScale3v" sig="setScale3v(scale: Vec3)" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L363" sourceLabel="GeoObject.ts:363" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L362" sourceLabel="GeoObject.ts:362" />
 
 Sets X, Y, Z axis scales
 
@@ -180,7 +180,7 @@ Sets X, Y, Z axis scales
 
 <MemberHeading id="getscale" depth="3" name="getScale" sig="getScale(): Vec3" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L373" sourceLabel="GeoObject.ts:373" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L372" sourceLabel="GeoObject.ts:372" />
 
 Gets scale.
 
@@ -190,7 +190,7 @@ Gets scale.
 
 <MemberHeading id="setlocalposition3v" depth="3" name="setLocalPosition3v" sig="setLocalPosition3v(localPosition: Vec3)" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L390" sourceLabel="GeoObject.ts:390" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L389" sourceLabel="GeoObject.ts:389" />
 
 Sets local offset position.
 
@@ -200,7 +200,7 @@ Sets local offset position.
 
 <MemberHeading id="getlocalposition" depth="3" name="getLocalPosition" sig="getLocalPosition(): Vec3" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L400" sourceLabel="GeoObject.ts:400" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L399" sourceLabel="GeoObject.ts:399" />
 
 Gets local offset position.
 
@@ -210,13 +210,13 @@ Gets local offset position.
 
 <MemberHeading id="remove" depth="3" name="remove" sig="remove()" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L408" sourceLabel="GeoObject.ts:408" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L407" sourceLabel="GeoObject.ts:407" />
 
 Removes the geo object from the handler.
 
 <MemberHeading id="setpickingcolor3v" depth="3" name="setPickingColor3v" sig="setPickingColor3v(color: Vec3)" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L418" sourceLabel="GeoObject.ts:418" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L417" sourceLabel="GeoObject.ts:417" />
 
 Sets billboard picking color.
 
@@ -226,7 +226,7 @@ Sets billboard picking color.
 
 <MemberHeading id="setrotation" depth="3" name="setRotation" sig="setRotation(qRot: Quat)" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L427" sourceLabel="GeoObject.ts:427" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L426" sourceLabel="GeoObject.ts:426" />
 
 Sets the rotation quaternion.
 
@@ -236,7 +236,7 @@ Sets the rotation quaternion.
 
 <MemberHeading id="getrotation" depth="3" name="getRotation" sig="getRotation(): Quat" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L438" sourceLabel="GeoObject.ts:438" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L437" sourceLabel="GeoObject.ts:437" />
 
 Returns orientation quaternion.
 
@@ -246,13 +246,13 @@ Returns orientation quaternion.
 
 <MemberHeading id="updaterotation" depth="3" name="updateRotation" sig="updateRotation()" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L445" sourceLabel="GeoObject.ts:445" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L444" sourceLabel="GeoObject.ts:444" />
 
 Update object rotation
 
 <MemberHeading id="getdirection" depth="3" name="getDirection" sig="getDirection(): Vec3" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L454" sourceLabel="GeoObject.ts:454" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L453" sourceLabel="GeoObject.ts:453" />
 
 Returns object direction
 
@@ -264,7 +264,7 @@ Returns object direction
 
 <MemberHeading id="tag" depth="3" name="tag" sig="tag" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L160" sourceLabel="GeoObject.ts:160" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L159" sourceLabel="GeoObject.ts:159" />
 
 Gets the unique tag of the geo object.
 
@@ -274,7 +274,7 @@ Gets the unique tag of the geo object.
 
 <MemberHeading id="object3d" depth="3" name="object3d" sig="object3d" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L178" sourceLabel="GeoObject.ts:178" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L177" sourceLabel="GeoObject.ts:177" />
 
 Gets the 3D object associated with this geo object.
 
@@ -284,7 +284,7 @@ Gets the 3D object associated with this geo object.
 
 <MemberHeading id="vertices" depth="3" name="vertices" sig="vertices" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L187" sourceLabel="GeoObject.ts:187" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L186" sourceLabel="GeoObject.ts:186" />
 
 Gets geometry mesh vertices.
 
@@ -294,7 +294,7 @@ Gets geometry mesh vertices.
 
 <MemberHeading id="normals" depth="3" name="normals" sig="normals" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L196" sourceLabel="GeoObject.ts:196" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L195" sourceLabel="GeoObject.ts:195" />
 
 Gets geometry mesh normals.
 
@@ -304,7 +304,7 @@ Gets geometry mesh normals.
 
 <MemberHeading id="texcoords" depth="3" name="texCoords" sig="texCoords" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L205" sourceLabel="GeoObject.ts:205" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L204" sourceLabel="GeoObject.ts:204" />
 
 Gets geometry mesh texture coordinates.
 
@@ -314,7 +314,7 @@ Gets geometry mesh texture coordinates.
 
 <MemberHeading id="indices" depth="3" name="indices" sig="indices" />
 
-<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L214" sourceLabel="GeoObject.ts:214" />
+<MemberMeta sourceHref="/source/entity/geoobject/geoobject-ts/#L213" sourceLabel="GeoObject.ts:213" />
 
 Gets geometry mesh indices.
 

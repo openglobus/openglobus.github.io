@@ -105,7 +105,7 @@ Sets the entity visibility.
 
 <MemberHeading id="setopacity" depth="3" name="setOpacity" sig="setOpacity(opacity: number)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L620" sourceLabel="Entity.ts:620" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L623" sourceLabel="Entity.ts:623" />
 
 Sets entity opacity for all available features.
 
@@ -115,7 +115,7 @@ Sets entity opacity for all available features.
 
 <MemberHeading id="getopacity" depth="3" name="getOpacity" sig="getOpacity(): number" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L648" sourceLabel="Entity.ts:648" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L651" sourceLabel="Entity.ts:651" />
 
 Returns entity opacity.
 
@@ -125,7 +125,7 @@ Returns entity opacity.
 
 <MemberHeading id="getvisibility" depth="3" name="getVisibility" sig="getVisibility(): boolean" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L657" sourceLabel="Entity.ts:657" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L660" sourceLabel="Entity.ts:660" />
 
 Returns entity visibility.
 
@@ -135,7 +135,7 @@ Returns entity visibility.
 
 <MemberHeading id="setcartesian3v" depth="3" name="setCartesian3v" sig="setCartesian3v(cartesian: Vec3)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L666" sourceLabel="Entity.ts:666" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L669" sourceLabel="Entity.ts:669" />
 
 Sets entity cartesian position.
 
@@ -145,7 +145,7 @@ Sets entity cartesian position.
 
 <MemberHeading id="getscale" depth="3" name="getScale" sig="getScale(): Vec3" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L675" sourceLabel="Entity.ts:675" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L678" sourceLabel="Entity.ts:678" />
 
 Returns the local scale.
 
@@ -155,7 +155,7 @@ Returns the local scale.
 
 <MemberHeading id="setscale3v" depth="3" name="setScale3v" sig="setScale3v(scale: Vec3)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L684" sourceLabel="Entity.ts:684" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L687" sourceLabel="Entity.ts:687" />
 
 Sets per-axis local scale.
 
@@ -165,7 +165,7 @@ Sets per-axis local scale.
 
 <MemberHeading id="setscale" depth="3" name="setScale" sig="setScale(val: number)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L705" sourceLabel="Entity.ts:705" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L708" sourceLabel="Entity.ts:708" />
 
 Sets uniform local scale.
 
@@ -175,7 +175,7 @@ Sets uniform local scale.
 
 <MemberHeading id="getabsoluterotation" depth="3" name="getAbsoluteRotation" sig="getAbsoluteRotation(): Quat" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L732" sourceLabel="Entity.ts:732" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L735" sourceLabel="Entity.ts:735" />
 
 Gets the absolute rotation direction of the entity.
 
@@ -185,7 +185,7 @@ Gets the absolute rotation direction of the entity.
 
 <MemberHeading id="getrotation" depth="3" name="getRotation" sig="getRotation(): Quat" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L741" sourceLabel="Entity.ts:741" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L744" sourceLabel="Entity.ts:744" />
 
 Gets the local rotation of the entity. For the root entity it is equal to the absolute rotation.
 
@@ -195,7 +195,7 @@ Gets the local rotation of the entity. For the root entity it is equal to the ab
 
 <MemberHeading id="setlook3v" depth="3" name="setLook3v" sig="setLook3v(cart: Vec3)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L750" sourceLabel="Entity.ts:750" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L753" sourceLabel="Entity.ts:753" />
 
 Rotates the entity to look at a given point in world coordinates.
 
@@ -205,7 +205,7 @@ Rotates the entity to look at a given point in world coordinates.
 
 <MemberHeading id="setlooklonlat" depth="3" name="setLookLonLat" sig="setLookLonLat(lonLat: LonLat)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L768" sourceLabel="Entity.ts:768" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L771" sourceLabel="Entity.ts:771" />
 
 Rotates the entity to look at a given geographic coordinate.
 
@@ -215,7 +215,7 @@ Rotates the entity to look at a given geographic coordinate.
 
 <MemberHeading id="setabsoluterotation" depth="3" name="setAbsoluteRotation" sig="setAbsoluteRotation(rot: Quat)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L780" sourceLabel="Entity.ts:780" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L783" sourceLabel="Entity.ts:783" />
 
 Sets the absolute rotation of the entity.
 
@@ -225,7 +225,7 @@ Sets the absolute rotation of the entity.
 
 <MemberHeading id="setrotation" depth="3" name="setRotation" sig="setRotation(rot: Quat)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L792" sourceLabel="Entity.ts:792" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L795" sourceLabel="Entity.ts:795" />
 
 Sets the local rotation of the entity.
 
@@ -235,7 +235,7 @@ Sets the local rotation of the entity.
 
 <MemberHeading id="setdirectquaternionrotation" depth="3" name="setDirectQuaternionRotation" sig="setDirectQuaternionRotation(rot: Quat)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L808" sourceLabel="Entity.ts:808" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L811" sourceLabel="Entity.ts:811" />
 
 Sets rotation directly from glTF quaternion with common coordinate system conversion. This method avoids the current pitch/yaw/roll conversion.
 
@@ -245,7 +245,7 @@ Sets rotation directly from glTF quaternion with common coordinate system conver
 
 <MemberHeading id="setpitch" depth="3" name="setPitch" sig="setPitch(val: number)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L823" sourceLabel="Entity.ts:823" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L826" sourceLabel="Entity.ts:826" />
 
 Sets the pitch rotation of the entity.
 
@@ -255,7 +255,7 @@ Sets the pitch rotation of the entity.
 
 <MemberHeading id="setyaw" depth="3" name="setYaw" sig="setYaw(val: number)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L833" sourceLabel="Entity.ts:833" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L836" sourceLabel="Entity.ts:836" />
 
 Sets the yaw rotation of the entity.
 
@@ -265,7 +265,7 @@ Sets the yaw rotation of the entity.
 
 <MemberHeading id="setroll" depth="3" name="setRoll" sig="setRoll(val: number)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L844" sourceLabel="Entity.ts:844" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L847" sourceLabel="Entity.ts:847" />
 
 Sets the roll rotation of the entity.
 
@@ -275,7 +275,7 @@ Sets the roll rotation of the entity.
 
 <MemberHeading id="setpitchyawroll" depth="3" name="setPitchYawRoll" sig="setPitchYawRoll(pitch: number, yaw: number, roll: number)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L857" sourceLabel="Entity.ts:857" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L860" sourceLabel="Entity.ts:860" />
 
 Sets pitch, yaw and roll at once.
 
@@ -287,7 +287,7 @@ Sets pitch, yaw and roll at once.
 
 <MemberHeading id="getpitch" depth="3" name="getPitch" sig="getPitch(): number" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L870" sourceLabel="Entity.ts:870" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L873" sourceLabel="Entity.ts:873" />
 
 Gets the pitch angle of the entity.
 
@@ -297,7 +297,7 @@ Gets the pitch angle of the entity.
 
 <MemberHeading id="getyaw" depth="3" name="getYaw" sig="getYaw(): number" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L879" sourceLabel="Entity.ts:879" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L882" sourceLabel="Entity.ts:882" />
 
 Gets the yaw angle of the entity.
 
@@ -307,7 +307,7 @@ Gets the yaw angle of the entity.
 
 <MemberHeading id="getroll" depth="3" name="getRoll" sig="getRoll(): number" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L888" sourceLabel="Entity.ts:888" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L891" sourceLabel="Entity.ts:891" />
 
 Gets the roll angle of the entity.
 
@@ -317,7 +317,7 @@ Gets the roll angle of the entity.
 
 <MemberHeading id="setabsolutepitch" depth="3" name="setAbsolutePitch" sig="setAbsolutePitch(val: number)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L897" sourceLabel="Entity.ts:897" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L900" sourceLabel="Entity.ts:900" />
 
 Sets the absolute pitch of the entity.
 
@@ -327,7 +327,7 @@ Sets the absolute pitch of the entity.
 
 <MemberHeading id="setabsoluteyaw" depth="3" name="setAbsoluteYaw" sig="setAbsoluteYaw(val: number)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L911" sourceLabel="Entity.ts:911" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L914" sourceLabel="Entity.ts:914" />
 
 Sets the absolute yaw of the entity.
 
@@ -337,7 +337,7 @@ Sets the absolute yaw of the entity.
 
 <MemberHeading id="setabsoluteroll" depth="3" name="setAbsoluteRoll" sig="setAbsoluteRoll(val: number)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L925" sourceLabel="Entity.ts:925" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L928" sourceLabel="Entity.ts:928" />
 
 Sets the absolute roll of the entity.
 
@@ -347,7 +347,7 @@ Sets the absolute roll of the entity.
 
 <MemberHeading id="getabsolutepitch" depth="3" name="getAbsolutePitch" sig="getAbsolutePitch(): number" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L939" sourceLabel="Entity.ts:939" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L942" sourceLabel="Entity.ts:942" />
 
 Gets the absolute pitch angle of the entity.
 
@@ -357,7 +357,7 @@ Gets the absolute pitch angle of the entity.
 
 <MemberHeading id="getabsoluteyaw" depth="3" name="getAbsoluteYaw" sig="getAbsoluteYaw(): number" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L952" sourceLabel="Entity.ts:952" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L955" sourceLabel="Entity.ts:955" />
 
 Gets the absolute yaw angle of the entity.
 
@@ -367,7 +367,7 @@ Gets the absolute yaw angle of the entity.
 
 <MemberHeading id="getabsoluteroll" depth="3" name="getAbsoluteRoll" sig="getAbsoluteRoll(): number" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L964" sourceLabel="Entity.ts:964" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L967" sourceLabel="Entity.ts:967" />
 
 Gets the absolute roll angle of the entity.
 
@@ -377,7 +377,7 @@ Gets the absolute roll angle of the entity.
 
 <MemberHeading id="setabsolutecartesian" depth="3" name="setAbsoluteCartesian" sig="setAbsoluteCartesian(x: number, y: number, z: number)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1002" sourceLabel="Entity.ts:1002" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1005" sourceLabel="Entity.ts:1005" />
 
 Sets the absolute cartesian position of the entity.
 
@@ -389,7 +389,7 @@ Sets the absolute cartesian position of the entity.
 
 <MemberHeading id="setabsolutecartesian3v" depth="3" name="setAbsoluteCartesian3v" sig="setAbsoluteCartesian3v(absolutCartesian: Vec3)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1011" sourceLabel="Entity.ts:1011" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1014" sourceLabel="Entity.ts:1014" />
 
 Sets absolute cartesian position using a vector.
 
@@ -399,7 +399,7 @@ Sets absolute cartesian position using a vector.
 
 <MemberHeading id="getabsolutecartesian" depth="3" name="getAbsoluteCartesian" sig="getAbsoluteCartesian(): Vec3" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1031" sourceLabel="Entity.ts:1031" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1034" sourceLabel="Entity.ts:1034" />
 
 Returns absolute cartesian position.
 
@@ -409,7 +409,7 @@ Returns absolute cartesian position.
 
 <MemberHeading id="setcartesian" depth="3" name="setCartesian" sig="setCartesian(x: number, y: number, z: number)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1048" sourceLabel="Entity.ts:1048" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1051" sourceLabel="Entity.ts:1051" />
 
 Sets local cartesian position.
 
@@ -421,7 +421,7 @@ Sets local cartesian position.
 
 <MemberHeading id="setcartesian3vsilent" depth="3" name="_setCartesian3vSilent" sig="_setCartesian3vSilent(cartesian: Vec3, skipLonLat: boolean)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1154" sourceLabel="Entity.ts:1154" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1157" sourceLabel="Entity.ts:1157" />
 
 Sets local cartesian position without dispatching events.
 
@@ -432,7 +432,7 @@ Sets local cartesian position without dispatching events.
 
 <MemberHeading id="getlonlat" depth="3" name="getLonLat" sig="getLonLat(): LonLat" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1192" sourceLabel="Entity.ts:1192" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1195" sourceLabel="Entity.ts:1195" />
 
 Returns geodetic coordinates.
 
@@ -442,7 +442,7 @@ Returns geodetic coordinates.
 
 <MemberHeading id="setlonlat" depth="3" name="setLonLat" sig="setLonLat(lonlat: LonLat)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1201" sourceLabel="Entity.ts:1201" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1204" sourceLabel="Entity.ts:1204" />
 
 Sets geodetic coordinates.
 
@@ -452,7 +452,7 @@ Sets geodetic coordinates.
 
 <MemberHeading id="setlonlat2" depth="3" name="setLonLat2" sig="setLonLat2(lon: number, lat: number, height?: number)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1230" sourceLabel="Entity.ts:1230" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1233" sourceLabel="Entity.ts:1233" />
 
 Sets geodetic coordinates.
 
@@ -464,7 +464,7 @@ Sets geodetic coordinates.
 
 <MemberHeading id="setaltitude" depth="3" name="setAltitude" sig="setAltitude(altitude: number)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1257" sourceLabel="Entity.ts:1257" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1260" sourceLabel="Entity.ts:1260" />
 
 Sets entity altitude over the planet.
 
@@ -474,7 +474,7 @@ Sets entity altitude over the planet.
 
 <MemberHeading id="getaltitude" depth="3" name="getAltitude" sig="getAltitude(): number" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1266" sourceLabel="Entity.ts:1266" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1269" sourceLabel="Entity.ts:1269" />
 
 Returns entity altitude over the planet.
 
@@ -484,7 +484,7 @@ Returns entity altitude over the planet.
 
 <MemberHeading id="getcartesian" depth="3" name="getCartesian" sig="getCartesian(): Vec3" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1275" sourceLabel="Entity.ts:1275" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1278" sourceLabel="Entity.ts:1278" />
 
 Returns cartesian position.
 
@@ -494,7 +494,7 @@ Returns cartesian position.
 
 <MemberHeading id="setbillboard" depth="3" name="setBillboard" sig="setBillboard(billboard: Billboard): Billboard" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1285" sourceLabel="Entity.ts:1285" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1288" sourceLabel="Entity.ts:1288" />
 
 Sets entity billboard.
 
@@ -508,7 +508,7 @@ Sets entity billboard.
 
 <MemberHeading id="setlabel" depth="3" name="setLabel" sig="setLabel(label: Label): Label" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1304" sourceLabel="Entity.ts:1304" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1307" sourceLabel="Entity.ts:1307" />
 
 Sets entity label.
 
@@ -522,7 +522,7 @@ Sets entity label.
 
 <MemberHeading id="setray" depth="3" name="setRay" sig="setRay(ray: Ray): Ray" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1323" sourceLabel="Entity.ts:1323" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1326" sourceLabel="Entity.ts:1326" />
 
 Sets entity ray.
 
@@ -536,7 +536,7 @@ Sets entity ray.
 
 <MemberHeading id="setpolyline" depth="3" name="setPolyline" sig="setPolyline(polyline: Polyline): Polyline" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1341" sourceLabel="Entity.ts:1341" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1344" sourceLabel="Entity.ts:1344" />
 
 Sets entity polyline.
 
@@ -550,7 +550,7 @@ Sets entity polyline.
 
 <MemberHeading id="setpointcloud" depth="3" name="setPointCloud" sig="setPointCloud(pointCloud: PointCloud): PointCloud" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1359" sourceLabel="Entity.ts:1359" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1362" sourceLabel="Entity.ts:1362" />
 
 Sets entity pointCloud.
 
@@ -564,7 +564,7 @@ Sets entity pointCloud.
 
 <MemberHeading id="setgeometry" depth="3" name="setGeometry" sig="setGeometry(geometry: Geometry): Geometry" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1377" sourceLabel="Entity.ts:1377" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1380" sourceLabel="Entity.ts:1380" />
 
 Sets entity geometry.
 
@@ -578,7 +578,7 @@ Sets entity geometry.
 
 <MemberHeading id="setgeoobject" depth="3" name="setGeoObject" sig="setGeoObject(geoObject: GeoObject): GeoObject" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1400" sourceLabel="Entity.ts:1400" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1403" sourceLabel="Entity.ts:1403" />
 
 Sets entity geoObject.
 
@@ -592,7 +592,7 @@ Sets entity geoObject.
 
 <MemberHeading id="setstrip" depth="3" name="setStrip" sig="setStrip(strip: Strip): Strip" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1419" sourceLabel="Entity.ts:1419" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1422" sourceLabel="Entity.ts:1422" />
 
 Sets entity strip.
 
@@ -614,7 +614,7 @@ Sets entity strip.
 )"
 />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1455" sourceLabel="Entity.ts:1455" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1458" sourceLabel="Entity.ts:1458" />
 
 Appends child entities.
 
@@ -625,7 +625,7 @@ Appends child entities.
 
 <MemberHeading id="appendchild" depth="3" name="appendChild" sig="appendChild(entity: Entity)" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1469" sourceLabel="Entity.ts:1469" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1472" sourceLabel="Entity.ts:1472" />
 
 Appends a child entity.
 
@@ -635,13 +635,13 @@ Appends a child entity.
 
 <MemberHeading id="setpickingcolor" depth="3" name="setPickingColor" sig="setPickingColor()" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1483" sourceLabel="Entity.ts:1483" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1486" sourceLabel="Entity.ts:1486" />
 
 Applies entity picking color to all supported features.
 
 <MemberHeading id="getextent" depth="3" name="getExtent" sig="getExtent(): Extent" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1508" sourceLabel="Entity.ts:1508" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1511" sourceLabel="Entity.ts:1511" />
 
 Returns geodetic extent.
 
@@ -662,7 +662,7 @@ Returns geodetic extent.
 ): Quat"
 />
 
-<MemberMeta badges="static" sourceHref="/source/entity/entity-ts/#L720" sourceLabel="Entity.ts:720" />
+<MemberMeta badges="static" sourceHref="/source/entity/entity-ts/#L723" sourceLabel="Entity.ts:723" />
 
 Returns the absolute rotation for the given direct rotation in the scene frame. For a nested entity pass the product of direct rotations from the root and the frame at the root position.
 
@@ -756,7 +756,7 @@ Returns the instance class name.
 
 <MemberHeading id="layer" depth="3" name="layer" sig="layer" />
 
-<MemberMeta sourceHref="/source/entity/entity-ts/#L1436" sourceLabel="Entity.ts:1436" />
+<MemberMeta sourceHref="/source/entity/entity-ts/#L1439" sourceLabel="Entity.ts:1439" />
 
 Returns the assigned vector layer.
 

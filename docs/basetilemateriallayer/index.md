@@ -23,6 +23,6 @@ Shared tile material application for imagery/canvas tile layers. It can be appli
 
 <MemberHeading id="fastwhenwalkeratmaxnativezoom" depth="3" name="_fastWhenWalkerAtMaxNativeZoom" sig="_fastWhenWalkerAtMaxNativeZoom()" />
 
-<MemberMeta sourceHref="/source/layer/basetilemateriallayer-ts/#L207" sourceLabel="BaseTileMaterialLayer.ts:207" />
+<MemberMeta sourceHref="/source/layer/basetilemateriallayer-ts/#L214" sourceLabel="BaseTileMaterialLayer.ts:214" />
 
 pn from parent walk is at maxNativeZoom.
