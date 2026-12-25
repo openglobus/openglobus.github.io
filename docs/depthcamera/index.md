@@ -40,7 +40,7 @@ Camera that renders a depth frame of the renderer scenes for projectors and shad
   - `options.planet` ([Planet](/planet), optional) — Planet the camera is bound to: PlanetCamera, lon/lat coordinates, footprint. Default is the first planet of the renderer at its start, a planet added after the start has to be given here. The terrain nodes come from all the planets anyway.
   - `options.depthBiasWorld` (number, optional, default: 1) — Occlusion bias of the receivers in meters.
   - `options.normalBias` (number, optional, default: 0.45) — Offset of the receiver point along its normal in meters.
-  - `options.casterDistance` (number, optional, default: 0) — How far in front of the near plane the casters are drawn too, in meters. They get the depth of the near plane. Only for an orthographic camera.
+  - `options.casterDistance` (number, optional, default: 0) — How far in front of the near plane the casters are drawn too, in meters. Their depth is below 0. Only for an orthographic camera.
   - `options.lonLat` ([LonLat](/lonlat) | Array.\<number>, optional) — Start position with a planet, `[lon, lat, height]`. Without lonLat and eye the camera looks down at lon 0, lat 0 from the focus distance.
   - `options.lookLonLat` ([LonLat](/lonlat) | Array.\<number>, optional) — Point to look at with a planet, `[lon, lat, height]`.
   - `options.eye` ([Vec3](/vec3) | Array.\<number>, optional) — Start position in cartesian coordinates, also without a planet.
